@@ -137,7 +137,9 @@ def load_paper():
             continue
         with open(path) as f:
             d = json.load(f)
-        out[k] = {"label": d.get("title", k), "code": d.get("code", k), "rule": d.get("method", ""), "priceDate": d.get("priceDate"),
+        # Start on the formation close (portfolio.formedPriceDate), not the weekly refresh priceDate.
+        sd = (d.get("portfolio") or {}).get("formedPriceDate") or d.get("priceDate")
+        out[k] = {"label": d.get("title", k), "code": d.get("code", k), "rule": d.get("method", ""), "priceDate": sd,
                   "picks": [p for p in d.get("picks") or [] if p.get("ticker")]}
     return out
 
@@ -409,7 +411,7 @@ def main():
         print(f"{k}: shadow started with {len(ps)} picks at the {sd} close")
     if shadow_lists:
         data["shadow"]["lists"] = shadow_lists
-    # 1d) Paper-test lists start at 100 on the close they were screened on (file priceDate), only once it is stored.
+    # 1d) Paper-test lists start at 100 on the formation close (portfolio.formedPriceDate), only once it is stored.
     for k, v in paper_cur.items():
         if k in paper_lists or not v["picks"]:
             continue
