@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-22T13:27:13Z",
+  "lastUpdated": "2026-11-29T13:23:44Z",
   "method": "Snapshot computed server-side (none of these sources allow browser CORS requests). StockTwits: the most recent ~120 public messages per symbol, counting messages the author tagged Bullish or Bearish; untagged messages are ignored for the ratio. ApeWisdom: 24-hour mention counts across Reddit investing subreddits (incl. r/wallstreetbets) and 4chan /biz/. Tradestie: WallStreetBets daily sentiment score, only for its top-50 tickers. Small samples are noisy; treat as a mood gauge, not a signal.",
   "unavailable": [
     {
@@ -20,51 +20,49 @@
       "stocktwits": {
         "status": "ok",
         "messagesSampled": 120,
-        "bullish": 27,
-        "bearish": 12,
-        "untagged": 81,
-        "bullishPctOfTagged": 69.2,
-        "windowStart": "2026-11-21T19:51:31Z",
-        "windowEnd": "2026-11-22T13:27:04Z",
-        "watchlistCount": 1074559,
+        "bullish": 19,
+        "bearish": 41,
+        "untagged": 60,
+        "bullishPctOfTagged": 31.7,
+        "windowStart": "2026-11-28T20:08:17Z",
+        "windowEnd": "2026-11-29T12:55:43Z",
+        "watchlistCount": 1075390,
         "url": "https://stocktwits.com/symbol/TSLA"
       },
       "apewisdom": {
         "status": "ok",
-        "rank": 10,
-        "mentions24h": 29,
-        "mentionsPrev24h": 40,
-        "upvotes24h": 320,
-        "rankPrev24h": 29,
+        "rank": 54,
+        "mentions24h": 3,
+        "mentionsPrev24h": 44,
+        "upvotes24h": 10,
+        "rankPrev24h": 5,
         "url": "https://apewisdom.io/stocks/TSLA/"
       },
       "wsbTradestie": {
-        "status": "ok",
-        "sentiment": "Bullish",
-        "score": 0.33,
-        "comments": 5
+        "status": "not-in-top-50",
+        "note": "Not among today's top-50 WallStreetBets tickers on Tradestie."
       }
     },
     "SPCX": {
       "stocktwits": {
         "status": "ok",
         "messagesSampled": 120,
-        "bullish": 31,
-        "bearish": 12,
-        "untagged": 77,
-        "bullishPctOfTagged": 72.1,
-        "windowStart": "2026-11-21T23:10:50Z",
-        "windowEnd": "2026-11-22T13:26:09Z",
-        "watchlistCount": 114431,
+        "bullish": 25,
+        "bearish": 26,
+        "untagged": 69,
+        "bullishPctOfTagged": 49.0,
+        "windowStart": "2026-11-28T22:14:01Z",
+        "windowEnd": "2026-11-29T13:22:51Z",
+        "watchlistCount": 115541,
         "url": "https://stocktwits.com/symbol/SPCX"
       },
       "apewisdom": {
         "status": "ok",
-        "rank": 19,
-        "mentions24h": 18,
-        "mentionsPrev24h": 70,
-        "upvotes24h": 66,
-        "rankPrev24h": 15,
+        "rank": 15,
+        "mentions24h": 11,
+        "mentionsPrev24h": 23,
+        "upvotes24h": 183,
+        "rankPrev24h": 18,
         "url": "https://apewisdom.io/stocks/SPCX/"
       },
       "wsbTradestie": {
@@ -75,59 +73,57 @@
     "AAPL": {
       "stocktwits": {
         "status": "ok",
-        "messagesSampled": 120,
-        "bullish": 14,
-        "bearish": 17,
-        "untagged": 89,
-        "bullishPctOfTagged": 45.2,
-        "windowStart": "2026-11-20T20:59:23Z",
-        "windowEnd": "2026-11-22T13:26:02Z",
-        "watchlistCount": 1002852,
+        "messagesSampled": 119,
+        "bullish": 32,
+        "bearish": 12,
+        "untagged": 75,
+        "bullishPctOfTagged": 72.7,
+        "windowStart": "2026-11-27T16:35:35Z",
+        "windowEnd": "2026-11-29T13:17:43Z",
+        "watchlistCount": 1003720,
         "url": "https://stocktwits.com/symbol/AAPL"
       },
       "apewisdom": {
         "status": "ok",
-        "rank": 28,
-        "mentions24h": 12,
-        "mentionsPrev24h": 78,
-        "upvotes24h": 23,
-        "rankPrev24h": 13,
+        "rank": 24,
+        "mentions24h": 8,
+        "mentionsPrev24h": 26,
+        "upvotes24h": 17,
+        "rankPrev24h": 14,
         "url": "https://apewisdom.io/stocks/AAPL/"
       },
       "wsbTradestie": {
-        "status": "ok",
-        "sentiment": "Bearish",
-        "score": -0.54,
-        "comments": 3
+        "status": "not-in-top-50",
+        "note": "Not among today's top-50 WallStreetBets tickers on Tradestie."
       }
     },
     "NVDA": {
       "stocktwits": {
         "status": "ok",
         "messagesSampled": 120,
-        "bullish": 35,
-        "bearish": 19,
-        "untagged": 66,
-        "bullishPctOfTagged": 64.8,
-        "windowStart": "2026-11-22T08:41:57Z",
-        "windowEnd": "2026-11-22T13:26:54Z",
-        "watchlistCount": 691716,
+        "bullish": 32,
+        "bearish": 11,
+        "untagged": 77,
+        "bullishPctOfTagged": 74.4,
+        "windowStart": "2026-11-29T04:35:33Z",
+        "windowEnd": "2026-11-29T13:23:02Z",
+        "watchlistCount": 695841,
         "url": "https://stocktwits.com/symbol/NVDA"
       },
       "apewisdom": {
         "status": "ok",
-        "rank": 1,
-        "mentions24h": 312,
-        "mentionsPrev24h": 1620,
-        "upvotes24h": 1647,
+        "rank": 2,
+        "mentions24h": 46,
+        "mentionsPrev24h": 277,
+        "upvotes24h": 205,
         "rankPrev24h": 1,
         "url": "https://apewisdom.io/stocks/NVDA/"
       },
       "wsbTradestie": {
         "status": "ok",
-        "sentiment": "Bullish",
-        "score": 0.174,
-        "comments": 10
+        "sentiment": "Bearish",
+        "score": -0.026,
+        "comments": 1
       }
     },
     "MU": {
@@ -135,50 +131,48 @@
         "status": "ok",
         "messagesSampled": 120,
         "bullish": 37,
-        "bearish": 16,
-        "untagged": 67,
-        "bullishPctOfTagged": 69.8,
-        "windowStart": "2026-11-21T23:29:42Z",
-        "windowEnd": "2026-11-22T13:26:52Z",
-        "watchlistCount": 223441,
+        "bearish": 27,
+        "untagged": 56,
+        "bullishPctOfTagged": 57.8,
+        "windowStart": "2026-11-28T18:01:43Z",
+        "windowEnd": "2026-11-29T13:20:47Z",
+        "watchlistCount": 224265,
         "url": "https://stocktwits.com/symbol/MU"
       },
       "apewisdom": {
         "status": "ok",
-        "rank": 7,
-        "mentions24h": 30,
-        "mentionsPrev24h": 227,
-        "upvotes24h": 85,
-        "rankPrev24h": 5,
+        "rank": 10,
+        "mentions24h": 15,
+        "mentionsPrev24h": 39,
+        "upvotes24h": 28,
+        "rankPrev24h": 6,
         "url": "https://apewisdom.io/stocks/MU/"
       },
       "wsbTradestie": {
-        "status": "ok",
-        "sentiment": "Neutral",
-        "score": 0.0,
-        "comments": 1
+        "status": "not-in-top-50",
+        "note": "Not among today's top-50 WallStreetBets tickers on Tradestie."
       }
     },
     "LITE": {
       "stocktwits": {
         "status": "ok",
         "messagesSampled": 120,
-        "bullish": 17,
-        "bearish": 11,
-        "untagged": 92,
-        "bullishPctOfTagged": 60.7,
-        "windowStart": "2026-11-17T19:51:13Z",
-        "windowEnd": "2026-11-21T14:09:56Z",
-        "watchlistCount": 17152,
+        "bullish": 18,
+        "bearish": 7,
+        "untagged": 95,
+        "bullishPctOfTagged": 72.0,
+        "windowStart": "2026-11-20T17:44:59Z",
+        "windowEnd": "2026-11-29T00:54:51Z",
+        "watchlistCount": 17196,
         "url": "https://stocktwits.com/symbol/LITE"
       },
       "apewisdom": {
         "status": "ok",
-        "rank": 312,
+        "rank": 215,
         "mentions24h": 1,
-        "mentionsPrev24h": 7,
-        "upvotes24h": 16,
-        "rankPrev24h": 124,
+        "mentionsPrev24h": 1,
+        "upvotes24h": 1,
+        "rankPrev24h": 264,
         "url": "https://apewisdom.io/stocks/LITE/"
       },
       "wsbTradestie": {
@@ -190,22 +184,22 @@
       "stocktwits": {
         "status": "ok",
         "messagesSampled": 120,
-        "bullish": 44,
-        "bearish": 10,
-        "untagged": 66,
-        "bullishPctOfTagged": 81.5,
-        "windowStart": "2026-11-20T15:39:09Z",
-        "windowEnd": "2026-11-22T02:39:38Z",
+        "bullish": 54,
+        "bearish": 1,
+        "untagged": 65,
+        "bullishPctOfTagged": 98.2,
+        "windowStart": "2026-11-25T16:42:36Z",
+        "windowEnd": "2026-11-28T23:12:14Z",
         "watchlistCount": 39400,
         "url": "https://stocktwits.com/symbol/LUNR"
       },
       "apewisdom": {
         "status": "ok",
-        "rank": 844,
+        "rank": 590,
         "mentions24h": 1,
-        "mentionsPrev24h": 6,
+        "mentionsPrev24h": 1,
         "upvotes24h": 1,
-        "rankPrev24h": 140,
+        "rankPrev24h": 649,
         "url": "https://apewisdom.io/stocks/LUNR/"
       },
       "wsbTradestie": {
@@ -221,19 +215,14 @@
         "bearish": 2,
         "untagged": 89,
         "bullishPctOfTagged": 93.5,
-        "windowStart": "2026-11-09T14:20:36Z",
-        "windowEnd": "2026-11-22T07:26:05Z",
-        "watchlistCount": 12949,
+        "windowStart": "2026-11-09T17:36:25Z",
+        "windowEnd": "2026-11-29T07:12:58Z",
+        "watchlistCount": 12983,
         "url": "https://stocktwits.com/symbol/CEG"
       },
       "apewisdom": {
-        "status": "ok",
-        "rank": 781,
-        "mentions24h": 1,
-        "mentionsPrev24h": 1,
-        "upvotes24h": 2,
-        "rankPrev24h": 904,
-        "url": "https://apewisdom.io/stocks/CEG/"
+        "status": "not-listed",
+        "note": "Ticker not in ApeWisdom's current all-stocks ranking."
       },
       "wsbTradestie": {
         "status": "not-in-top-50",
@@ -248,9 +237,9 @@
         "bearish": 2,
         "untagged": 73,
         "bullishPctOfTagged": 95.7,
-        "windowStart": "2026-10-28T13:49:43Z",
-        "windowEnd": "2026-11-21T19:14:38Z",
-        "watchlistCount": 1381,
+        "windowStart": "2026-11-03T07:33:49Z",
+        "windowEnd": "2026-11-29T07:53:32Z",
+        "watchlistCount": 1395,
         "url": "https://stocktwits.com/symbol/ALM"
       },
       "apewisdom": {
@@ -270,9 +259,9 @@
         "bearish": 1,
         "untagged": 95,
         "bullishPctOfTagged": 95.5,
-        "windowStart": "2025-07-30T11:02:08Z",
-        "windowEnd": "2026-11-20T19:46:45Z",
-        "watchlistCount": 536,
+        "windowStart": "2025-07-30T15:05:15Z",
+        "windowEnd": "2026-11-23T14:36:09Z",
+        "watchlistCount": 535,
         "url": "https://stocktwits.com/symbol/MTRN"
       },
       "apewisdom": {
@@ -288,13 +277,13 @@
       "stocktwits": {
         "status": "ok",
         "messagesSampled": 118,
-        "bullish": 28,
-        "bearish": 2,
-        "untagged": 88,
-        "bullishPctOfTagged": 93.3,
-        "windowStart": "2026-10-12T14:38:45Z",
-        "windowEnd": "2026-11-21T17:42:49Z",
-        "watchlistCount": 7589,
+        "bullish": 26,
+        "bearish": 3,
+        "untagged": 89,
+        "bullishPctOfTagged": 89.7,
+        "windowStart": "2026-10-14T14:03:01Z",
+        "windowEnd": "2026-11-28T23:36:51Z",
+        "watchlistCount": 7604,
         "url": "https://stocktwits.com/symbol/LEN"
       },
       "apewisdom": {
@@ -309,14 +298,14 @@
     "SGTSF": {
       "stocktwits": {
         "status": "ok",
-        "messagesSampled": 5,
-        "bullish": 1,
+        "messagesSampled": 6,
+        "bullish": 2,
         "bearish": 0,
         "untagged": 4,
         "bullishPctOfTagged": 100.0,
         "windowStart": "2026-11-11T17:04:17Z",
-        "windowEnd": "2026-11-14T20:48:39Z",
-        "watchlistCount": 30,
+        "windowEnd": "2026-11-23T10:13:37Z",
+        "watchlistCount": 33,
         "url": "https://stocktwits.com/symbol/SGTSF"
       },
       "apewisdom": {
