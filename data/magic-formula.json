@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "lastUpdated": "2026-11-28",
-  "priceDate": "2026-11-25",
+  "lastUpdated": "2026-12-05",
+  "priceDate": "2026-12-04",
   "title": "Magic Formula",
-  "method": "Joel Greenblatt's Magic Formula: good businesses at bargain prices. Universe: US-listed stocks over $2B on Nasdaq's screener, excluding financials, utilities and real estate, and bitcoin miners (1428 stocks; 1212 with positive EBIT, EV and capital). Every stock is ranked on earnings yield (EBIT ÷ enterprise value) and on return on capital (EBIT ÷ net working capital + net fixed assets); the two ranks are added and the lowest totals win. Top 12 are the picks; the next 18 are backups.",
+  "method": "Joel Greenblatt's Magic Formula: good businesses at bargain prices. Universe: US-listed stocks over $2B on Nasdaq's screener, excluding financials, utilities and real estate, and bitcoin miners (1458 stocks; 1221 with positive EBIT, EV and capital). Every stock is ranked on earnings yield (EBIT ÷ enterprise value) and on return on capital (EBIT ÷ net working capital + net fixed assets); the two ranks are added and the lowest totals win. Top 12 are the picks; the next 18 are backups.",
   "rubric": [
     {
       "component": "Earnings yield",
@@ -18,9 +18,9 @@
   ],
   "dataNotes": "EBIT and enterprise value from StockAnalysis statistics; working capital and PP&E from StockAnalysis quarterly balance sheets; prices are Nasdaq closes. Greenblatt suggests holding a basket for a year; this tab is a daily snapshot.",
   "universe": {
-    "listed": 7372,
-    "screened": 1428,
-    "ranked": 1212
+    "listed": 7333,
+    "screened": 1458,
+    "ranked": 1221
   },
   "excluded": {
     "miners": [
@@ -42,22 +42,104 @@
   "disclaimer": "Quantitative value ideas for research only. The formula can lag for years at a time. Not financial advice.",
   "picks": [
     {
-      "company": "PDD Holdings Inc.",
-      "ticker": "PDD",
-      "sector": "Consumer Discretionary – Business Services",
-      "price": 87.42,
-      "priceDate": "2026-11-25",
-      "marketCap": "$125.9B",
-      "forwardPE": 7.22,
-      "peg": 0.77,
-      "alsoIn": [
-        "Magic Formula"
-      ],
+      "company": "Lakefront Biotherapeutics",
+      "ticker": "LKFT",
+      "sector": "Health Care – Biotechnology: Pharmaceutical Preparations",
+      "price": 38.81,
+      "priceDate": "2026-12-04",
+      "marketCap": "$2.5B",
+      "forwardPE": "n/a",
+      "peg": "n/a",
+      "alsoIn": [],
       "magicRank": 1,
       "keyFigures": [
         {
           "label": "Earnings yield",
-          "value": "26.6%"
+          "value": "533.6%"
+        },
+        {
+          "label": "Return on capital",
+          "value": "698%"
+        },
+        {
+          "label": "EY rank",
+          "value": "1 of 1221"
+        },
+        {
+          "label": "ROC rank",
+          "value": "28 of 1221"
+        },
+        {
+          "label": "Combined",
+          "value": "29"
+        },
+        {
+          "label": "EV",
+          "value": "$125M"
+        }
+      ],
+      "drivers": [
+        "Earnings yield: EBIT $669M ÷ EV $125M = 533.6% (rank 1)",
+        "Return on capital (EUR): EBIT ÷ (net working capital $17M + net PP&E $76M) = 698% (rank 28; balance sheet 2026-09-30)",
+        "Combined rank 29 → #1 of 1221"
+      ],
+      "risks": [
+        "Return on capital 698% reflects a very small capital base (asset-light), so it overstates the edge",
+        "Financials reported in EUR"
+      ],
+      "analystRating": "Hold (6 analysts)",
+      "priceTarget": 30.29,
+      "sourceUrl": [
+        "https://stockanalysis.com/stocks/lkft/statistics/",
+        "https://stockanalysis.com/stocks/lkft/financials/balance-sheet/?p=quarterly"
+      ],
+      "revenueGrowth": "n/a",
+      "metrics": {
+        "revenueGrowthPct": null,
+        "forwardPE": null,
+        "peg": null,
+        "epsGrowth3yPct": null,
+        "evSales": 0.12,
+        "grossMarginPct": 71.619,
+        "operatingMarginPct": 63.571,
+        "netMarginPct": 85.877,
+        "fcfMarginPct": -20.73,
+        "chg3mPct": 36.22,
+        "chg6mPct": 38.06,
+        "chg1yPct": 22.16,
+        "relStrength1yPct": 15.78,
+        "priceAsOf": "2026-12-04"
+      },
+      "grades": {
+        "growth": "n/a",
+        "value": "A+",
+        "momentum": "A",
+        "profitability": "C+"
+      },
+      "gradeInputs": {
+        "growth": "0/2",
+        "value": "1/3",
+        "momentum": "3/3",
+        "profitability": "4/4"
+      }
+    },
+    {
+      "company": "PDD Holdings Inc.",
+      "ticker": "PDD",
+      "sector": "Consumer Discretionary – Business Services",
+      "price": 83.94,
+      "priceDate": "2026-12-04",
+      "marketCap": "$119.5B",
+      "forwardPE": 6.87,
+      "peg": 0.74,
+      "alsoIn": [
+        "Magic Formula"
+      ],
+      "magicRank": 2,
+      "keyFigures": [
+        {
+          "label": "Earnings yield",
+          "value": "29.8%"
         },
         {
           "label": "Return on capital",
@@ -65,32 +147,32 @@
         },
         {
           "label": "EY rank",
-          "value": "16 of 1212"
+          "value": "12 of 1221"
         },
         {
           "label": "ROC rank",
-          "value": "17 of 1212"
+          "value": "19 of 1221"
         },
         {
           "label": "Combined",
-          "value": "33"
+          "value": "31"
         },
         {
           "label": "EV",
-          "value": "$58.7B"
+          "value": "$52.3B"
         }
       ],
       "drivers": [
-        "Earnings yield: EBIT $15.6B ÷ EV $58.7B = 26.6% (rank 16)",
-        "Return on capital (CNY): EBIT ÷ (net working capital $0M + net PP&E $10.7B) = 982% (rank 17; balance sheet 2026-09-30)",
-        "Combined rank 33 → #1 of 1212"
+        "Earnings yield: EBIT $15.6B ÷ EV $52.3B = 29.8% (rank 12)",
+        "Return on capital (CNY): EBIT ÷ (net working capital $0M + net PP&E $10.7B) = 982% (rank 19; balance sheet 2026-09-30)",
+        "Combined rank 31 → #2 of 1221"
       ],
       "risks": [
         "Return on capital 982% reflects a very small capital base (asset-light), so it overstates the edge",
         "Financials reported in CNY"
       ],
       "analystRating": "Buy (34 analysts)",
-      "priceTarget": 113.89,
+      "priceTarget": 113.79,
       "sourceUrl": [
         "https://stockanalysis.com/stocks/pdd/statistics/",
         "https://stockanalysis.com/stocks/pdd/financials/balance-sheet/?p=quarterly"
@@ -98,7 +180,7 @@
       "revenueGrowth": "n/a",
       "grades": {
         "growth": "D",
-        "value": "B",
+        "value": "B+",
         "momentum": "C-",
         "profitability": "C-"
       },
@@ -110,36 +192,119 @@
       },
       "metrics": {
         "revenueGrowthPct": null,
-        "forwardPE": 7.22,
-        "peg": 0.77,
+        "forwardPE": 6.87,
+        "peg": 0.74,
         "epsGrowth3yPct": 9.86,
-        "evSales": 0.87,
+        "evSales": 0.78,
         "grossMarginPct": 56.679,
         "operatingMarginPct": 23.221,
         "netMarginPct": 20.471,
         "fcfMarginPct": 23.979,
-        "chg3mPct": -0.38,
-        "chg6mPct": -7.51,
-        "chg1yPct": -23.32,
-        "relStrength1yPct": -29.49,
-        "priceAsOf": "2026-11-25"
+        "chg3mPct": 2.1,
+        "chg6mPct": -2.26,
+        "chg1yPct": -28.15,
+        "relStrength1yPct": -34.53,
+        "priceAsOf": "2026-12-04"
+      }
+    },
+    {
+      "company": "BioCryst Pharmaceuticals Inc.",
+      "ticker": "BCRX",
+      "sector": "Health Care – Biotechnology: Biological Products (No Diagnostic Substances)",
+      "price": 7.54,
+      "priceDate": "2026-12-04",
+      "marketCap": "$1.9B",
+      "forwardPE": 11.64,
+      "peg": "n/a",
+      "alsoIn": [],
+      "magicRank": 3,
+      "keyFigures": [
+        {
+          "label": "Earnings yield",
+          "value": "19.6%"
+        },
+        {
+          "label": "Return on capital",
+          "value": "5796%"
+        },
+        {
+          "label": "EY rank",
+          "value": "34 of 1221"
+        },
+        {
+          "label": "ROC rank",
+          "value": "3 of 1221"
+        },
+        {
+          "label": "Combined",
+          "value": "37"
+        },
+        {
+          "label": "EV",
+          "value": "$2.4B"
+        }
+      ],
+      "drivers": [
+        "Earnings yield: EBIT $469M ÷ EV $2.4B = 19.6% (rank 34)",
+        "Return on capital: EBIT ÷ (net working capital $0M + net PP&E $7M) = 5796% (rank 3; balance sheet 2026-09-30)",
+        "Combined rank 37 → #3 of 1221"
+      ],
+      "risks": [
+        "Return on capital 5796% reflects a very small capital base (asset-light), so it overstates the edge"
+      ],
+      "analystRating": "Buy (11 analysts)",
+      "priceTarget": 20.45,
+      "sourceUrl": [
+        "https://stockanalysis.com/stocks/bcrx/statistics/",
+        "https://stockanalysis.com/stocks/bcrx/financials/balance-sheet/?p=quarterly"
+      ],
+      "revenueGrowth": "n/a",
+      "metrics": {
+        "revenueGrowthPct": null,
+        "forwardPE": 11.64,
+        "peg": null,
+        "epsGrowth3yPct": 25.18,
+        "evSales": 2.49,
+        "grossMarginPct": 78.125,
+        "operatingMarginPct": 48.752,
+        "netMarginPct": -37.405,
+        "fcfMarginPct": 38.049,
+        "chg3mPct": -24.3,
+        "chg6mPct": -10.98,
+        "chg1yPct": -3.7,
+        "relStrength1yPct": -10.08,
+        "priceAsOf": "2026-12-04"
+      },
+      "grades": {
+        "growth": "A-",
+        "value": "F",
+        "momentum": "D-",
+        "profitability": "C+"
+      },
+      "gradeInputs": {
+        "growth": "1/2",
+        "value": "2/3",
+        "momentum": "3/3",
+        "profitability": "4/4"
       }
     },
     {
       "company": "Harmony Biosciences Holdings Inc.",
       "ticker": "HRMY",
       "sector": "Health Care – Biotechnology: Pharmaceutical Preparations",
-      "price": 35.26,
-      "priceDate": "2026-11-25",
+      "price": 36.37,
+      "priceDate": "2026-12-04",
       "marketCap": "$2.1B",
-      "forwardPE": 9.38,
-      "peg": 0.35,
-      "alsoIn": [],
-      "magicRank": 2,
+      "forwardPE": 9.61,
+      "peg": 0.36,
+      "alsoIn": [
+        "Magic Formula"
+      ],
+      "magicRank": 4,
       "keyFigures": [
         {
           "label": "Earnings yield",
-          "value": "14.9%"
+          "value": "14.4%"
         },
         {
           "label": "Return on capital",
@@ -147,15 +312,15 @@
         },
         {
           "label": "EY rank",
-          "value": "70 of 1212"
+          "value": "81 of 1221"
         },
         {
           "label": "ROC rank",
-          "value": "2 of 1212"
+          "value": "4 of 1221"
         },
         {
           "label": "Combined",
-          "value": "72"
+          "value": "85"
         },
         {
           "label": "EV",
@@ -163,9 +328,9 @@
         }
       ],
       "drivers": [
-        "Earnings yield: EBIT $219M ÷ EV $1.5B = 14.9% (rank 70)",
-        "Return on capital: EBIT ÷ (net working capital $0M + net PP&E $5M) = 4038% (rank 2; balance sheet 2026-09-30)",
-        "Combined rank 72 → #2 of 1212"
+        "Earnings yield: EBIT $219M ÷ EV $1.5B = 14.4% (rank 81)",
+        "Return on capital: EBIT ÷ (net working capital $0M + net PP&E $5M) = 4038% (rank 4; balance sheet 2026-09-30)",
+        "Combined rank 85 → #4 of 1221"
       ],
       "risks": [
         "Return on capital 4038% reflects a very small capital base (asset-light), so it overstates the edge"
@@ -177,26 +342,10 @@
         "https://stockanalysis.com/stocks/hrmy/financials/balance-sheet/?p=quarterly"
       ],
       "revenueGrowth": "n/a",
-      "metrics": {
-        "revenueGrowthPct": null,
-        "forwardPE": 9.38,
-        "peg": 0.35,
-        "epsGrowth3yPct": 12.05,
-        "evSales": 1.48,
-        "grossMarginPct": 74.03,
-        "operatingMarginPct": 22.172,
-        "netMarginPct": 18.052,
-        "fcfMarginPct": 32.64,
-        "chg3mPct": -9.47,
-        "chg6mPct": 16.95,
-        "chg1yPct": -0.23,
-        "relStrength1yPct": -6.4,
-        "priceAsOf": "2026-11-25"
-      },
       "grades": {
         "growth": "C-",
-        "value": "A",
-        "momentum": "B-",
+        "value": "A-",
+        "momentum": "C-",
         "profitability": "C"
       },
       "gradeInputs": {
@@ -204,26 +353,42 @@
         "value": "3/3",
         "momentum": "3/3",
         "profitability": "4/4"
+      },
+      "metrics": {
+        "revenueGrowthPct": null,
+        "forwardPE": 9.61,
+        "peg": 0.36,
+        "epsGrowth3yPct": 12.05,
+        "evSales": 1.54,
+        "grossMarginPct": 74.03,
+        "operatingMarginPct": 22.172,
+        "netMarginPct": 18.052,
+        "fcfMarginPct": 32.64,
+        "chg3mPct": -13.92,
+        "chg6mPct": 10.35,
+        "chg1yPct": -4.92,
+        "relStrength1yPct": -11.3,
+        "priceAsOf": "2026-12-04"
       }
     },
     {
       "company": "Sandisk Corporation",
       "ticker": "SNDK",
       "sector": "Technology – Electronic Components",
-      "price": 73.61,
-      "priceDate": "2026-11-25",
-      "marketCap": "$97.2B",
-      "forwardPE": 2.78,
-      "peg": 0.07,
+      "price": 102.46,
+      "priceDate": "2026-12-04",
+      "marketCap": "$116.6B",
+      "forwardPE": 3.35,
+      "peg": 0.09,
       "alsoIn": [
         "Growth",
         "Magic Formula"
       ],
-      "magicRank": 3,
+      "magicRank": 5,
       "keyFigures": [
         {
           "label": "Earnings yield",
-          "value": "23.4%"
+          "value": "19.3%"
         },
         {
           "label": "Return on capital",
@@ -231,31 +396,31 @@
         },
         {
           "label": "EY rank",
-          "value": "23 of 1212"
+          "value": "38 of 1221"
         },
         {
           "label": "ROC rank",
-          "value": "57 of 1212"
+          "value": "63 of 1221"
         },
         {
           "label": "Combined",
-          "value": "80"
+          "value": "101"
         },
         {
           "label": "EV",
-          "value": "$89.9B"
+          "value": "$109.3B"
         }
       ],
       "drivers": [
-        "Earnings yield: EBIT $21.1B ÷ EV $89.9B = 23.4% (rank 23)",
-        "Return on capital: EBIT ÷ (net working capital $4.2B + net PP&E $897M) = 413% (rank 57; balance sheet 2026-10-02)",
-        "Combined rank 80 → #3 of 1212"
+        "Earnings yield: EBIT $21.1B ÷ EV $109.3B = 19.3% (rank 38)",
+        "Return on capital: EBIT ÷ (net working capital $4.2B + net PP&E $897M) = 413% (rank 63; balance sheet 2026-10-02)",
+        "Combined rank 101 → #5 of 1221"
       ],
       "risks": [
         "Return on capital 413% reflects a very small capital base (asset-light), so it overstates the edge"
       ],
       "analystRating": "Strong Buy (25 analysts)",
-      "priceTarget": 244.96,
+      "priceTarget": 236.0,
       "sourceUrl": [
         "https://stockanalysis.com/stocks/sndk/statistics/",
         "https://stockanalysis.com/stocks/sndk/financials/balance-sheet/?p=quarterly"
@@ -263,9 +428,9 @@
       "revenueGrowth": "n/a",
       "grades": {
         "growth": "A",
-        "value": "A-",
-        "momentum": "D-",
-        "profitability": "A"
+        "value": "B+",
+        "momentum": "D",
+        "profitability": "A+"
       },
       "gradeInputs": {
         "growth": "1/2",
@@ -275,38 +440,38 @@
       },
       "metrics": {
         "revenueGrowthPct": null,
-        "forwardPE": 2.78,
-        "peg": 0.07,
-        "epsGrowth3yPct": 60.47,
-        "evSales": 3.1,
+        "forwardPE": 3.35,
+        "peg": 0.09,
+        "epsGrowth3yPct": 57.65,
+        "evSales": 3.77,
         "grossMarginPct": 79.952,
         "operatingMarginPct": 72.68,
         "netMarginPct": 67.039,
         "fcfMarginPct": 59.939,
-        "chg3mPct": -60.23,
-        "chg6mPct": -60.18,
-        "chg1yPct": 167.07,
-        "relStrength1yPct": 160.9,
-        "priceAsOf": "2026-11-25"
+        "chg3mPct": -52.89,
+        "chg6mPct": -53.42,
+        "chg1yPct": 284.27,
+        "relStrength1yPct": 277.89,
+        "priceAsOf": "2026-12-04"
       }
     },
     {
       "company": "Full Truck Alliance Co. Ltd.",
       "ticker": "YMM",
       "sector": "Technology – Computer Software: Prepackaged Software",
-      "price": 8.91,
-      "priceDate": "2026-11-25",
-      "marketCap": "$9.5B",
-      "forwardPE": 11.15,
+      "price": 9.09,
+      "priceDate": "2026-12-04",
+      "marketCap": "$9.4B",
+      "forwardPE": 11.13,
       "peg": 0.71,
       "alsoIn": [
         "Magic Formula"
       ],
-      "magicRank": 4,
+      "magicRank": 6,
       "keyFigures": [
         {
           "label": "Earnings yield",
-          "value": "14.7%"
+          "value": "14.8%"
         },
         {
           "label": "Return on capital",
@@ -314,15 +479,15 @@
         },
         {
           "label": "EY rank",
-          "value": "77 of 1212"
+          "value": "77 of 1221"
         },
         {
           "label": "ROC rank",
-          "value": "25 of 1212"
+          "value": "27 of 1221"
         },
         {
           "label": "Combined",
-          "value": "102"
+          "value": "104"
         },
         {
           "label": "EV",
@@ -330,24 +495,24 @@
         }
       ],
       "drivers": [
-        "Earnings yield: EBIT $765M ÷ EV $5.2B = 14.7% (rank 77)",
-        "Return on capital (CNY): EBIT ÷ (net working capital $0M + net PP&E $719M) = 714% (rank 25; balance sheet 2026-09-30)",
-        "Combined rank 102 → #4 of 1212"
+        "Earnings yield: EBIT $765M ÷ EV $5.2B = 14.8% (rank 77)",
+        "Return on capital (CNY): EBIT ÷ (net working capital $0M + net PP&E $719M) = 714% (rank 27; balance sheet 2026-09-30)",
+        "Combined rank 104 → #6 of 1221"
       ],
       "risks": [
         "Return on capital 714% reflects a very small capital base (asset-light), so it overstates the edge",
         "Financials reported in CNY"
       ],
       "analystRating": "Buy (15 analysts)",
-      "priceTarget": 12.54,
+      "priceTarget": 12.52,
       "sourceUrl": [
         "https://stockanalysis.com/stocks/ymm/statistics/",
         "https://stockanalysis.com/stocks/ymm/financials/balance-sheet/?p=quarterly"
       ],
       "revenueGrowth": "n/a",
       "grades": {
-        "growth": "B",
-        "value": "D-",
+        "growth": "B-",
+        "value": "D",
         "momentum": "C+",
         "profitability": "A"
       },
@@ -359,38 +524,119 @@
       },
       "metrics": {
         "revenueGrowthPct": null,
-        "forwardPE": 11.15,
+        "forwardPE": 11.13,
         "peg": 0.71,
         "epsGrowth3yPct": 15.6,
-        "evSales": 2.68,
+        "evSales": 2.66,
         "grossMarginPct": 92.683,
         "operatingMarginPct": 39.435,
         "netMarginPct": 35.888,
         "fcfMarginPct": 60.502,
-        "chg3mPct": 1.71,
-        "chg6mPct": 6.58,
-        "chg1yPct": -18.78,
-        "relStrength1yPct": -24.95,
-        "priceAsOf": "2026-11-25"
+        "chg3mPct": 5.09,
+        "chg6mPct": 2.48,
+        "chg1yPct": -19.34,
+        "relStrength1yPct": -25.72,
+        "priceAsOf": "2026-12-04"
+      }
+    },
+    {
+      "company": "Western Union Company (The)",
+      "ticker": "WU",
+      "sector": "Consumer Discretionary – Business Services",
+      "price": 6.59,
+      "priceDate": "2026-12-04",
+      "marketCap": "$2.1B",
+      "forwardPE": 4.62,
+      "peg": "n/a",
+      "alsoIn": [],
+      "magicRank": 7,
+      "keyFigures": [
+        {
+          "label": "Earnings yield",
+          "value": "15.1%"
+        },
+        {
+          "label": "Return on capital",
+          "value": "646%"
+        },
+        {
+          "label": "EY rank",
+          "value": "73 of 1221"
+        },
+        {
+          "label": "ROC rank",
+          "value": "36 of 1221"
+        },
+        {
+          "label": "Combined",
+          "value": "109"
+        },
+        {
+          "label": "EV",
+          "value": "$3.8B"
+        }
+      ],
+      "drivers": [
+        "Earnings yield: EBIT $582M ÷ EV $3.8B = 15.1% (rank 73)",
+        "Return on capital: EBIT ÷ (net working capital $0M + net PP&E $90M) = 646% (rank 36; balance sheet 2026-09-30)",
+        "Combined rank 109 → #7 of 1221"
+      ],
+      "risks": [
+        "Return on capital 646% reflects a very small capital base (asset-light), so it overstates the edge"
+      ],
+      "analystRating": "Sell (18 analysts)",
+      "priceTarget": 6.73,
+      "sourceUrl": [
+        "https://stockanalysis.com/stocks/wu/statistics/",
+        "https://stockanalysis.com/stocks/wu/financials/balance-sheet/?p=quarterly"
+      ],
+      "revenueGrowth": "n/a",
+      "metrics": {
+        "revenueGrowthPct": null,
+        "forwardPE": 4.62,
+        "peg": null,
+        "epsGrowth3yPct": -3.52,
+        "evSales": 0.96,
+        "grossMarginPct": 34.141,
+        "operatingMarginPct": 14.503,
+        "netMarginPct": 8.317,
+        "fcfMarginPct": 10.28,
+        "chg3mPct": -8.22,
+        "chg6mPct": -14.53,
+        "chg1yPct": -26.2,
+        "relStrength1yPct": -32.58,
+        "priceAsOf": "2026-12-04"
+      },
+      "grades": {
+        "growth": "F",
+        "value": "A",
+        "momentum": "F",
+        "profitability": "F"
+      },
+      "gradeInputs": {
+        "growth": "1/2",
+        "value": "2/3",
+        "momentum": "3/3",
+        "profitability": "4/4"
       }
     },
     {
       "company": "NetEase Inc.",
       "ticker": "NTES",
       "sector": "Technology – Computer Software: Prepackaged Software",
-      "price": 104.26,
-      "priceDate": "2026-11-25",
-      "marketCap": "$68.5B",
-      "forwardPE": 10.96,
+      "price": 104.29,
+      "priceDate": "2026-12-04",
+      "marketCap": "$66.5B",
+      "forwardPE": 10.66,
       "peg": "n/a",
       "alsoIn": [
         "Magic Formula"
       ],
-      "magicRank": 5,
+      "magicRank": 8,
       "keyFigures": [
         {
           "label": "Earnings yield",
-          "value": "14.5%"
+          "value": "15.2%"
         },
         {
           "label": "Return on capital",
@@ -398,32 +644,32 @@
         },
         {
           "label": "EY rank",
-          "value": "80 of 1212"
+          "value": "72 of 1221"
         },
         {
           "label": "ROC rank",
-          "value": "41 of 1212"
+          "value": "47 of 1221"
         },
         {
           "label": "Combined",
-          "value": "121"
+          "value": "119"
         },
         {
           "label": "EV",
-          "value": "$43.7B"
+          "value": "$41.7B"
         }
       ],
       "drivers": [
-        "Earnings yield: EBIT $6.3B ÷ EV $43.7B = 14.5% (rank 80)",
-        "Return on capital (CNY): EBIT ÷ (net working capital $0M + net PP&E $8.0B) = 528% (rank 41; balance sheet 2026-09-30)",
-        "Combined rank 121 → #5 of 1212"
+        "Earnings yield: EBIT $6.3B ÷ EV $41.7B = 15.2% (rank 72)",
+        "Return on capital (CNY): EBIT ÷ (net working capital $0M + net PP&E $8.0B) = 528% (rank 47; balance sheet 2026-09-30)",
+        "Combined rank 119 → #8 of 1221"
       ],
       "risks": [
         "Return on capital 528% reflects a very small capital base (asset-light), so it overstates the edge",
         "Financials reported in CNY"
       ],
       "analystRating": "Strong Buy (32 analysts)",
-      "priceTarget": 153.51,
+      "priceTarget": 152.7,
       "sourceUrl": [
         "https://stockanalysis.com/stocks/ntes/statistics/",
         "https://stockanalysis.com/stocks/ntes/financials/balance-sheet/?p=quarterly"
@@ -431,9 +677,9 @@
       "revenueGrowth": "n/a",
       "grades": {
         "growth": "D-",
-        "value": "C-",
+        "value": "D+",
         "momentum": "F",
-        "profitability": "B-"
+        "profitability": "B"
       },
       "gradeInputs": {
         "growth": "1/2",
@@ -443,38 +689,38 @@
       },
       "metrics": {
         "revenueGrowthPct": null,
-        "forwardPE": 10.96,
+        "forwardPE": 10.66,
         "peg": null,
-        "epsGrowth3yPct": 8.83,
-        "evSales": 2.53,
+        "epsGrowth3yPct": 8.58,
+        "evSales": 2.41,
         "grossMarginPct": 68.194,
         "operatingMarginPct": 36.601,
         "netMarginPct": 27.821,
         "fcfMarginPct": 41.713,
-        "chg3mPct": -19.05,
-        "chg6mPct": -10.54,
-        "chg1yPct": -25.51,
-        "relStrength1yPct": -31.68,
-        "priceAsOf": "2026-11-25"
+        "chg3mPct": -12.57,
+        "chg6mPct": -15.02,
+        "chg1yPct": -25.37,
+        "relStrength1yPct": -31.75,
+        "priceAsOf": "2026-12-04"
       }
     },
     {
       "company": "Corporacion America Airports SA",
       "ticker": "CAAP",
       "sector": "Consumer Discretionary – Aerospace",
-      "price": 22.47,
-      "priceDate": "2026-11-25",
+      "price": 23.11,
+      "priceDate": "2026-12-04",
       "marketCap": "$3.8B",
-      "forwardPE": 8.62,
+      "forwardPE": 8.66,
       "peg": 0.5,
       "alsoIn": [
         "Magic Formula"
       ],
-      "magicRank": 6,
+      "magicRank": 9,
       "keyFigures": [
         {
           "label": "Earnings yield",
-          "value": "13.0%"
+          "value": "12.9%"
         },
         {
           "label": "Return on capital",
@@ -482,15 +728,15 @@
         },
         {
           "label": "EY rank",
-          "value": "96 of 1212"
+          "value": "103 of 1221"
         },
         {
           "label": "ROC rank",
-          "value": "47 of 1212"
+          "value": "52 of 1221"
         },
         {
           "label": "Combined",
-          "value": "143"
+          "value": "155"
         },
         {
           "label": "EV",
@@ -498,9 +744,9 @@
         }
       ],
       "drivers": [
-        "Earnings yield: EBIT $521M ÷ EV $4.0B = 13.0% (rank 96)",
-        "Return on capital: EBIT ÷ (net working capital $0M + net PP&E $102M) = 495% (rank 47; balance sheet 2026-09-30)",
-        "Combined rank 143 → #6 of 1212"
+        "Earnings yield: EBIT $521M ÷ EV $4.0B = 12.9% (rank 103)",
+        "Return on capital: EBIT ÷ (net working capital $0M + net PP&E $102M) = 495% (rank 52; balance sheet 2026-09-30)",
+        "Combined rank 155 → #9 of 1221"
       ],
       "risks": [
         "Return on capital 495% reflects a very small capital base (asset-light), so it overstates the edge"
@@ -514,9 +760,9 @@
       "revenueGrowth": "n/a",
       "grades": {
         "growth": "B+",
-        "value": "A-",
+        "value": "B",
         "momentum": "D+",
-        "profitability": "D-"
+        "profitability": "F"
       },
       "gradeInputs": {
         "growth": "1/2",
@@ -526,34 +772,34 @@
       },
       "metrics": {
         "revenueGrowthPct": null,
-        "forwardPE": 8.62,
+        "forwardPE": 8.66,
         "peg": 0.5,
         "epsGrowth3yPct": 19.6,
-        "evSales": 1.77,
+        "evSales": 1.78,
         "grossMarginPct": 33.112,
         "operatingMarginPct": 22.965,
         "netMarginPct": 14.051,
         "fcfMarginPct": 19.969,
-        "chg3mPct": -9.47,
-        "chg6mPct": -9.98,
-        "chg1yPct": -4.38,
-        "relStrength1yPct": -10.55,
-        "priceAsOf": "2026-11-25"
+        "chg3mPct": -5.33,
+        "chg6mPct": -10.94,
+        "chg1yPct": -11.22,
+        "relStrength1yPct": -17.6,
+        "priceAsOf": "2026-12-04"
       }
     },
     {
       "company": "Wise Group plc",
       "ticker": "WSE",
       "sector": "Industrials – Diversified Commercial Services",
-      "price": 11.68,
-      "priceDate": "2026-11-25",
+      "price": 11.81,
+      "priceDate": "2026-12-04",
       "marketCap": "$11.9B",
-      "forwardPE": 18.64,
+      "forwardPE": 18.62,
       "peg": 1.06,
       "alsoIn": [
         "Magic Formula"
       ],
-      "magicRank": 7,
+      "magicRank": 10,
       "keyFigures": [
         {
           "label": "Earnings yield",
@@ -565,15 +811,15 @@
         },
         {
           "label": "EY rank",
-          "value": "118 of 1212"
+          "value": "124 of 1221"
         },
         {
           "label": "ROC rank",
-          "value": "32 of 1212"
+          "value": "35 of 1221"
         },
         {
           "label": "Combined",
-          "value": "150"
+          "value": "159"
         },
         {
           "label": "EV",
@@ -581,9 +827,9 @@
         }
       ],
       "drivers": [
-        "Earnings yield: EBIT $1.1B ÷ EV $9.3B = 12.0% (rank 118)",
-        "Return on capital: EBIT ÷ (net working capital $0M + net PP&E $207M) = 648% (rank 32; balance sheet 2026-09-30)",
-        "Combined rank 150 → #7 of 1212"
+        "Earnings yield: EBIT $1.1B ÷ EV $9.3B = 12.0% (rank 124)",
+        "Return on capital: EBIT ÷ (net working capital $0M + net PP&E $207M) = 648% (rank 35; balance sheet 2026-09-30)",
+        "Combined rank 159 → #10 of 1221"
       ],
       "risks": [
         "Return on capital 648% reflects a very small capital base (asset-light), so it overstates the edge"
@@ -598,8 +844,8 @@
       "grades": {
         "growth": "B",
         "value": "F",
-        "momentum": "C-",
-        "profitability": "B+"
+        "momentum": "B-",
+        "profitability": "A-"
       },
       "gradeInputs": {
         "growth": "1/2",
@@ -609,39 +855,122 @@
       },
       "metrics": {
         "revenueGrowthPct": null,
-        "forwardPE": 18.64,
+        "forwardPE": 18.62,
         "peg": 1.06,
-        "epsGrowth3yPct": 18.32,
+        "epsGrowth3yPct": 18.62,
         "evSales": 3.34,
         "grossMarginPct": 83.117,
         "operatingMarginPct": 40.038,
         "netMarginPct": 18.506,
         "fcfMarginPct": 228.787,
-        "chg3mPct": -10.64,
-        "chg6mPct": -9.32,
-        "chg1yPct": -2.42,
-        "relStrength1yPct": -8.59,
-        "priceAsOf": "2026-11-25"
+        "chg3mPct": -7.59,
+        "chg6mPct": 6.78,
+        "chg1yPct": 2.7,
+        "relStrength1yPct": -3.68,
+        "priceAsOf": "2026-12-04"
+      }
+    },
+    {
+      "company": "KANZHUN LIMITED American Depository Shares",
+      "ticker": "BZ",
+      "sector": "Technology – Computer Software: Programming Data Processing",
+      "price": 13.91,
+      "priceDate": "2026-12-04",
+      "marketCap": "$5.8B",
+      "forwardPE": 10.73,
+      "peg": 0.87,
+      "alsoIn": [],
+      "magicRank": 11,
+      "keyFigures": [
+        {
+          "label": "Earnings yield",
+          "value": "17.0%"
+        },
+        {
+          "label": "Return on capital",
+          "value": "236%"
+        },
+        {
+          "label": "EY rank",
+          "value": "54 of 1221"
+        },
+        {
+          "label": "ROC rank",
+          "value": "117 of 1221"
+        },
+        {
+          "label": "Combined",
+          "value": "171"
+        },
+        {
+          "label": "EV",
+          "value": "$2.8B"
+        }
+      ],
+      "drivers": [
+        "Earnings yield: EBIT $475M ÷ EV $2.8B = 17.0% (rank 54)",
+        "Return on capital (CNY): EBIT ÷ (net working capital $0M + net PP&E $1.3B) = 236% (rank 117; balance sheet 2026-09-30)",
+        "Combined rank 171 → #11 of 1221"
+      ],
+      "risks": [
+        "Return on capital 236% reflects a very small capital base (asset-light), so it overstates the edge",
+        "Financials reported in CNY",
+        "Stock down 36% in a year: high earnings yield may mean the market expects EBIT to fall"
+      ],
+      "analystRating": "Strong Buy (22 analysts)",
+      "priceTarget": 19.25,
+      "sourceUrl": [
+        "https://stockanalysis.com/stocks/bz/statistics/",
+        "https://stockanalysis.com/stocks/bz/financials/balance-sheet/?p=quarterly"
+      ],
+      "revenueGrowth": "n/a",
+      "grades": {
+        "growth": "C",
+        "value": "D",
+        "momentum": "F",
+        "profitability": "A-"
+      },
+      "gradeInputs": {
+        "growth": "1/2",
+        "value": "3/3",
+        "momentum": "3/3",
+        "profitability": "4/4"
+      },
+      "metrics": {
+        "revenueGrowthPct": null,
+        "forwardPE": 10.73,
+        "peg": 0.87,
+        "epsGrowth3yPct": 12.33,
+        "evSales": 2.09,
+        "grossMarginPct": 86.127,
+        "operatingMarginPct": 35.579,
+        "netMarginPct": 39.611,
+        "fcfMarginPct": 51.349,
+        "chg3mPct": -17.79,
+        "chg6mPct": -2.32,
+        "chg1yPct": -33.98,
+        "relStrength1yPct": -40.36,
+        "priceAsOf": "2026-12-04"
       }
     },
     {
       "company": "SK hynix Inc.",
       "ticker": "SKHY",
       "sector": "Technology – Semiconductors",
-      "price": 111.14,
-      "priceDate": "2026-11-25",
-      "marketCap": "$591.5B",
-      "forwardPE": 3.12,
+      "price": 132.32,
+      "priceDate": "2026-12-04",
+      "marketCap": "$675.8B",
+      "forwardPE": 3.39,
       "peg": "n/a",
       "alsoIn": [
         "Risk It",
         "Magic Formula"
       ],
-      "magicRank": 8,
+      "magicRank": 12,
       "keyFigures": [
         {
           "label": "Earnings yield",
-          "value": "28.5%"
+          "value": "24.6%"
         },
         {
           "label": "Return on capital",
@@ -649,25 +978,25 @@
         },
         {
           "label": "EY rank",
-          "value": "11 of 1212"
+          "value": "19 of 1221"
         },
         {
           "label": "ROC rank",
-          "value": "161 of 1212"
+          "value": "165 of 1221"
         },
         {
           "label": "Combined",
-          "value": "172"
+          "value": "184"
         },
         {
           "label": "EV",
-          "value": "$519.8B"
+          "value": "$603.2B"
         }
       ],
       "drivers": [
-        "Earnings yield: EBIT $148.1B ÷ EV $519.8B = 28.5% (rank 11)",
-        "Return on capital (KRW): EBIT ÷ (net working capital $19.91T + net PP&E $99.48T) = 168% (rank 161; balance sheet 2026-09-30)",
-        "Combined rank 172 → #8 of 1212"
+        "Earnings yield: EBIT $148.1B ÷ EV $603.2B = 24.6% (rank 19)",
+        "Return on capital (KRW): EBIT ÷ (net working capital $19.91T + net PP&E $99.48T) = 168% (rank 165; balance sheet 2026-09-30)",
+        "Combined rank 184 → #12 of 1221"
       ],
       "risks": [
         "Financials reported in KRW"
@@ -681,9 +1010,9 @@
       "revenueGrowth": "n/a",
       "grades": {
         "growth": "A+",
-        "value": "B",
+        "value": "B-",
         "momentum": "F",
-        "profitability": "A-"
+        "profitability": "A"
       },
       "gradeInputs": {
         "growth": "1/2",
@@ -693,454 +1022,38 @@
       },
       "metrics": {
         "revenueGrowthPct": null,
-        "forwardPE": 3.12,
+        "forwardPE": 3.39,
         "peg": null,
-        "epsGrowth3yPct": 117.73,
-        "evSales": 2.61,
+        "epsGrowth3yPct": 117.85,
+        "evSales": 3.03,
         "grossMarginPct": 77.381,
         "operatingMarginPct": 74.5,
         "netMarginPct": 70.137,
         "fcfMarginPct": 45.9,
-        "chg3mPct": -30.33,
+        "chg3mPct": -25.24,
         "chg6mPct": null,
         "chg1yPct": null,
         "relStrength1yPct": null,
-        "priceAsOf": "2026-11-25"
-      }
-    },
-    {
-      "company": "Super Group (SGHC) Limited",
-      "ticker": "SGHC",
-      "sector": "Consumer Discretionary – Services-Misc. Amusement & Recreation",
-      "price": 10.74,
-      "priceDate": "2026-11-25",
-      "marketCap": "$5.6B",
-      "forwardPE": 11.01,
-      "peg": 0.41,
-      "alsoIn": [
-        "Magic Formula"
-      ],
-      "magicRank": 9,
-      "keyFigures": [
-        {
-          "label": "Earnings yield",
-          "value": "11.1%"
-        },
-        {
-          "label": "Return on capital",
-          "value": "523%"
-        },
-        {
-          "label": "EY rank",
-          "value": "143 of 1212"
-        },
-        {
-          "label": "ROC rank",
-          "value": "44 of 1212"
-        },
-        {
-          "label": "Combined",
-          "value": "187"
-        },
-        {
-          "label": "EV",
-          "value": "$5.1B"
-        }
-      ],
-      "drivers": [
-        "Earnings yield: EBIT $563M ÷ EV $5.1B = 11.1% (rank 143)",
-        "Return on capital: EBIT ÷ (net working capital $0M + net PP&E $108M) = 523% (rank 44; balance sheet 2026-09-30)",
-        "Combined rank 187 → #9 of 1212"
-      ],
-      "risks": [
-        "Return on capital 523% reflects a very small capital base (asset-light), so it overstates the edge"
-      ],
-      "analystRating": "Buy (11 analysts)",
-      "priceTarget": 17.0,
-      "sourceUrl": [
-        "https://stockanalysis.com/stocks/sghc/statistics/",
-        "https://stockanalysis.com/stocks/sghc/financials/balance-sheet/?p=quarterly"
-      ],
-      "revenueGrowth": "n/a",
-      "grades": {
-        "growth": "A-",
-        "value": "C+",
-        "momentum": "F",
-        "profitability": "D"
-      },
-      "gradeInputs": {
-        "growth": "1/2",
-        "value": "3/3",
-        "momentum": "3/3",
-        "profitability": "4/4"
-      },
-      "metrics": {
-        "revenueGrowthPct": null,
-        "forwardPE": 11.01,
-        "peg": 0.41,
-        "epsGrowth3yPct": 34.03,
-        "evSales": 2.03,
-        "grossMarginPct": 34.044,
-        "operatingMarginPct": 22.656,
-        "netMarginPct": 16.62,
-        "fcfMarginPct": 17.153,
-        "chg3mPct": -23.01,
-        "chg6mPct": -20.5,
-        "chg1yPct": -8.36,
-        "relStrength1yPct": -14.53,
-        "priceAsOf": "2026-11-25"
-      }
-    },
-    {
-      "company": "WEX Inc.",
-      "ticker": "WEX",
-      "sector": "Consumer Discretionary – Business Services",
-      "price": 184.32,
-      "priceDate": "2026-11-25",
-      "marketCap": "$6.1B",
-      "forwardPE": 8.16,
-      "peg": 0.59,
-      "alsoIn": [
-        "Magic Formula"
-      ],
-      "magicRank": 10,
-      "keyFigures": [
-        {
-          "label": "Earnings yield",
-          "value": "12.6%"
-        },
-        {
-          "label": "Return on capital",
-          "value": "290%"
-        },
-        {
-          "label": "EY rank",
-          "value": "103 of 1212"
-        },
-        {
-          "label": "ROC rank",
-          "value": "88 of 1212"
-        },
-        {
-          "label": "Combined",
-          "value": "191"
-        },
-        {
-          "label": "EV",
-          "value": "$6.1B"
-        }
-      ],
-      "drivers": [
-        "Earnings yield: EBIT $777M ÷ EV $6.1B = 12.6% (rank 103)",
-        "Return on capital: EBIT ÷ (net working capital $0M + net PP&E $267M) = 290% (rank 88; balance sheet 2026-09-30)",
-        "Combined rank 191 → #10 of 1212"
-      ],
-      "risks": [
-        "Return on capital 290% reflects a very small capital base (asset-light), so it overstates the edge"
-      ],
-      "analystRating": "Buy (15 analysts)",
-      "priceTarget": 202.09,
-      "sourceUrl": [
-        "https://stockanalysis.com/stocks/wex/statistics/",
-        "https://stockanalysis.com/stocks/wex/financials/balance-sheet/?p=quarterly"
-      ],
-      "revenueGrowth": "n/a",
-      "grades": {
-        "growth": "B-",
-        "value": "B-",
-        "momentum": "B+",
-        "profitability": "D-"
-      },
-      "gradeInputs": {
-        "growth": "1/2",
-        "value": "3/3",
-        "momentum": "3/3",
-        "profitability": "4/4"
-      },
-      "metrics": {
-        "revenueGrowthPct": null,
-        "forwardPE": 8.16,
-        "peg": 0.59,
-        "epsGrowth3yPct": 14.6,
-        "evSales": 2.13,
-        "grossMarginPct": 73.906,
-        "operatingMarginPct": 26.962,
-        "netMarginPct": 14.047,
-        "fcfMarginPct": -10.11,
-        "chg3mPct": -7.71,
-        "chg6mPct": 22.42,
-        "chg1yPct": 23.19,
-        "relStrength1yPct": 17.02,
-        "priceAsOf": "2026-11-25"
-      }
-    },
-    {
-      "company": "Autohome Inc.",
-      "ticker": "ATHM",
-      "sector": "Technology – EDP Services",
-      "price": 20.82,
-      "priceDate": "2026-11-25",
-      "marketCap": "$2.5B",
-      "forwardPE": 15.06,
-      "peg": "n/a",
-      "alsoIn": [],
-      "magicRank": 11,
-      "keyFigures": [
-        {
-          "label": "Earnings yield",
-          "value": "51.5%"
-        },
-        {
-          "label": "Return on capital",
-          "value": "128%"
-        },
-        {
-          "label": "EY rank",
-          "value": "2 of 1212"
-        },
-        {
-          "label": "ROC rank",
-          "value": "207 of 1212"
-        },
-        {
-          "label": "Combined",
-          "value": "209"
-        },
-        {
-          "label": "EV",
-          "value": "$82M"
-        }
-      ],
-      "drivers": [
-        "Earnings yield: EBIT $42M ÷ EV $82M = 51.5% (rank 2)",
-        "Return on capital (CNY): EBIT ÷ (net working capital $0M + net PP&E $221M) = 128% (rank 207; balance sheet 2026-09-30)",
-        "Combined rank 209 → #11 of 1212"
-      ],
-      "risks": [
-        "Financials reported in CNY"
-      ],
-      "analystRating": "Hold (12 analysts)",
-      "priceTarget": 21.88,
-      "sourceUrl": [
-        "https://stockanalysis.com/stocks/athm/statistics/",
-        "https://stockanalysis.com/stocks/athm/financials/balance-sheet/?p=quarterly"
-      ],
-      "revenueGrowth": "n/a",
-      "metrics": {
-        "revenueGrowthPct": null,
-        "forwardPE": 15.06,
-        "peg": null,
-        "epsGrowth3yPct": -8.67,
-        "evSales": 0.11,
-        "grossMarginPct": 75.84,
-        "operatingMarginPct": 5.644,
-        "netMarginPct": 14.203,
-        "fcfMarginPct": 14.06,
-        "chg3mPct": -4.14,
-        "chg6mPct": 25.5,
-        "chg1yPct": -13.11,
-        "relStrength1yPct": -19.28,
-        "priceAsOf": "2026-11-25"
-      },
-      "grades": {
-        "growth": "F",
-        "value": "C",
-        "momentum": "B-",
-        "profitability": "F"
-      },
-      "gradeInputs": {
-        "growth": "1/2",
-        "value": "2/3",
-        "momentum": "3/3",
-        "profitability": "4/4"
-      }
-    },
-    {
-      "company": "The Cigna Group",
-      "ticker": "CI",
-      "sector": "Health Care – Medical Specialities",
-      "price": 271.42,
-      "priceDate": "2026-11-25",
-      "marketCap": "$71.7B",
-      "forwardPE": 8.36,
-      "peg": 0.9,
-      "alsoIn": [],
-      "magicRank": 12,
-      "keyFigures": [
-        {
-          "label": "Earnings yield",
-          "value": "11.3%"
-        },
-        {
-          "label": "Return on capital",
-          "value": "316%"
-        },
-        {
-          "label": "EY rank",
-          "value": "133 of 1212"
-        },
-        {
-          "label": "ROC rank",
-          "value": "84 of 1212"
-        },
-        {
-          "label": "Combined",
-          "value": "217"
-        },
-        {
-          "label": "EV",
-          "value": "$95.6B"
-        }
-      ],
-      "drivers": [
-        "Earnings yield: EBIT $10.8B ÷ EV $95.6B = 11.3% (rank 133)",
-        "Return on capital: EBIT ÷ (net working capital $0M + net PP&E $3.7B) = 316% (rank 84; balance sheet 2026-09-30)",
-        "Combined rank 217 → #12 of 1212"
-      ],
-      "risks": [
-        "Return on capital 316% reflects a very small capital base (asset-light), so it overstates the edge"
-      ],
-      "analystRating": "Buy (24 analysts)",
-      "priceTarget": 344.4,
-      "sourceUrl": [
-        "https://stockanalysis.com/stocks/ci/statistics/",
-        "https://stockanalysis.com/stocks/ci/financials/balance-sheet/?p=quarterly"
-      ],
-      "revenueGrowth": "n/a",
-      "grades": {
-        "growth": "F",
-        "value": "C+",
-        "momentum": "C+",
-        "profitability": "F"
-      },
-      "gradeInputs": {
-        "growth": "1/2",
-        "value": "3/3",
-        "momentum": "3/3",
-        "profitability": "4/4"
-      },
-      "metrics": {
-        "revenueGrowthPct": null,
-        "forwardPE": 8.36,
-        "peg": 0.9,
-        "epsGrowth3yPct": 7.35,
-        "evSales": 0.33,
-        "grossMarginPct": 9.087,
-        "operatingMarginPct": 3.785,
-        "netMarginPct": 2.092,
-        "fcfMarginPct": 2.887,
-        "chg3mPct": -2.83,
-        "chg6mPct": -5.18,
-        "chg1yPct": -2.44,
-        "relStrength1yPct": -8.61,
-        "priceAsOf": "2026-11-25"
+        "priceAsOf": "2026-12-04"
       }
     }
   ],
   "bench": [
     {
-      "company": "KANZHUN LIMITED American Depository Shares",
-      "ticker": "BZ",
-      "sector": "Technology – Computer Software: Programming Data Processing",
-      "price": 14.34,
-      "priceDate": "2026-11-25",
-      "marketCap": "$6.8B",
-      "forwardPE": 11.13,
-      "peg": 0.9,
-      "alsoIn": [
-        "Magic Formula"
-      ],
+      "company": "DLocal Limited Class A",
+      "ticker": "DLO",
+      "sector": "Consumer Discretionary – Business Services",
+      "price": 12.23,
+      "priceDate": "2026-12-04",
+      "marketCap": "$3.5B",
+      "forwardPE": 11.38,
+      "peg": "n/a",
+      "alsoIn": [],
       "magicRank": 13,
       "keyFigures": [
         {
           "label": "Earnings yield",
-          "value": "12.5%"
-        },
-        {
-          "label": "Return on capital",
-          "value": "236%"
-        },
-        {
-          "label": "EY rank",
-          "value": "106 of 1212"
-        },
-        {
-          "label": "ROC rank",
-          "value": "114 of 1212"
-        },
-        {
-          "label": "Combined",
-          "value": "220"
-        },
-        {
-          "label": "EV",
-          "value": "$3.8B"
-        }
-      ],
-      "drivers": [
-        "Earnings yield: EBIT $475M ÷ EV $3.8B = 12.5% (rank 106)",
-        "Return on capital (CNY): EBIT ÷ (net working capital $0M + net PP&E $1.3B) = 236% (rank 114; balance sheet 2026-09-30)",
-        "Combined rank 220 → #13 of 1212"
-      ],
-      "risks": [
-        "Return on capital 236% reflects a very small capital base (asset-light), so it overstates the edge",
-        "Financials reported in CNY",
-        "Stock down 30% in a year: high earnings yield may mean the market expects EBIT to fall"
-      ],
-      "analystRating": "Strong Buy (22 analysts)",
-      "priceTarget": 19.17,
-      "sourceUrl": [
-        "https://stockanalysis.com/stocks/bz/statistics/",
-        "https://stockanalysis.com/stocks/bz/financials/balance-sheet/?p=quarterly"
-      ],
-      "rank": 1,
-      "revenueGrowth": "n/a",
-      "grades": {
-        "growth": "D+",
-        "value": "F",
-        "momentum": "D-",
-        "profitability": "A-"
-      },
-      "gradeInputs": {
-        "growth": "1/2",
-        "value": "3/3",
-        "momentum": "3/3",
-        "profitability": "4/4"
-      },
-      "metrics": {
-        "revenueGrowthPct": null,
-        "forwardPE": 11.13,
-        "peg": 0.9,
-        "epsGrowth3yPct": 11.53,
-        "evSales": 2.86,
-        "grossMarginPct": 86.127,
-        "operatingMarginPct": 35.579,
-        "netMarginPct": 39.611,
-        "fcfMarginPct": 51.349,
-        "chg3mPct": -11.97,
-        "chg6mPct": 4.29,
-        "chg1yPct": -34.07,
-        "relStrength1yPct": -40.24,
-        "priceAsOf": "2026-11-25"
-      }
-    },
-    {
-      "company": "DLocal Limited Class A",
-      "ticker": "DLO",
-      "sector": "Consumer Discretionary – Business Services",
-      "price": 12.57,
-      "priceDate": "2026-11-25",
-      "marketCap": "$3.7B",
-      "forwardPE": 11.95,
-      "peg": "n/a",
-      "alsoIn": [
-        "Magic Formula"
-      ],
-      "magicRank": 14,
-      "keyFigures": [
-        {
-          "label": "Earnings yield",
-          "value": "9.3%"
+          "value": "9.9%"
         },
         {
           "label": "Return on capital",
@@ -1148,25 +1061,25 @@
         },
         {
           "label": "EY rank",
-          "value": "218 of 1212"
+          "value": "194 of 1221"
         },
         {
           "label": "ROC rank",
-          "value": "3 of 1212"
+          "value": "5 of 1221"
         },
         {
           "label": "Combined",
-          "value": "221"
+          "value": "199"
         },
         {
           "label": "EV",
-          "value": "$2.8B"
+          "value": "$2.6B"
         }
       ],
       "drivers": [
-        "Earnings yield: EBIT $256M ÷ EV $2.8B = 9.3% (rank 218)",
-        "Return on capital: EBIT ÷ (net working capital $0M + net PP&E $7M) = 3753% (rank 3; balance sheet 2026-09-30)",
-        "Combined rank 221 → #14 of 1212"
+        "Earnings yield: EBIT $256M ÷ EV $2.6B = 9.9% (rank 194)",
+        "Return on capital: EBIT ÷ (net working capital $0M + net PP&E $7M) = 3753% (rank 5; balance sheet 2026-09-30)",
+        "Combined rank 199 → #13 of 1221"
       ],
       "risks": [
         "Return on capital 3753% reflects a very small capital base (asset-light), so it overstates the edge"
@@ -1177,12 +1090,12 @@
         "https://stockanalysis.com/stocks/dlo/statistics/",
         "https://stockanalysis.com/stocks/dlo/financials/balance-sheet/?p=quarterly"
       ],
-      "rank": 2,
+      "rank": 1,
       "revenueGrowth": "n/a",
       "grades": {
-        "growth": "B+",
-        "value": "D+",
-        "momentum": "D+",
+        "growth": "B",
+        "value": "C-",
+        "momentum": "D",
         "profitability": "D+"
       },
       "gradeInputs": {
@@ -1193,38 +1106,36 @@
       },
       "metrics": {
         "revenueGrowthPct": null,
-        "forwardPE": 11.95,
+        "forwardPE": 11.38,
         "peg": null,
         "epsGrowth3yPct": 19.36,
-        "evSales": 1.88,
+        "evSales": 1.75,
         "grossMarginPct": 33.548,
         "operatingMarginPct": 17.385,
         "netMarginPct": 14.949,
         "fcfMarginPct": 34.753,
-        "chg3mPct": -19.06,
-        "chg6mPct": 4.23,
-        "chg1yPct": -2.78,
-        "relStrength1yPct": -8.95,
-        "priceAsOf": "2026-11-25"
+        "chg3mPct": -21.17,
+        "chg6mPct": 3.95,
+        "chg1yPct": -9.17,
+        "relStrength1yPct": -15.55,
+        "priceAsOf": "2026-12-04"
       }
     },
     {
       "company": "Adobe Inc.",
       "ticker": "ADBE",
       "sector": "Technology – Computer Software: Prepackaged Software",
-      "price": 232.83,
-      "priceDate": "2026-11-25",
-      "marketCap": "$91.4B",
-      "forwardPE": 8.75,
-      "peg": 0.63,
-      "alsoIn": [
-        "Magic Formula"
-      ],
-      "magicRank": 15,
+      "price": 218.6,
+      "priceDate": "2026-12-04",
+      "marketCap": "$85.1B",
+      "forwardPE": 8.15,
+      "peg": 0.58,
+      "alsoIn": [],
+      "magicRank": 14,
       "keyFigures": [
         {
           "label": "Earnings yield",
-          "value": "10.2%"
+          "value": "10.9%"
         },
         {
           "label": "Return on capital",
@@ -1232,40 +1143,41 @@
         },
         {
           "label": "EY rank",
-          "value": "176 of 1212"
+          "value": "152 of 1221"
         },
         {
           "label": "ROC rank",
-          "value": "52 of 1212"
+          "value": "58 of 1221"
         },
         {
           "label": "Combined",
-          "value": "228"
+          "value": "210"
         },
         {
           "label": "EV",
-          "value": "$92.5B"
+          "value": "$86.2B"
         }
       ],
       "drivers": [
-        "Earnings yield: EBIT $9.4B ÷ EV $92.5B = 10.2% (rank 176)",
-        "Return on capital: EBIT ÷ (net working capital $0M + net PP&E $2.2B) = 438% (rank 52; balance sheet 2026-08-28)",
-        "Combined rank 228 → #15 of 1212"
+        "Earnings yield: EBIT $9.4B ÷ EV $86.2B = 10.9% (rank 152)",
+        "Return on capital: EBIT ÷ (net working capital $0M + net PP&E $2.2B) = 438% (rank 58; balance sheet 2026-08-28)",
+        "Combined rank 210 → #14 of 1221"
       ],
       "risks": [
-        "Return on capital 438% reflects a very small capital base (asset-light), so it overstates the edge"
+        "Return on capital 438% reflects a very small capital base (asset-light), so it overstates the edge",
+        "Stock down 33% in a year: high earnings yield may mean the market expects EBIT to fall"
       ],
       "analystRating": "Hold (39 analysts)",
-      "priceTarget": 266.91,
+      "priceTarget": 264.64,
       "sourceUrl": [
         "https://stockanalysis.com/stocks/adbe/statistics/",
         "https://stockanalysis.com/stocks/adbe/financials/balance-sheet/?p=quarterly"
       ],
-      "rank": 3,
+      "rank": 2,
       "revenueGrowth": "n/a",
       "grades": {
         "growth": "C+",
-        "value": "C-",
+        "value": "C+",
         "momentum": "F",
         "profitability": "B+"
       },
@@ -1277,36 +1189,372 @@
       },
       "metrics": {
         "revenueGrowthPct": null,
-        "forwardPE": 8.75,
-        "peg": 0.63,
+        "forwardPE": 8.15,
+        "peg": 0.58,
         "epsGrowth3yPct": 13.97,
-        "evSales": 3.56,
+        "evSales": 3.32,
         "grossMarginPct": 89.253,
         "operatingMarginPct": 36.323,
         "netMarginPct": 28.048,
         "fcfMarginPct": 40.786,
-        "chg3mPct": -15.0,
-        "chg6mPct": -4.87,
-        "chg1yPct": -27.14,
-        "relStrength1yPct": -33.31,
-        "priceAsOf": "2026-11-25"
+        "chg3mPct": -17.98,
+        "chg6mPct": -15.41,
+        "chg1yPct": -33.5,
+        "relStrength1yPct": -39.88,
+        "priceAsOf": "2026-12-04"
+      }
+    },
+    {
+      "company": "WEX Inc.",
+      "ticker": "WEX",
+      "sector": "Consumer Discretionary – Business Services",
+      "price": 193.09,
+      "priceDate": "2026-12-04",
+      "marketCap": "$6.3B",
+      "forwardPE": 8.5,
+      "peg": 0.61,
+      "alsoIn": [
+        "Magic Formula"
+      ],
+      "magicRank": 15,
+      "keyFigures": [
+        {
+          "label": "Earnings yield",
+          "value": "12.1%"
+        },
+        {
+          "label": "Return on capital",
+          "value": "290%"
+        },
+        {
+          "label": "EY rank",
+          "value": "119 of 1221"
+        },
+        {
+          "label": "ROC rank",
+          "value": "93 of 1221"
+        },
+        {
+          "label": "Combined",
+          "value": "212"
+        },
+        {
+          "label": "EV",
+          "value": "$6.4B"
+        }
+      ],
+      "drivers": [
+        "Earnings yield: EBIT $777M ÷ EV $6.4B = 12.1% (rank 119)",
+        "Return on capital: EBIT ÷ (net working capital $0M + net PP&E $267M) = 290% (rank 93; balance sheet 2026-09-30)",
+        "Combined rank 212 → #15 of 1221"
+      ],
+      "risks": [
+        "Return on capital 290% reflects a very small capital base (asset-light), so it overstates the edge"
+      ],
+      "analystRating": "Buy (15 analysts)",
+      "priceTarget": 202.09,
+      "sourceUrl": [
+        "https://stockanalysis.com/stocks/wex/statistics/",
+        "https://stockanalysis.com/stocks/wex/financials/balance-sheet/?p=quarterly"
+      ],
+      "rank": 3,
+      "revenueGrowth": "n/a",
+      "grades": {
+        "growth": "C+",
+        "value": "C+",
+        "momentum": "A-",
+        "profitability": "D"
+      },
+      "gradeInputs": {
+        "growth": "1/2",
+        "value": "3/3",
+        "momentum": "3/3",
+        "profitability": "4/4"
+      },
+      "metrics": {
+        "revenueGrowthPct": null,
+        "forwardPE": 8.5,
+        "peg": 0.61,
+        "epsGrowth3yPct": 14.6,
+        "evSales": 2.22,
+        "grossMarginPct": 73.906,
+        "operatingMarginPct": 26.962,
+        "netMarginPct": 14.047,
+        "fcfMarginPct": -10.11,
+        "chg3mPct": -0.42,
+        "chg6mPct": 31.47,
+        "chg1yPct": 27.64,
+        "relStrength1yPct": 21.26,
+        "priceAsOf": "2026-12-04"
+      }
+    },
+    {
+      "company": "Super Group (SGHC) Limited",
+      "ticker": "SGHC",
+      "sector": "Consumer Discretionary – Services-Misc. Amusement & Recreation",
+      "price": 11.71,
+      "priceDate": "2026-12-04",
+      "marketCap": "$5.9B",
+      "forwardPE": 11.71,
+      "peg": 0.43,
+      "alsoIn": [
+        "Magic Formula"
+      ],
+      "magicRank": 16,
+      "keyFigures": [
+        {
+          "label": "Earnings yield",
+          "value": "10.4%"
+        },
+        {
+          "label": "Return on capital",
+          "value": "523%"
+        },
+        {
+          "label": "EY rank",
+          "value": "172 of 1221"
+        },
+        {
+          "label": "ROC rank",
+          "value": "50 of 1221"
+        },
+        {
+          "label": "Combined",
+          "value": "222"
+        },
+        {
+          "label": "EV",
+          "value": "$5.4B"
+        }
+      ],
+      "drivers": [
+        "Earnings yield: EBIT $563M ÷ EV $5.4B = 10.4% (rank 172)",
+        "Return on capital: EBIT ÷ (net working capital $0M + net PP&E $108M) = 523% (rank 50; balance sheet 2026-09-30)",
+        "Combined rank 222 → #16 of 1221"
+      ],
+      "risks": [
+        "Return on capital 523% reflects a very small capital base (asset-light), so it overstates the edge"
+      ],
+      "analystRating": "Buy (11 analysts)",
+      "priceTarget": 17.0,
+      "sourceUrl": [
+        "https://stockanalysis.com/stocks/sghc/statistics/",
+        "https://stockanalysis.com/stocks/sghc/financials/balance-sheet/?p=quarterly"
+      ],
+      "rank": 4,
+      "revenueGrowth": "n/a",
+      "grades": {
+        "growth": "A",
+        "value": "C",
+        "momentum": "D+",
+        "profitability": "D-"
+      },
+      "gradeInputs": {
+        "growth": "1/2",
+        "value": "3/3",
+        "momentum": "3/3",
+        "profitability": "4/4"
+      },
+      "metrics": {
+        "revenueGrowthPct": null,
+        "forwardPE": 11.71,
+        "peg": 0.43,
+        "epsGrowth3yPct": 34.03,
+        "evSales": 2.18,
+        "grossMarginPct": 34.044,
+        "operatingMarginPct": 22.656,
+        "netMarginPct": 16.62,
+        "fcfMarginPct": 17.153,
+        "chg3mPct": -16.3,
+        "chg6mPct": -10.2,
+        "chg1yPct": 5.12,
+        "relStrength1yPct": -1.26,
+        "priceAsOf": "2026-12-04"
+      }
+    },
+    {
+      "company": "Autohome Inc.",
+      "ticker": "ATHM",
+      "sector": "Technology – EDP Services",
+      "price": 22.03,
+      "priceDate": "2026-12-04",
+      "marketCap": "$2.6B",
+      "forwardPE": 15.17,
+      "peg": "n/a",
+      "alsoIn": [
+        "Magic Formula"
+      ],
+      "magicRank": 17,
+      "keyFigures": [
+        {
+          "label": "Earnings yield",
+          "value": "28.1%"
+        },
+        {
+          "label": "Return on capital",
+          "value": "128%"
+        },
+        {
+          "label": "EY rank",
+          "value": "14 of 1221"
+        },
+        {
+          "label": "ROC rank",
+          "value": "210 of 1221"
+        },
+        {
+          "label": "Combined",
+          "value": "224"
+        },
+        {
+          "label": "EV",
+          "value": "$150M"
+        }
+      ],
+      "drivers": [
+        "Earnings yield: EBIT $42M ÷ EV $150M = 28.1% (rank 14)",
+        "Return on capital (CNY): EBIT ÷ (net working capital $0M + net PP&E $221M) = 128% (rank 210; balance sheet 2026-09-30)",
+        "Combined rank 224 → #17 of 1221"
+      ],
+      "risks": [
+        "Financials reported in CNY"
+      ],
+      "analystRating": "Hold (12 analysts)",
+      "priceTarget": 21.88,
+      "sourceUrl": [
+        "https://stockanalysis.com/stocks/athm/statistics/",
+        "https://stockanalysis.com/stocks/athm/financials/balance-sheet/?p=quarterly"
+      ],
+      "rank": 5,
+      "revenueGrowth": "n/a",
+      "grades": {
+        "growth": "F",
+        "value": "C",
+        "momentum": "B",
+        "profitability": "D-"
+      },
+      "gradeInputs": {
+        "growth": "1/2",
+        "value": "2/3",
+        "momentum": "3/3",
+        "profitability": "4/4"
+      },
+      "metrics": {
+        "revenueGrowthPct": null,
+        "forwardPE": 15.17,
+        "peg": null,
+        "epsGrowth3yPct": -8.67,
+        "evSales": 0.2,
+        "grossMarginPct": 75.84,
+        "operatingMarginPct": 5.644,
+        "netMarginPct": 14.203,
+        "fcfMarginPct": 14.06,
+        "chg3mPct": 0.0,
+        "chg6mPct": 25.53,
+        "chg1yPct": -5.77,
+        "relStrength1yPct": -12.15,
+        "priceAsOf": "2026-12-04"
+      }
+    },
+    {
+      "company": "The Cigna Group",
+      "ticker": "CI",
+      "sector": "Health Care – Medical Specialities",
+      "price": 273.82,
+      "priceDate": "2026-12-04",
+      "marketCap": "$72.2B",
+      "forwardPE": 8.41,
+      "peg": 0.91,
+      "alsoIn": [
+        "Magic Formula"
+      ],
+      "magicRank": 18,
+      "keyFigures": [
+        {
+          "label": "Earnings yield",
+          "value": "11.3%"
+        },
+        {
+          "label": "Return on capital",
+          "value": "316%"
+        },
+        {
+          "label": "EY rank",
+          "value": "142 of 1221"
+        },
+        {
+          "label": "ROC rank",
+          "value": "89 of 1221"
+        },
+        {
+          "label": "Combined",
+          "value": "231"
+        },
+        {
+          "label": "EV",
+          "value": "$96.0B"
+        }
+      ],
+      "drivers": [
+        "Earnings yield: EBIT $10.8B ÷ EV $96.0B = 11.3% (rank 142)",
+        "Return on capital: EBIT ÷ (net working capital $0M + net PP&E $3.7B) = 316% (rank 89; balance sheet 2026-09-30)",
+        "Combined rank 231 → #18 of 1221"
+      ],
+      "risks": [
+        "Return on capital 316% reflects a very small capital base (asset-light), so it overstates the edge"
+      ],
+      "analystRating": "Buy (24 analysts)",
+      "priceTarget": 344.4,
+      "sourceUrl": [
+        "https://stockanalysis.com/stocks/ci/statistics/",
+        "https://stockanalysis.com/stocks/ci/financials/balance-sheet/?p=quarterly"
+      ],
+      "rank": 6,
+      "revenueGrowth": "n/a",
+      "grades": {
+        "growth": "F",
+        "value": "B-",
+        "momentum": "C+",
+        "profitability": "F"
+      },
+      "gradeInputs": {
+        "growth": "1/2",
+        "value": "3/3",
+        "momentum": "3/3",
+        "profitability": "4/4"
+      },
+      "metrics": {
+        "revenueGrowthPct": null,
+        "forwardPE": 8.41,
+        "peg": 0.91,
+        "epsGrowth3yPct": 7.35,
+        "evSales": 0.34,
+        "grossMarginPct": 9.087,
+        "operatingMarginPct": 3.785,
+        "netMarginPct": 2.092,
+        "fcfMarginPct": 2.887,
+        "chg3mPct": -3.08,
+        "chg6mPct": -2.44,
+        "chg1yPct": 2.01,
+        "relStrength1yPct": -4.37,
+        "priceAsOf": "2026-12-04"
       }
     },
     {
       "company": "Versant Media Group Inc.",
       "ticker": "VSNT",
       "sector": "Industrials – Broadcasting",
-      "price": 35.31,
-      "priceDate": "2026-11-25",
-      "marketCap": "$4.9B",
-      "forwardPE": 5.3,
-      "peg": 0.37,
+      "price": 35.19,
+      "priceDate": "2026-12-04",
+      "marketCap": "$4.8B",
+      "forwardPE": 4.99,
+      "peg": 0.35,
       "alsoIn": [],
-      "magicRank": 16,
+      "magicRank": 19,
       "keyFigures": [
         {
           "label": "Earnings yield",
-          "value": "15.0%"
+          "value": "15.2%"
         },
         {
           "label": "Return on capital",
@@ -1314,25 +1562,25 @@
         },
         {
           "label": "EY rank",
-          "value": "68 of 1212"
+          "value": "71 of 1221"
         },
         {
           "label": "ROC rank",
-          "value": "178 of 1212"
+          "value": "184 of 1221"
         },
         {
           "label": "Combined",
-          "value": "246"
+          "value": "255"
         },
         {
           "label": "EV",
-          "value": "$7.0B"
+          "value": "$6.9B"
         }
       ],
       "drivers": [
-        "Earnings yield: EBIT $1.1B ÷ EV $7.0B = 15.0% (rank 68)",
-        "Return on capital: EBIT ÷ (net working capital $236M + net PP&E $463M) = 150% (rank 178; balance sheet 2026-09-30)",
-        "Combined rank 246 → #16 of 1212"
+        "Earnings yield: EBIT $1.1B ÷ EV $6.9B = 15.2% (rank 71)",
+        "Return on capital: EBIT ÷ (net working capital $236M + net PP&E $463M) = 150% (rank 184; balance sheet 2026-09-30)",
+        "Combined rank 255 → #19 of 1221"
       ],
       "risks": [
         "No data-driven red flags; check whether recent EBIT is sustainable"
@@ -1343,11 +1591,11 @@
         "https://stockanalysis.com/stocks/vsnt/statistics/",
         "https://stockanalysis.com/stocks/vsnt/financials/balance-sheet/?p=quarterly"
       ],
-      "rank": 4,
+      "rank": 7,
       "revenueGrowth": "n/a",
       "grades": {
         "growth": "n/a",
-        "value": "A+",
+        "value": "A",
         "momentum": "F",
         "profitability": "F"
       },
@@ -1359,118 +1607,36 @@
       },
       "metrics": {
         "revenueGrowthPct": null,
-        "forwardPE": 5.3,
-        "peg": 0.37,
+        "forwardPE": 4.99,
+        "peg": 0.35,
         "epsGrowth3yPct": null,
-        "evSales": 1.07,
+        "evSales": 1.06,
         "grossMarginPct": 55.976,
         "operatingMarginPct": 16.098,
         "netMarginPct": 11.094,
         "fcfMarginPct": 25.096,
-        "chg3mPct": -11.44,
-        "chg6mPct": -17.25,
+        "chg3mPct": -8.86,
+        "chg6mPct": -12.51,
         "chg1yPct": null,
         "relStrength1yPct": null,
-        "priceAsOf": "2026-11-25"
-      }
-    },
-    {
-      "company": "Gen Digital Inc.",
-      "ticker": "GEN",
-      "sector": "Technology – Computer Software: Prepackaged Software",
-      "price": 30.17,
-      "priceDate": "2026-11-25",
-      "marketCap": "$18.1B",
-      "forwardPE": 9.76,
-      "peg": 1.14,
-      "alsoIn": [],
-      "magicRank": 17,
-      "keyFigures": [
-        {
-          "label": "Earnings yield",
-          "value": "8.8%"
-        },
-        {
-          "label": "Return on capital",
-          "value": "3252%"
-        },
-        {
-          "label": "EY rank",
-          "value": "247 of 1212"
-        },
-        {
-          "label": "ROC rank",
-          "value": "5 of 1212"
-        },
-        {
-          "label": "Combined",
-          "value": "252"
-        },
-        {
-          "label": "EV",
-          "value": "$25.6B"
-        }
-      ],
-      "drivers": [
-        "Earnings yield: EBIT $2.3B ÷ EV $25.6B = 8.8% (rank 247)",
-        "Return on capital: EBIT ÷ (net working capital $0M + net PP&E $69M) = 3252% (rank 5; balance sheet 2026-10-02)",
-        "Combined rank 252 → #17 of 1212"
-      ],
-      "risks": [
-        "Return on capital 3252% reflects a very small capital base (asset-light), so it overstates the edge"
-      ],
-      "analystRating": "Buy (11 analysts)",
-      "priceTarget": 32.28,
-      "sourceUrl": [
-        "https://stockanalysis.com/stocks/gen/statistics/",
-        "https://stockanalysis.com/stocks/gen/financials/balance-sheet/?p=quarterly"
-      ],
-      "rank": 5,
-      "revenueGrowth": "n/a",
-      "grades": {
-        "growth": "C",
-        "value": "F",
-        "momentum": "A-",
-        "profitability": "B"
-      },
-      "gradeInputs": {
-        "growth": "1/2",
-        "value": "3/3",
-        "momentum": "3/3",
-        "profitability": "4/4"
-      },
-      "metrics": {
-        "revenueGrowthPct": null,
-        "forwardPE": 9.76,
-        "peg": 1.14,
-        "epsGrowth3yPct": 12.19,
-        "evSales": 4.9,
-        "grossMarginPct": 77.41,
-        "operatingMarginPct": 43.229,
-        "netMarginPct": 23.068,
-        "fcfMarginPct": 33.741,
-        "chg3mPct": 2.93,
-        "chg6mPct": 21.56,
-        "chg1yPct": 13.08,
-        "relStrength1yPct": 6.91,
-        "priceAsOf": "2026-11-25"
+        "priceAsOf": "2026-12-04"
       }
     },
     {
       "company": "GoDaddy Inc.",
       "ticker": "GDDY",
       "sector": "Technology – EDP Services",
-      "price": 105.14,
-      "priceDate": "2026-11-25",
-      "marketCap": "$12.5B",
-      "forwardPE": 11.62,
-      "peg": 0.65,
+      "price": 100.62,
+      "priceDate": "2026-12-04",
+      "marketCap": "$12.2B",
+      "forwardPE": 11.35,
+      "peg": "n/a",
       "alsoIn": [],
-      "magicRank": 18,
+      "magicRank": 20,
       "keyFigures": [
         {
           "label": "Earnings yield",
-          "value": "8.9%"
+          "value": "9.1%"
         },
         {
           "label": "Return on capital",
@@ -1478,11 +1644,11 @@
         },
         {
           "label": "EY rank",
-          "value": "241 of 1212"
+          "value": "238 of 1221"
         },
         {
           "label": "ROC rank",
-          "value": "27 of 1212"
+          "value": "30 of 1221"
         },
         {
           "label": "Combined",
@@ -1490,277 +1656,30 @@
         },
         {
           "label": "EV",
-          "value": "$15.2B"
+          "value": "$14.9B"
         }
       ],
       "drivers": [
-        "Earnings yield: EBIT $1.3B ÷ EV $15.2B = 8.9% (rank 241)",
-        "Return on capital: EBIT ÷ (net working capital $0M + net PP&E $197M) = 686% (rank 27; balance sheet 2026-09-30)",
-        "Combined rank 268 → #18 of 1212"
+        "Earnings yield: EBIT $1.3B ÷ EV $14.9B = 9.1% (rank 238)",
+        "Return on capital: EBIT ÷ (net working capital $0M + net PP&E $197M) = 686% (rank 30; balance sheet 2026-09-30)",
+        "Combined rank 268 → #20 of 1221"
       ],
       "risks": [
         "Return on capital 686% reflects a very small capital base (asset-light), so it overstates the edge"
       ],
       "analystRating": "Buy (18 analysts)",
-      "priceTarget": 118.94,
+      "priceTarget": 118.19,
       "sourceUrl": [
         "https://stockanalysis.com/stocks/gddy/statistics/",
         "https://stockanalysis.com/stocks/gddy/financials/balance-sheet/?p=quarterly"
       ],
-      "rank": 6,
-      "revenueGrowth": "n/a",
-      "grades": {
-        "growth": "C+",
-        "value": "D-",
-        "momentum": "B",
-        "profitability": "C"
-      },
-      "gradeInputs": {
-        "growth": "1/2",
-        "value": "3/3",
-        "momentum": "3/3",
-        "profitability": "4/4"
-      },
-      "metrics": {
-        "revenueGrowthPct": null,
-        "forwardPE": 11.62,
-        "peg": 0.65,
-        "epsGrowth3yPct": 14.37,
-        "evSales": 2.93,
-        "grossMarginPct": 63.747,
-        "operatingMarginPct": 26.051,
-        "netMarginPct": 18.562,
-        "fcfMarginPct": 33.66,
-        "chg3mPct": 5.36,
-        "chg6mPct": 16.23,
-        "chg1yPct": -16.82,
-        "relStrength1yPct": -22.99,
-        "priceAsOf": "2026-11-25"
-      }
-    },
-    {
-      "company": "Supernus Inc.",
-      "ticker": "SUPN",
-      "sector": "Health Care – Biotechnology: Pharmaceutical Preparations",
-      "price": 30.59,
-      "priceDate": "2026-11-25",
-      "marketCap": "$6.4B",
-      "forwardPE": 9.61,
-      "peg": 0.73,
-      "alsoIn": [],
-      "magicRank": 19,
-      "keyFigures": [
-        {
-          "label": "Earnings yield",
-          "value": "9.8%"
-        },
-        {
-          "label": "Return on capital",
-          "value": "340%"
-        },
-        {
-          "label": "EY rank",
-          "value": "195 of 1212"
-        },
-        {
-          "label": "ROC rank",
-          "value": "75 of 1212"
-        },
-        {
-          "label": "Combined",
-          "value": "270"
-        },
-        {
-          "label": "EV",
-          "value": "$6.6B"
-        }
-      ],
-      "drivers": [
-        "Earnings yield: EBIT $645M ÷ EV $6.6B = 9.8% (rank 195)",
-        "Return on capital: EBIT ÷ (net working capital $0M + net PP&E $187M) = 340% (rank 75; balance sheet 2026-09-30)",
-        "Combined rank 270 → #19 of 1212"
-      ],
-      "risks": [
-        "Return on capital 340% reflects a very small capital base (asset-light), so it overstates the edge"
-      ],
-      "analystRating": "Strong Buy (8 analysts)",
-      "priceTarget": 54.13,
-      "sourceUrl": [
-        "https://stockanalysis.com/stocks/supn/statistics/",
-        "https://stockanalysis.com/stocks/supn/financials/balance-sheet/?p=quarterly"
-      ],
-      "rank": 7,
-      "revenueGrowth": "n/a",
-      "grades": {
-        "growth": "A-",
-        "value": "F",
-        "momentum": "F",
-        "profitability": "B-"
-      },
-      "gradeInputs": {
-        "growth": "1/2",
-        "value": "3/3",
-        "momentum": "3/3",
-        "profitability": "4/4"
-      },
-      "metrics": {
-        "revenueGrowthPct": null,
-        "forwardPE": 9.61,
-        "peg": 0.73,
-        "epsGrowth3yPct": 21.06,
-        "evSales": 4.8,
-        "grossMarginPct": 85.735,
-        "operatingMarginPct": 46.943,
-        "netMarginPct": 32.751,
-        "fcfMarginPct": 2.256,
-        "chg3mPct": -14.96,
-        "chg6mPct": -18.49,
-        "chg1yPct": -7.58,
-        "relStrength1yPct": -13.75,
-        "priceAsOf": "2026-11-25"
-      }
-    },
-    {
-      "company": "Gartner Inc.",
-      "ticker": "IT",
-      "sector": "Consumer Discretionary – Other Consumer Services",
-      "price": 184.8,
-      "priceDate": "2026-11-25",
-      "marketCap": "$11.8B",
-      "forwardPE": 11.53,
-      "peg": 0.71,
-      "alsoIn": [],
-      "magicRank": 20,
-      "keyFigures": [
-        {
-          "label": "Earnings yield",
-          "value": "9.7%"
-        },
-        {
-          "label": "Return on capital",
-          "value": "330%"
-        },
-        {
-          "label": "EY rank",
-          "value": "201 of 1212"
-        },
-        {
-          "label": "ROC rank",
-          "value": "78 of 1212"
-        },
-        {
-          "label": "Combined",
-          "value": "279"
-        },
-        {
-          "label": "EV",
-          "value": "$13.4B"
-        }
-      ],
-      "drivers": [
-        "Earnings yield: EBIT $1.3B ÷ EV $13.4B = 9.7% (rank 201)",
-        "Return on capital: EBIT ÷ (net working capital $0M + net PP&E $394M) = 330% (rank 78; balance sheet 2026-09-30)",
-        "Combined rank 279 → #20 of 1212"
-      ],
-      "risks": [
-        "Return on capital 330% reflects a very small capital base (asset-light), so it overstates the edge"
-      ],
-      "analystRating": "Hold (15 analysts)",
-      "priceTarget": 201.46,
-      "sourceUrl": [
-        "https://stockanalysis.com/stocks/it/statistics/",
-        "https://stockanalysis.com/stocks/it/financials/balance-sheet/?p=quarterly"
-      ],
       "rank": 8,
       "revenueGrowth": "n/a",
       "grades": {
-        "growth": "D+",
-        "value": "D",
+        "growth": "B-",
+        "value": "F",
         "momentum": "C",
-        "profitability": "D+"
-      },
-      "gradeInputs": {
-        "growth": "1/2",
-        "value": "3/3",
-        "momentum": "3/3",
-        "profitability": "4/4"
-      },
-      "metrics": {
-        "revenueGrowthPct": null,
-        "forwardPE": 11.53,
-        "peg": 0.71,
-        "epsGrowth3yPct": 11.72,
-        "evSales": 2.09,
-        "grossMarginPct": 70.176,
-        "operatingMarginPct": 20.263,
-        "netMarginPct": 14.81,
-        "fcfMarginPct": 20.093,
-        "chg3mPct": -5.61,
-        "chg6mPct": 15.49,
-        "chg1yPct": -21.49,
-        "relStrength1yPct": -27.66,
-        "priceAsOf": "2026-11-25"
-      }
-    },
-    {
-      "company": "CGI Inc.",
-      "ticker": "GIB",
-      "sector": "Consumer Discretionary – Professional Services",
-      "price": 83.46,
-      "priceDate": "2026-11-25",
-      "marketCap": "$17.1B",
-      "forwardPE": 12.26,
-      "peg": "n/a",
-      "alsoIn": [],
-      "magicRank": 21,
-      "keyFigures": [
-        {
-          "label": "Earnings yield",
-          "value": "9.7%"
-        },
-        {
-          "label": "Return on capital",
-          "value": "314%"
-        },
-        {
-          "label": "EY rank",
-          "value": "198 of 1212"
-        },
-        {
-          "label": "ROC rank",
-          "value": "85 of 1212"
-        },
-        {
-          "label": "Combined",
-          "value": "283"
-        },
-        {
-          "label": "EV",
-          "value": "$19.6B"
-        }
-      ],
-      "drivers": [
-        "Earnings yield: EBIT $1.9B ÷ EV $19.6B = 9.7% (rank 198)",
-        "Return on capital (CAD): EBIT ÷ (net working capital $0M + net PP&E $862M) = 314% (rank 85; balance sheet 2026-09-30)",
-        "Combined rank 283 → #21 of 1212"
-      ],
-      "risks": [
-        "Return on capital 314% reflects a very small capital base (asset-light), so it overstates the edge",
-        "Financials reported in CAD"
-      ],
-      "analystRating": "Buy (15 analysts)",
-      "priceTarget": 89.0,
-      "sourceUrl": [
-        "https://stockanalysis.com/stocks/gib/statistics/",
-        "https://stockanalysis.com/stocks/gib/financials/balance-sheet/?p=quarterly"
-      ],
-      "rank": 9,
-      "revenueGrowth": "n/a",
-      "grades": {
-        "growth": "F",
-        "value": "C-",
-        "momentum": "B+",
-        "profitability": "F"
+        "profitability": "C"
       },
       "gradeInputs": {
         "growth": "1/2",
@@ -1770,36 +1689,118 @@
       },
       "metrics": {
         "revenueGrowthPct": null,
-        "forwardPE": 12.26,
+        "forwardPE": 11.35,
         "peg": null,
-        "epsGrowth3yPct": 8.18,
-        "evSales": 1.68,
-        "grossMarginPct": 20.483,
-        "operatingMarginPct": 16.321,
-        "netMarginPct": 10.937,
-        "fcfMarginPct": 14.245,
-        "chg3mPct": 12.03,
-        "chg6mPct": 24.62,
-        "chg1yPct": -6.42,
-        "relStrength1yPct": -12.59,
-        "priceAsOf": "2026-11-25"
+        "epsGrowth3yPct": 18.21,
+        "evSales": 2.87,
+        "grossMarginPct": 63.747,
+        "operatingMarginPct": 26.051,
+        "netMarginPct": 18.562,
+        "fcfMarginPct": 33.66,
+        "chg3mPct": -0.68,
+        "chg6mPct": 18.6,
+        "chg1yPct": -22.75,
+        "relStrength1yPct": -29.13,
+        "priceAsOf": "2026-12-04"
+      }
+    },
+    {
+      "company": "Open Text Corporation",
+      "ticker": "OTEX",
+      "sector": "Technology – EDP Services",
+      "price": 22.53,
+      "priceDate": "2026-12-04",
+      "marketCap": "$5.3B",
+      "forwardPE": 5.78,
+      "peg": "n/a",
+      "alsoIn": [],
+      "magicRank": 21,
+      "keyFigures": [
+        {
+          "label": "Earnings yield",
+          "value": "11.6%"
+        },
+        {
+          "label": "Return on capital",
+          "value": "181%"
+        },
+        {
+          "label": "EY rank",
+          "value": "130 of 1221"
+        },
+        {
+          "label": "ROC rank",
+          "value": "150 of 1221"
+        },
+        {
+          "label": "Combined",
+          "value": "280"
+        },
+        {
+          "label": "EV",
+          "value": "$10.3B"
+        }
+      ],
+      "drivers": [
+        "Earnings yield: EBIT $1.2B ÷ EV $10.3B = 11.6% (rank 130)",
+        "Return on capital: EBIT ÷ (net working capital $0M + net PP&E $662M) = 181% (rank 150; balance sheet 2026-09-30)",
+        "Combined rank 280 → #21 of 1221"
+      ],
+      "risks": [
+        "Stock down 33% in a year: high earnings yield may mean the market expects EBIT to fall"
+      ],
+      "analystRating": "Hold (12 analysts)",
+      "priceTarget": 28.14,
+      "sourceUrl": [
+        "https://stockanalysis.com/stocks/otex/statistics/",
+        "https://stockanalysis.com/stocks/otex/financials/balance-sheet/?p=quarterly"
+      ],
+      "rank": 9,
+      "revenueGrowth": "n/a",
+      "grades": {
+        "growth": "n/a",
+        "value": "B",
+        "momentum": "D-",
+        "profitability": "C-"
+      },
+      "gradeInputs": {
+        "growth": "0/2",
+        "value": "2/3",
+        "momentum": "3/3",
+        "profitability": "4/4"
+      },
+      "metrics": {
+        "revenueGrowthPct": null,
+        "forwardPE": 5.78,
+        "peg": null,
+        "epsGrowth3yPct": null,
+        "evSales": 1.99,
+        "grossMarginPct": 77.185,
+        "operatingMarginPct": 23.023,
+        "netMarginPct": 12.544,
+        "fcfMarginPct": 16.262,
+        "chg3mPct": -5.93,
+        "chg6mPct": -4.74,
+        "chg1yPct": -33.28,
+        "relStrength1yPct": -39.66,
+        "priceAsOf": "2026-12-04"
       }
     },
     {
       "company": "Bausch Health Companies Inc.",
       "ticker": "BHC",
       "sector": "Health Care – Biotechnology: Pharmaceutical Preparations",
-      "price": 8.52,
-      "priceDate": "2026-11-25",
-      "marketCap": "$3.2B",
-      "forwardPE": 1.99,
+      "price": 9.26,
+      "priceDate": "2026-12-04",
+      "marketCap": "$3.5B",
+      "forwardPE": 2.12,
       "peg": "n/a",
       "alsoIn": [],
       "magicRank": 22,
       "keyFigures": [
         {
           "label": "Earnings yield",
-          "value": "14.1%"
+          "value": "13.9%"
         },
         {
           "label": "Return on capital",
@@ -1807,25 +1808,25 @@
         },
         {
           "label": "EY rank",
-          "value": "83 of 1212"
+          "value": "85 of 1221"
         },
         {
           "label": "ROC rank",
-          "value": "201 of 1212"
+          "value": "204 of 1221"
         },
         {
           "label": "Combined",
-          "value": "284"
+          "value": "289"
         },
         {
           "label": "EV",
-          "value": "$21.5B"
+          "value": "$21.7B"
         }
       ],
       "drivers": [
-        "Earnings yield: EBIT $3.0B ÷ EV $21.5B = 14.1% (rank 83)",
-        "Return on capital: EBIT ÷ (net working capital $174M + net PP&E $2.1B) = 132% (rank 201; balance sheet 2026-09-30)",
-        "Combined rank 284 → #22 of 1212"
+        "Earnings yield: EBIT $3.0B ÷ EV $21.7B = 13.9% (rank 85)",
+        "Return on capital: EBIT ÷ (net working capital $174M + net PP&E $2.1B) = 132% (rank 204; balance sheet 2026-09-30)",
+        "Combined rank 289 → #22 of 1221"
       ],
       "risks": [
         "No data-driven red flags; check whether recent EBIT is sustainable"
@@ -1840,7 +1841,7 @@
       "revenueGrowth": "n/a",
       "grades": {
         "growth": "F",
-        "value": "A",
+        "value": "A-",
         "momentum": "A+",
         "profitability": "D"
       },
@@ -1852,36 +1853,282 @@
       },
       "metrics": {
         "revenueGrowthPct": null,
-        "forwardPE": 1.99,
+        "forwardPE": 2.12,
         "peg": null,
         "epsGrowth3yPct": -5.34,
-        "evSales": 1.93,
+        "evSales": 1.95,
         "grossMarginPct": 72.618,
         "operatingMarginPct": 27.184,
         "netMarginPct": -7.568,
         "fcfMarginPct": 16.782,
-        "chg3mPct": 26.6,
-        "chg6mPct": 55.76,
-        "chg1yPct": 34.81,
-        "relStrength1yPct": 28.64,
-        "priceAsOf": "2026-11-25"
+        "chg3mPct": 41.16,
+        "chg6mPct": 76.05,
+        "chg1yPct": 25.47,
+        "relStrength1yPct": 19.09,
+        "priceAsOf": "2026-12-04"
+      }
+    },
+    {
+      "company": "Gen Digital Inc.",
+      "ticker": "GEN",
+      "sector": "Technology – Computer Software: Prepackaged Software",
+      "price": 32.27,
+      "priceDate": "2026-12-04",
+      "marketCap": "$19.1B",
+      "forwardPE": 10.34,
+      "peg": 1.2,
+      "alsoIn": [],
+      "magicRank": 23,
+      "keyFigures": [
+        {
+          "label": "Earnings yield",
+          "value": "8.5%"
+        },
+        {
+          "label": "Return on capital",
+          "value": "3252%"
+        },
+        {
+          "label": "EY rank",
+          "value": "282 of 1221"
+        },
+        {
+          "label": "ROC rank",
+          "value": "7 of 1221"
+        },
+        {
+          "label": "Combined",
+          "value": "289"
+        },
+        {
+          "label": "EV",
+          "value": "$26.7B"
+        }
+      ],
+      "drivers": [
+        "Earnings yield: EBIT $2.3B ÷ EV $26.7B = 8.5% (rank 282)",
+        "Return on capital: EBIT ÷ (net working capital $0M + net PP&E $69M) = 3252% (rank 7; balance sheet 2026-10-02)",
+        "Combined rank 289 → #23 of 1221"
+      ],
+      "risks": [
+        "Return on capital 3252% reflects a very small capital base (asset-light), so it overstates the edge"
+      ],
+      "analystRating": "Buy (11 analysts)",
+      "priceTarget": 32.28,
+      "sourceUrl": [
+        "https://stockanalysis.com/stocks/gen/statistics/",
+        "https://stockanalysis.com/stocks/gen/financials/balance-sheet/?p=quarterly"
+      ],
+      "rank": 11,
+      "revenueGrowth": "n/a",
+      "grades": {
+        "growth": "C",
+        "value": "F",
+        "momentum": "B+",
+        "profitability": "B"
+      },
+      "gradeInputs": {
+        "growth": "1/2",
+        "value": "3/3",
+        "momentum": "3/3",
+        "profitability": "4/4"
+      },
+      "metrics": {
+        "revenueGrowthPct": null,
+        "forwardPE": 10.34,
+        "peg": 1.2,
+        "epsGrowth3yPct": 12.19,
+        "evSales": 5.1,
+        "grossMarginPct": 77.41,
+        "operatingMarginPct": 43.229,
+        "netMarginPct": 23.068,
+        "fcfMarginPct": 33.741,
+        "chg3mPct": 5.29,
+        "chg6mPct": 21.68,
+        "chg1yPct": 19.25,
+        "relStrength1yPct": 12.87,
+        "priceAsOf": "2026-12-04"
+      }
+    },
+    {
+      "company": "Supernus Inc.",
+      "ticker": "SUPN",
+      "sector": "Health Care – Biotechnology: Pharmaceutical Preparations",
+      "price": 31.33,
+      "priceDate": "2026-12-04",
+      "marketCap": "$6.5B",
+      "forwardPE": 9.78,
+      "peg": 0.75,
+      "alsoIn": [],
+      "magicRank": 24,
+      "keyFigures": [
+        {
+          "label": "Earnings yield",
+          "value": "9.6%"
+        },
+        {
+          "label": "Return on capital",
+          "value": "340%"
+        },
+        {
+          "label": "EY rank",
+          "value": "211 of 1221"
+        },
+        {
+          "label": "ROC rank",
+          "value": "80 of 1221"
+        },
+        {
+          "label": "Combined",
+          "value": "291"
+        },
+        {
+          "label": "EV",
+          "value": "$6.7B"
+        }
+      ],
+      "drivers": [
+        "Earnings yield: EBIT $645M ÷ EV $6.7B = 9.6% (rank 211)",
+        "Return on capital: EBIT ÷ (net working capital $0M + net PP&E $187M) = 340% (rank 80; balance sheet 2026-09-30)",
+        "Combined rank 291 → #24 of 1221"
+      ],
+      "risks": [
+        "Return on capital 340% reflects a very small capital base (asset-light), so it overstates the edge"
+      ],
+      "analystRating": "Strong Buy (8 analysts)",
+      "priceTarget": 54.13,
+      "sourceUrl": [
+        "https://stockanalysis.com/stocks/supn/statistics/",
+        "https://stockanalysis.com/stocks/supn/financials/balance-sheet/?p=quarterly"
+      ],
+      "rank": 12,
+      "revenueGrowth": "n/a",
+      "grades": {
+        "growth": "A-",
+        "value": "F",
+        "momentum": "F",
+        "profitability": "B"
+      },
+      "gradeInputs": {
+        "growth": "1/2",
+        "value": "3/3",
+        "momentum": "3/3",
+        "profitability": "4/4"
+      },
+      "metrics": {
+        "revenueGrowthPct": null,
+        "forwardPE": 9.78,
+        "peg": 0.75,
+        "epsGrowth3yPct": 21.06,
+        "evSales": 4.88,
+        "grossMarginPct": 85.735,
+        "operatingMarginPct": 46.943,
+        "netMarginPct": 32.751,
+        "fcfMarginPct": 2.256,
+        "chg3mPct": -10.33,
+        "chg6mPct": -16.34,
+        "chg1yPct": -9.45,
+        "relStrength1yPct": -15.83,
+        "priceAsOf": "2026-12-04"
+      }
+    },
+    {
+      "company": "Gartner Inc.",
+      "ticker": "IT",
+      "sector": "Consumer Discretionary – Other Consumer Services",
+      "price": 189.74,
+      "priceDate": "2026-12-04",
+      "marketCap": "$12.0B",
+      "forwardPE": 11.72,
+      "peg": 0.72,
+      "alsoIn": [],
+      "magicRank": 25,
+      "keyFigures": [
+        {
+          "label": "Earnings yield",
+          "value": "9.6%"
+        },
+        {
+          "label": "Return on capital",
+          "value": "330%"
+        },
+        {
+          "label": "EY rank",
+          "value": "212 of 1221"
+        },
+        {
+          "label": "ROC rank",
+          "value": "83 of 1221"
+        },
+        {
+          "label": "Combined",
+          "value": "295"
+        },
+        {
+          "label": "EV",
+          "value": "$13.6B"
+        }
+      ],
+      "drivers": [
+        "Earnings yield: EBIT $1.3B ÷ EV $13.6B = 9.6% (rank 212)",
+        "Return on capital: EBIT ÷ (net working capital $0M + net PP&E $394M) = 330% (rank 83; balance sheet 2026-09-30)",
+        "Combined rank 295 → #25 of 1221"
+      ],
+      "risks": [
+        "Return on capital 330% reflects a very small capital base (asset-light), so it overstates the edge"
+      ],
+      "analystRating": "Hold (15 analysts)",
+      "priceTarget": 201.46,
+      "sourceUrl": [
+        "https://stockanalysis.com/stocks/it/statistics/",
+        "https://stockanalysis.com/stocks/it/financials/balance-sheet/?p=quarterly"
+      ],
+      "rank": 13,
+      "revenueGrowth": "n/a",
+      "grades": {
+        "growth": "D+",
+        "value": "D-",
+        "momentum": "B-",
+        "profitability": "D+"
+      },
+      "gradeInputs": {
+        "growth": "1/2",
+        "value": "3/3",
+        "momentum": "3/3",
+        "profitability": "4/4"
+      },
+      "metrics": {
+        "revenueGrowthPct": null,
+        "forwardPE": 11.72,
+        "peg": 0.72,
+        "epsGrowth3yPct": 11.72,
+        "evSales": 2.12,
+        "grossMarginPct": 70.176,
+        "operatingMarginPct": 20.263,
+        "netMarginPct": 14.81,
+        "fcfMarginPct": 20.093,
+        "chg3mPct": 1.78,
+        "chg6mPct": 15.08,
+        "chg1yPct": -18.25,
+        "relStrength1yPct": -24.63,
+        "priceAsOf": "2026-12-04"
       }
     },
     {
       "company": "Pediatrix Medical Group Inc.",
       "ticker": "MD",
       "sector": "Health Care – Hospital/Nursing Management",
-      "price": 30.48,
-      "priceDate": "2026-11-25",
+      "price": 30.58,
+      "priceDate": "2026-12-04",
       "marketCap": "$2.3B",
-      "forwardPE": 12.39,
+      "forwardPE": 12.37,
       "peg": "n/a",
       "alsoIn": [],
-      "magicRank": 23,
+      "magicRank": 26,
       "keyFigures": [
         {
           "label": "Earnings yield",
-          "value": "9.4%"
+          "value": "9.5%"
         },
         {
           "label": "Return on capital",
@@ -1889,15 +2136,15 @@
         },
         {
           "label": "EY rank",
-          "value": "209 of 1212"
+          "value": "217 of 1221"
         },
         {
           "label": "ROC rank",
-          "value": "76 of 1212"
+          "value": "81 of 1221"
         },
         {
           "label": "Combined",
-          "value": "285"
+          "value": "298"
         },
         {
           "label": "EV",
@@ -1905,9 +2152,9 @@
         }
       ],
       "drivers": [
-        "Earnings yield: EBIT $238M ÷ EV $2.5B = 9.4% (rank 209)",
-        "Return on capital: EBIT ÷ (net working capital $0M + net PP&E $71M) = 335% (rank 76; balance sheet 2026-09-30)",
-        "Combined rank 285 → #23 of 1212"
+        "Earnings yield: EBIT $238M ÷ EV $2.5B = 9.5% (rank 217)",
+        "Return on capital: EBIT ÷ (net working capital $0M + net PP&E $71M) = 335% (rank 81; balance sheet 2026-09-30)",
+        "Combined rank 298 → #26 of 1221"
       ],
       "risks": [
         "Return on capital 335% reflects a very small capital base (asset-light), so it overstates the edge"
@@ -1918,11 +2165,11 @@
         "https://stockanalysis.com/stocks/md/statistics/",
         "https://stockanalysis.com/stocks/md/financials/balance-sheet/?p=quarterly"
       ],
-      "rank": 11,
+      "rank": 14,
       "revenueGrowth": "n/a",
       "grades": {
-        "growth": "D-",
-        "value": "C",
+        "growth": "D",
+        "value": "C-",
         "momentum": "A",
         "profitability": "F"
       },
@@ -1934,200 +2181,36 @@
       },
       "metrics": {
         "revenueGrowthPct": null,
-        "forwardPE": 12.39,
+        "forwardPE": 12.37,
         "peg": null,
         "epsGrowth3yPct": 9.18,
-        "evSales": 1.29,
+        "evSales": 1.28,
         "grossMarginPct": 26.118,
         "operatingMarginPct": 12.147,
         "netMarginPct": 7.661,
         "fcfMarginPct": 10.698,
-        "chg3mPct": 12.93,
-        "chg6mPct": 43.37,
-        "chg1yPct": 23.65,
-        "relStrength1yPct": 17.48,
-        "priceAsOf": "2026-11-25"
-      }
-    },
-    {
-      "company": "Open Text Corporation",
-      "ticker": "OTEX",
-      "sector": "Technology – EDP Services",
-      "price": 23.71,
-      "priceDate": "2026-11-25",
-      "marketCap": "$5.7B",
-      "forwardPE": 6.15,
-      "peg": "n/a",
-      "alsoIn": [],
-      "magicRank": 24,
-      "keyFigures": [
-        {
-          "label": "Earnings yield",
-          "value": "11.2%"
-        },
-        {
-          "label": "Return on capital",
-          "value": "181%"
-        },
-        {
-          "label": "EY rank",
-          "value": "140 of 1212"
-        },
-        {
-          "label": "ROC rank",
-          "value": "146 of 1212"
-        },
-        {
-          "label": "Combined",
-          "value": "286"
-        },
-        {
-          "label": "EV",
-          "value": "$10.7B"
-        }
-      ],
-      "drivers": [
-        "Earnings yield: EBIT $1.2B ÷ EV $10.7B = 11.2% (rank 140)",
-        "Return on capital: EBIT ÷ (net working capital $0M + net PP&E $662M) = 181% (rank 146; balance sheet 2026-09-30)",
-        "Combined rank 286 → #24 of 1212"
-      ],
-      "risks": [
-        "No data-driven red flags; check whether recent EBIT is sustainable"
-      ],
-      "analystRating": "Hold (12 analysts)",
-      "priceTarget": 28.14,
-      "sourceUrl": [
-        "https://stockanalysis.com/stocks/otex/statistics/",
-        "https://stockanalysis.com/stocks/otex/financials/balance-sheet/?p=quarterly"
-      ],
-      "rank": 12,
-      "revenueGrowth": "n/a",
-      "grades": {
-        "growth": "n/a",
-        "value": "B+",
-        "momentum": "D",
-        "profitability": "C-"
-      },
-      "gradeInputs": {
-        "growth": "0/2",
-        "value": "2/3",
-        "momentum": "3/3",
-        "profitability": "4/4"
-      },
-      "metrics": {
-        "revenueGrowthPct": null,
-        "forwardPE": 6.15,
-        "peg": null,
-        "epsGrowth3yPct": null,
-        "evSales": 2.05,
-        "grossMarginPct": 77.185,
-        "operatingMarginPct": 23.023,
-        "netMarginPct": 12.544,
-        "fcfMarginPct": 16.262,
-        "chg3mPct": -2.67,
-        "chg6mPct": 1.02,
-        "chg1yPct": -29.79,
-        "relStrength1yPct": -35.96,
-        "priceAsOf": "2026-11-25"
-      }
-    },
-    {
-      "company": "Altria Group Inc.",
-      "ticker": "MO",
-      "sector": "Health Care –  Medicinal Chemicals and Botanical Products ",
-      "price": 76.28,
-      "priceDate": "2026-11-25",
-      "marketCap": "$127.9B",
-      "forwardPE": 13.05,
-      "peg": 3.06,
-      "alsoIn": [],
-      "magicRank": 25,
-      "keyFigures": [
-        {
-          "label": "Earnings yield",
-          "value": "8.5%"
-        },
-        {
-          "label": "Return on capital",
-          "value": "750%"
-        },
-        {
-          "label": "EY rank",
-          "value": "274 of 1212"
-        },
-        {
-          "label": "ROC rank",
-          "value": "22 of 1212"
-        },
-        {
-          "label": "Combined",
-          "value": "296"
-        },
-        {
-          "label": "EV",
-          "value": "$149.3B"
-        }
-      ],
-      "drivers": [
-        "Earnings yield: EBIT $12.6B ÷ EV $149.3B = 8.5% (rank 274)",
-        "Return on capital: EBIT ÷ (net working capital $0M + net PP&E $1.7B) = 750% (rank 22; balance sheet 2026-09-30)",
-        "Combined rank 296 → #25 of 1212"
-      ],
-      "risks": [
-        "Return on capital 750% reflects a very small capital base (asset-light), so it overstates the edge"
-      ],
-      "analystRating": "Hold (10 analysts)",
-      "priceTarget": 73.57,
-      "sourceUrl": [
-        "https://stockanalysis.com/stocks/mo/statistics/",
-        "https://stockanalysis.com/stocks/mo/financials/balance-sheet/?p=quarterly"
-      ],
-      "rank": 13,
-      "revenueGrowth": "n/a",
-      "grades": {
-        "growth": "F",
-        "value": "F",
-        "momentum": "A-",
-        "profitability": "B"
-      },
-      "gradeInputs": {
-        "growth": "1/2",
-        "value": "3/3",
-        "momentum": "3/3",
-        "profitability": "4/4"
-      },
-      "metrics": {
-        "revenueGrowthPct": null,
-        "forwardPE": 13.05,
-        "peg": 3.06,
-        "epsGrowth3yPct": 4.57,
-        "evSales": 7.23,
-        "grossMarginPct": 72.434,
-        "operatingMarginPct": 61.244,
-        "netMarginPct": 39.333,
-        "fcfMarginPct": 43.961,
-        "chg3mPct": 12.06,
-        "chg6mPct": 3.22,
-        "chg1yPct": 30.75,
-        "relStrength1yPct": 24.58,
-        "priceAsOf": "2026-11-25"
+        "chg3mPct": 13.13,
+        "chg6mPct": 36.7,
+        "chg1yPct": 37.19,
+        "relStrength1yPct": 30.81,
+        "priceAsOf": "2026-12-04"
       }
     },
     {
       "company": "Match Group Inc.",
       "ticker": "MTCH",
       "sector": "Technology – Computer Software: Programming Data Processing",
-      "price": 41.07,
-      "priceDate": "2026-11-25",
-      "marketCap": "$9.7B",
-      "forwardPE": 14.84,
-      "peg": 0.9,
+      "price": 41.96,
+      "priceDate": "2026-12-04",
+      "marketCap": "$9.5B",
+      "forwardPE": 14.62,
+      "peg": 0.89,
       "alsoIn": [],
-      "magicRank": 26,
+      "magicRank": 27,
       "keyFigures": [
         {
           "label": "Earnings yield",
-          "value": "8.6%"
+          "value": "8.7%"
         },
         {
           "label": "Return on capital",
@@ -2135,25 +2218,25 @@
         },
         {
           "label": "EY rank",
-          "value": "268 of 1212"
+          "value": "269 of 1221"
         },
         {
           "label": "ROC rank",
-          "value": "30 of 1212"
+          "value": "33 of 1221"
         },
         {
           "label": "Combined",
-          "value": "298"
+          "value": "302"
         },
         {
           "label": "EV",
-          "value": "$12.6B"
+          "value": "$12.5B"
         }
       ],
       "drivers": [
-        "Earnings yield: EBIT $1.1B ÷ EV $12.6B = 8.6% (rank 268)",
-        "Return on capital: EBIT ÷ (net working capital $0M + net PP&E $157M) = 668% (rank 30; balance sheet 2026-09-30)",
-        "Combined rank 298 → #26 of 1212"
+        "Earnings yield: EBIT $1.1B ÷ EV $12.5B = 8.7% (rank 269)",
+        "Return on capital: EBIT ÷ (net working capital $0M + net PP&E $157M) = 668% (rank 33; balance sheet 2026-09-30)",
+        "Combined rank 302 → #27 of 1221"
       ],
       "risks": [
         "Return on capital 668% reflects a very small capital base (asset-light), so it overstates the edge"
@@ -2164,13 +2247,13 @@
         "https://stockanalysis.com/stocks/mtch/statistics/",
         "https://stockanalysis.com/stocks/mtch/financials/balance-sheet/?p=quarterly"
       ],
-      "rank": 14,
+      "rank": 15,
       "revenueGrowth": "n/a",
       "grades": {
-        "growth": "C-",
+        "growth": "D+",
         "value": "F",
         "momentum": "B",
-        "profitability": "C+"
+        "profitability": "B-"
       },
       "gradeInputs": {
         "growth": "1/2",
@@ -2180,19 +2263,102 @@
       },
       "metrics": {
         "revenueGrowthPct": null,
-        "forwardPE": 14.84,
-        "peg": 0.9,
+        "forwardPE": 14.62,
+        "peg": 0.89,
         "epsGrowth3yPct": 11.9,
-        "evSales": 3.62,
+        "evSales": 3.58,
         "grossMarginPct": 75.869,
         "operatingMarginPct": 31.059,
         "netMarginPct": 20.692,
         "fcfMarginPct": 32.694,
-        "chg3mPct": -2.63,
-        "chg6mPct": 14.72,
-        "chg1yPct": 23.0,
-        "relStrength1yPct": 16.83,
-        "priceAsOf": "2026-11-25"
+        "chg3mPct": 0.24,
+        "chg6mPct": 20.71,
+        "chg1yPct": 23.85,
+        "relStrength1yPct": 17.47,
+        "priceAsOf": "2026-12-04"
+      }
+    },
+    {
+      "company": "CGI Inc.",
+      "ticker": "GIB",
+      "sector": "Consumer Discretionary – Professional Services",
+      "price": 85.73,
+      "priceDate": "2026-12-04",
+      "marketCap": "$17.5B",
+      "forwardPE": 12.54,
+      "peg": "n/a",
+      "alsoIn": [],
+      "magicRank": 28,
+      "keyFigures": [
+        {
+          "label": "Earnings yield",
+          "value": "9.5%"
+        },
+        {
+          "label": "Return on capital",
+          "value": "314%"
+        },
+        {
+          "label": "EY rank",
+          "value": "213 of 1221"
+        },
+        {
+          "label": "ROC rank",
+          "value": "90 of 1221"
+        },
+        {
+          "label": "Combined",
+          "value": "303"
+        },
+        {
+          "label": "EV",
+          "value": "$20.0B"
+        }
+      ],
+      "drivers": [
+        "Earnings yield: EBIT $1.9B ÷ EV $20.0B = 9.5% (rank 213)",
+        "Return on capital (CAD): EBIT ÷ (net working capital $0M + net PP&E $862M) = 314% (rank 90; balance sheet 2026-09-30)",
+        "Combined rank 303 → #28 of 1221"
+      ],
+      "risks": [
+        "Return on capital 314% reflects a very small capital base (asset-light), so it overstates the edge",
+        "Financials reported in CAD"
+      ],
+      "analystRating": "Buy (15 analysts)",
+      "priceTarget": 90.65,
+      "sourceUrl": [
+        "https://stockanalysis.com/stocks/gib/statistics/",
+        "https://stockanalysis.com/stocks/gib/financials/balance-sheet/?p=quarterly"
+      ],
+      "rank": 16,
+      "revenueGrowth": "n/a",
+      "grades": {
+        "growth": "D-",
+        "value": "D+",
+        "momentum": "B+",
+        "profitability": "F"
+      },
+      "gradeInputs": {
+        "growth": "1/2",
+        "value": "2/3",
+        "momentum": "3/3",
+        "profitability": "4/4"
+      },
+      "metrics": {
+        "revenueGrowthPct": null,
+        "forwardPE": 12.54,
+        "peg": null,
+        "epsGrowth3yPct": 8.18,
+        "evSales": 1.71,
+        "grossMarginPct": 20.483,
+        "operatingMarginPct": 16.321,
+        "netMarginPct": 10.937,
+        "fcfMarginPct": 14.245,
+        "chg3mPct": 16.4,
+        "chg6mPct": 27.14,
+        "chg1yPct": -6.3,
+        "relStrength1yPct": -12.68,
+        "priceAsOf": "2026-12-04"
       }
     },
     {
@@ -2200,12 +2366,12 @@
       "ticker": "ERIC",
       "sector": "Technology – Radio And Television Broadcasting And Communications Equipment",
       "price": 10.34,
-      "priceDate": "2026-11-25",
-      "marketCap": "$33.8B",
-      "forwardPE": 17.77,
+      "priceDate": "2026-12-04",
+      "marketCap": "$33.6B",
+      "forwardPE": 17.84,
       "peg": "n/a",
       "alsoIn": [],
-      "magicRank": 27,
+      "magicRank": 29,
       "keyFigures": [
         {
           "label": "Earnings yield",
@@ -2217,41 +2383,41 @@
         },
         {
           "label": "EY rank",
-          "value": "178 of 1212"
+          "value": "181 of 1221"
         },
         {
           "label": "ROC rank",
-          "value": "121 of 1212"
+          "value": "125 of 1221"
         },
         {
           "label": "Combined",
-          "value": "299"
+          "value": "306"
         },
         {
           "label": "EV",
-          "value": "$32.5B"
+          "value": "$32.3B"
         }
       ],
       "drivers": [
-        "Earnings yield: EBIT $3.3B ÷ EV $32.5B = 10.2% (rank 178)",
-        "Return on capital (SEK): EBIT ÷ (net working capital $0M + net PP&E $16.0B) = 206% (rank 121; balance sheet 2026-09-30)",
-        "Combined rank 299 → #27 of 1212"
+        "Earnings yield: EBIT $3.3B ÷ EV $32.3B = 10.2% (rank 181)",
+        "Return on capital (SEK): EBIT ÷ (net working capital $0M + net PP&E $16.0B) = 206% (rank 125; balance sheet 2026-09-30)",
+        "Combined rank 306 → #29 of 1221"
       ],
       "risks": [
         "Return on capital 206% reflects a very small capital base (asset-light), so it overstates the edge",
         "Financials reported in SEK"
       ],
       "analystRating": "Sell (7 analysts)",
-      "priceTarget": 9.52,
+      "priceTarget": 9.55,
       "sourceUrl": [
         "https://stockanalysis.com/stocks/eric/statistics/",
         "https://stockanalysis.com/stocks/eric/financials/balance-sheet/?p=quarterly"
       ],
-      "rank": 15,
+      "rank": 17,
       "revenueGrowth": "n/a",
       "grades": {
         "growth": "F",
-        "value": "D",
+        "value": "D-",
         "momentum": "C",
         "profitability": "F"
       },
@@ -2263,274 +2429,107 @@
       },
       "metrics": {
         "revenueGrowthPct": null,
-        "forwardPE": 17.77,
+        "forwardPE": 17.84,
         "peg": null,
         "epsGrowth3yPct": -6.26,
-        "evSales": 1.41,
+        "evSales": 1.4,
         "grossMarginPct": 48.014,
         "operatingMarginPct": 14.302,
         "netMarginPct": 8.364,
         "fcfMarginPct": 12.721,
-        "chg3mPct": -0.39,
-        "chg6mPct": -23.41,
-        "chg1yPct": 8.84,
-        "relStrength1yPct": 2.67,
-        "priceAsOf": "2026-11-25"
+        "chg3mPct": 2.38,
+        "chg6mPct": -22.55,
+        "chg1yPct": 8.61,
+        "relStrength1yPct": 2.23,
+        "priceAsOf": "2026-12-04"
       }
     },
     {
-      "company": "Micron Technology Inc.",
-      "ticker": "MU",
-      "sector": "Technology – Semiconductors",
-      "price": 601.25,
-      "priceDate": "2026-11-25",
-      "marketCap": "$734.2B",
-      "forwardPE": 3.69,
-      "peg": 0.06,
-      "alsoIn": [
-        "Growth"
-      ],
-      "magicRank": 28,
-      "keyFigures": [
-        {
-          "label": "Earnings yield",
-          "value": "14.9%"
-        },
-        {
-          "label": "Return on capital",
-          "value": "119%"
-        },
-        {
-          "label": "EY rank",
-          "value": "71 of 1212"
-        },
-        {
-          "label": "ROC rank",
-          "value": "229 of 1212"
-        },
-        {
-          "label": "Combined",
-          "value": "300"
-        },
-        {
-          "label": "EV",
-          "value": "$666.0B"
-        }
-      ],
-      "drivers": [
-        "Earnings yield: EBIT $99.3B ÷ EV $666.0B = 14.9% (rank 71)",
-        "Return on capital: EBIT ÷ (net working capital $20.2B + net PP&E $63.3B) = 119% (rank 229; balance sheet 2026-09-03)",
-        "Combined rank 300 → #28 of 1212"
-      ],
-      "risks": [
-        "No data-driven red flags; check whether recent EBIT is sustainable"
-      ],
-      "analystRating": "Strong Buy (49 analysts)",
-      "priceTarget": 1529.69,
-      "sourceUrl": [
-        "https://stockanalysis.com/stocks/mu/statistics/",
-        "https://stockanalysis.com/stocks/mu/financials/balance-sheet/?p=quarterly"
-      ],
-      "rank": 16,
-      "revenueGrowth": "n/a",
-      "grades": {
-        "growth": "A",
-        "value": "B-",
-        "momentum": "D",
-        "profitability": "A+"
-      },
-      "gradeInputs": {
-        "growth": "1/2",
-        "value": "3/3",
-        "momentum": "3/3",
-        "profitability": "4/4"
-      },
-      "metrics": {
-        "revenueGrowthPct": null,
-        "forwardPE": 3.69,
-        "peg": 0.06,
-        "epsGrowth3yPct": 38.79,
-        "evSales": 5.0,
-        "grossMarginPct": 80.716,
-        "operatingMarginPct": 74.586,
-        "netMarginPct": 63.796,
-        "fcfMarginPct": 44.271,
-        "chg3mPct": -35.56,
-        "chg6mPct": -19.94,
-        "chg1yPct": 167.78,
-        "relStrength1yPct": 161.61,
-        "priceAsOf": "2026-11-25"
-      }
-    },
-    {
-      "company": "Omnicom Group Inc.",
-      "ticker": "OMC",
-      "sector": "Consumer Discretionary – Advertising",
-      "price": 90.7,
-      "priceDate": "2026-11-25",
-      "marketCap": "$25.2B",
-      "forwardPE": 8.53,
-      "peg": 0.66,
-      "alsoIn": [],
-      "magicRank": 29,
-      "keyFigures": [
-        {
-          "label": "Earnings yield",
-          "value": "11.0%"
-        },
-        {
-          "label": "Return on capital",
-          "value": "168%"
-        },
-        {
-          "label": "EY rank",
-          "value": "148 of 1212"
-        },
-        {
-          "label": "ROC rank",
-          "value": "162 of 1212"
-        },
-        {
-          "label": "Combined",
-          "value": "310"
-        },
-        {
-          "label": "EV",
-          "value": "$32.7B"
-        }
-      ],
-      "drivers": [
-        "Earnings yield: EBIT $3.6B ÷ EV $32.7B = 11.0% (rank 148)",
-        "Return on capital: EBIT ÷ (net working capital $0M + net PP&E $2.1B) = 168% (rank 162; balance sheet 2026-09-30)",
-        "Combined rank 310 → #29 of 1212"
-      ],
-      "risks": [
-        "No data-driven red flags; check whether recent EBIT is sustainable"
-      ],
-      "analystRating": "Buy (13 analysts)",
-      "priceTarget": 102.25,
-      "sourceUrl": [
-        "https://stockanalysis.com/stocks/omc/statistics/",
-        "https://stockanalysis.com/stocks/omc/financials/balance-sheet/?p=quarterly"
-      ],
-      "rank": 17,
-      "revenueGrowth": "n/a",
-      "grades": {
-        "growth": "C",
-        "value": "B+",
-        "momentum": "A",
-        "profitability": "F"
-      },
-      "gradeInputs": {
-        "growth": "1/2",
-        "value": "3/3",
-        "momentum": "3/3",
-        "profitability": "4/4"
-      },
-      "metrics": {
-        "revenueGrowthPct": null,
-        "forwardPE": 8.53,
-        "peg": 0.66,
-        "epsGrowth3yPct": 13.43,
-        "evSales": 1.32,
-        "grossMarginPct": 19.332,
-        "operatingMarginPct": 14.485,
-        "netMarginPct": 2.847,
-        "fcfMarginPct": 11.566,
-        "chg3mPct": 2.83,
-        "chg6mPct": 21.05,
-        "chg1yPct": 24.5,
-        "relStrength1yPct": 18.33,
-        "priceAsOf": "2026-11-25"
-      }
-    },
-    {
-      "company": "Intuit Inc.",
-      "ticker": "INTU",
-      "sector": "Technology – Computer Software: Prepackaged Software",
-      "price": 271.72,
-      "priceDate": "2026-11-25",
-      "marketCap": "$71.6B",
-      "forwardPE": 11.58,
-      "peg": 0.77,
+      "company": "Altria Group Inc.",
+      "ticker": "MO",
+      "sector": "Health Care –  Medicinal Chemicals and Botanical Products ",
+      "price": 79.28,
+      "priceDate": "2026-12-04",
+      "marketCap": "$131.9B",
+      "forwardPE": 13.43,
+      "peg": 3.15,
       "alsoIn": [],
       "magicRank": 30,
       "keyFigures": [
         {
           "label": "Earnings yield",
-          "value": "8.8%"
+          "value": "8.2%"
         },
         {
           "label": "Return on capital",
-          "value": "382%"
+          "value": "750%"
         },
         {
           "label": "EY rank",
-          "value": "248 of 1212"
+          "value": "291 of 1221"
         },
         {
           "label": "ROC rank",
-          "value": "66 of 1212"
+          "value": "24 of 1221"
         },
         {
           "label": "Combined",
-          "value": "314"
+          "value": "315"
         },
         {
           "label": "EV",
-          "value": "$74.0B"
+          "value": "$153.2B"
         }
       ],
       "drivers": [
-        "Earnings yield: EBIT $6.5B ÷ EV $74.0B = 8.8% (rank 248)",
-        "Return on capital: EBIT ÷ (net working capital $0M + net PP&E $1.7B) = 382% (rank 66; balance sheet 2026-10-31)",
-        "Combined rank 314 → #30 of 1212"
+        "Earnings yield: EBIT $12.6B ÷ EV $153.2B = 8.2% (rank 291)",
+        "Return on capital: EBIT ÷ (net working capital $0M + net PP&E $1.7B) = 750% (rank 24; balance sheet 2026-09-30)",
+        "Combined rank 315 → #30 of 1221"
       ],
       "risks": [
-        "Return on capital 382% reflects a very small capital base (asset-light), so it overstates the edge",
-        "Stock down 57% in a year: high earnings yield may mean the market expects EBIT to fall"
+        "Return on capital 750% reflects a very small capital base (asset-light), so it overstates the edge"
       ],
-      "analystRating": "Buy (35 analysts)",
-      "priceTarget": 356.83,
+      "analystRating": "Hold (10 analysts)",
+      "priceTarget": 74.43,
       "sourceUrl": [
-        "https://stockanalysis.com/stocks/intu/statistics/",
-        "https://stockanalysis.com/stocks/intu/financials/balance-sheet/?p=quarterly"
+        "https://stockanalysis.com/stocks/mo/statistics/",
+        "https://stockanalysis.com/stocks/mo/financials/balance-sheet/?p=quarterly"
       ],
       "rank": 18,
       "revenueGrowth": "n/a",
-      "metrics": {
-        "revenueGrowthPct": null,
-        "forwardPE": 11.58,
-        "peg": 0.77,
-        "epsGrowth3yPct": 5.51,
-        "evSales": 3.38,
-        "grossMarginPct": 80.627,
-        "operatingMarginPct": 29.758,
-        "netMarginPct": 21.969,
-        "fcfMarginPct": 41.297,
-        "chg3mPct": -23.99,
-        "chg6mPct": -15.07,
-        "chg1yPct": -58.07,
-        "relStrength1yPct": -64.24,
-        "priceAsOf": "2026-11-25"
-      },
       "grades": {
         "growth": "F",
         "value": "F",
-        "momentum": "F",
-        "profitability": "B-"
+        "momentum": "A-",
+        "profitability": "B+"
       },
       "gradeInputs": {
         "growth": "1/2",
         "value": "3/3",
         "momentum": "3/3",
         "profitability": "4/4"
+      },
+      "metrics": {
+        "revenueGrowthPct": null,
+        "forwardPE": 13.43,
+        "peg": 3.15,
+        "epsGrowth3yPct": 4.62,
+        "evSales": 7.43,
+        "grossMarginPct": 72.434,
+        "operatingMarginPct": 61.244,
+        "netMarginPct": 39.333,
+        "fcfMarginPct": 43.961,
+        "chg3mPct": 15.1,
+        "chg6mPct": 12.29,
+        "chg1yPct": 35.89,
+        "relStrength1yPct": 29.51,
+        "priceAsOf": "2026-12-04"
       }
     }
   ],
   "grading": {
-    "asOf": "2026-11-28",
-    "spy1yPct": 6.17,
+    "asOf": "2026-12-05",
+    "spy1yPct": 6.38,
     "pool": "30 stocks (this list's picks + bench)",
     "scale": "Percentile rank within the pool: A+ top 3%, A 90-97, A- 83-90, B+ 77-83, B 70-77, B- 63-70, C+ 57-63, C 50-57, C- 43-50, D+ 37-43, D 30-37, D- 23-30, F bottom 23%.",
     "inputs": {
