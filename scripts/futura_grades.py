@@ -87,7 +87,7 @@ def fnum(v):
 def sa_stats(ticker):
     """Return {id: hover/raw string} from the StockAnalysis statistics page."""
     html = get(f"https://stockanalysis.com/stocks/{ticker.lower()}/statistics/")
-    items = re.findall(r'\{id:"([^"]+)",title:"[^"]+",value:"([^"]*)",hover:"([^"]*)"', html)
+    items = re.findall(r'\{id:"([^"]+)",title:"[^"]+",value:"([^"]*)"(?:,hover:"([^"]*)")?', html)
     if not items:
         raise RuntimeError("no statistics data found")
     return {k: (hv if hv not in ("", None) else v) for k, v, hv in items}

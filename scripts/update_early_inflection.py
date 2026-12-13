@@ -204,7 +204,7 @@ def sa_industries():
 
 def sa_stats(t):
     h = get(f"https://stockanalysis.com/stocks/{t.lower()}/statistics/")
-    items = re.findall(r'\{id:"([^"]+)",title:"[^"]+",value:"([^"]*)",hover:"([^"]*)"', h)
+    items = re.findall(r'\{id:"([^"]+)",title:"[^"]+",value:"([^"]*)"(?:,hover:"([^"]*)")?', h)
     if not items:
         raise RuntimeError("no statistics data")
     return {k: (hv if hv not in ("", None) else v) for k, v, hv in items}
