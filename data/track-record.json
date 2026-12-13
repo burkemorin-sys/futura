@@ -2,7 +2,7 @@
  "schemaVersion": 1,
  "trackingStart": "2026-10-07",
  "baseDate": "2026-10-06",
- "lastUpdated": "2026-12-06",
+ "lastUpdated": "2026-12-13",
  "method": "Each list is treated as an equal-weight portfolio of its current picks, starting at 100 on the 2026-10-06 close (the prices the Oct 7, 2026 picks were published with). It is buy-and-hold between changes and rebalanced to equal weight at the close whenever a pick is added or removed. Price returns only (dividends excluded), no trading costs or taxes. Benchmarks QQQ and SPY are indexed to 100 on the same date. Hit rate = share of picks whose price return beat QQQ over the same holding period. Closes come from Nasdaq's public historical quotes, added by the daily refresh. Early Inflection was added on Oct 8, 2026: it starts at 100 on the 2026-10-07 close (no backfill), and its QQQ/SPY comparison and hit rate run from that start. Experiment Screener was added on Oct 10, 2026: it starts at 100 on the 2026-10-09 close (no backfill) and holds however many stocks pass all eight rules (up to 12). Piotroski was added on Oct 10, 2026, starting at 100 on the 2026-10-09 close (no backfill). Magic Formula was added on Oct 10, 2026, starting at 100 on the 2026-10-09 close (no backfill). Insider Buys was added on Oct 14, 2026, starting at 100 on the 2026-10-13 close (no backfill).",
  "benchmarks": {
   "QQQ": "Invesco QQQ Trust (Nasdaq-100)",
@@ -66,7 +66,7 @@
    "SPY": 777.22,
    "KLIC": 94.95,
    "SIMO": 285.78,
-   "SITM": 665.16,
+   "SITM": 221.72,
    "SMCI": 44.94,
    "HLIT": 11.27,
    "TTMI": 128.2,
@@ -84,7 +84,7 @@
    "ARGX": 818.63,
    "NVDA": 230.48,
    "NU": 15.38,
-   "SITM": 645.06,
+   "SITM": 215.02,
    "TE": 3.44,
    "URGN": 36.98,
    "NESR": 23.24,
@@ -149,7 +149,7 @@
    "SNDX": 16.99,
    "NU": 16.12,
    "MU": 1029.0,
-   "SITM": 612.37,
+   "SITM": 204.1233,
    "SPY": 778.57,
    "ORCL": 141.4,
    "STRL": 513.0,
@@ -245,7 +245,7 @@
    "TOST": 31.32,
    "OCTV": 20.53,
    "UBER": 71.5,
-   "SITM": 570.07,
+   "SITM": 190.0233,
    "DLO": 15.18,
    "EOG": 150.51,
    "NTR": 68.0,
@@ -342,7 +342,7 @@
    "SMCI": 39.07,
    "SNDX": 13.95,
    "SIMO": 246.63,
-   "SITM": 579.66,
+   "SITM": 193.22,
    "MU": 953.19,
    "UBER": 71.32,
    "UCTT": 61.02,
@@ -417,7 +417,7 @@
    "QQQ": 728.95,
    "ASR": 230.08,
    "UCTT": 56.79,
-   "SITM": 524.93,
+   "SITM": 174.9767,
    "NESR": 19.58,
    "APP": 262.19,
    "SMCI": 35.78,
@@ -475,7 +475,7 @@
    "KNSL": 357.49,
    "ADC": 66.56,
    "STRL": 446.25,
-   "SITM": 501.59,
+   "SITM": 167.1967,
    "INSM": 99.21,
    "NRIX": 24.95,
    "OCTV": 20.68,
@@ -586,7 +586,7 @@
    "CDLR": 21.73,
    "URGN": 34.56,
    "COHU": 50.81,
-   "SITM": 472.14,
+   "SITM": 157.38,
    "SIMO": 211.3,
    "PLTR": 186.03,
    "PDI": 14.26,
@@ -704,7 +704,7 @@
    "IONQ": 30.78,
    "EXE": 92.92,
    "WEX": 183.26,
-   "SITM": 495.75,
+   "SITM": 165.25,
    "PDD": 81.39,
    "RCAT": 4.68,
    "FUL": 51.06,
@@ -808,7 +808,7 @@
    "KEP": 10.62,
    "SUZ": 8.45,
    "CDLR": 22.69,
-   "SITM": 497.11,
+   "SITM": 165.7033,
    "VSNT": 31.73,
    "ONDS": 6.1,
    "AGMB": 8.73,
@@ -832,7 +832,7 @@
    "VICR": 213.42,
    "DHT": 24.16,
    "NESR": 21.69,
-   "SITM": 509.2,
+   "SITM": 169.7333,
    "ALM": 9.34,
    "STRL": 412.96,
    "PLMR": 139.17,
@@ -952,7 +952,7 @@
    "FSLR": 171.25,
    "PAY": 34.07,
    "MPC": 459.28,
-   "SITM": 462.72,
+   "SITM": 154.24,
    "AUGO": 78.55,
    "SE": 75.69,
    "VSTM": 10.06,
@@ -1069,7 +1069,7 @@
    "PPLI": 38.5,
    "INDV": 34.47,
    "RCAT": 4.43,
-   "SITM": 460.22,
+   "SITM": 153.4067,
    "NUVB": 4.57,
    "NESR": 20.46,
    "VICR": 176.04,
@@ -1166,7 +1166,7 @@
    "MU": 903.7,
    "CDLR": 24.46,
    "ROKU": 157.23,
-   "SITM": 464.7,
+   "SITM": 154.9,
    "RAPP": 25.33
   },
   "2026-10-27": {
@@ -1249,7 +1249,7 @@
    "SKHY": 145.36,
    "TXN": 308.91,
    "APLD": 19.51,
-   "SITM": 490.94,
+   "SITM": 163.6467,
    "PLMR": 134.06,
    "NBIS": 170.47,
    "NTES": 114.09,
@@ -1338,7 +1338,7 @@
    "HRMY": 38.5,
    "PAGS": 8.15,
    "AMTM": 21.69,
-   "SITM": 501.18,
+   "SITM": 167.06,
    "PENG": 60.8,
    "GLBE": 42.11,
    "GEN": 24.35,
@@ -1390,7 +1390,7 @@
    "IONQ": 31.72,
    "KEP": 10.4,
    "SPY": 769.36,
-   "SITM": 488.08,
+   "SITM": 162.6933,
    "ALM": 9.3,
    "TLN": 348.85,
    "FORM": 97.46,
@@ -1478,7 +1478,7 @@
    "AAP": 45.11,
    "GLBE": 41.4,
    "EXK": 7.21,
-   "SITM": 447.06,
+   "SITM": 149.02,
    "HLIT": 10.23,
    "WSE": 10.67,
    "NRIX": 26.8,
@@ -1636,7 +1636,7 @@
    "NVST": 24.71,
    "APTV": 44.23,
    "FMS": 22.61,
-   "SITM": 417.9
+   "SITM": 139.3
   },
   "2026-11-03": {
    "NVDA": 206.69,
@@ -1742,7 +1742,7 @@
    "NVST": 24.77,
    "APTV": 41.34,
    "FMS": 21.73,
-   "SITM": 444.88
+   "SITM": 148.2933
   },
   "2026-11-04": {
    "NVDA": 200.13,
@@ -1848,7 +1848,7 @@
    "NVST": 27.19,
    "APTV": 43.26,
    "FMS": 23.19,
-   "SITM": 403.27
+   "SITM": 134.4233
   },
   "2026-11-05": {
    "NVDA": 181.6,
@@ -1954,7 +1954,7 @@
    "NVST": 24.96,
    "APTV": 40.85,
    "FMS": 23.66,
-   "SITM": 355.0
+   "SITM": 118.3333
   },
   "2026-11-06": {
    "NVDA": 186.64,
@@ -2060,7 +2060,7 @@
    "NVST": 25.17,
    "APTV": 39.44,
    "FMS": 23.4,
-   "SITM": 416.915
+   "SITM": 138.9717
   },
   "2026-11-09": {
    "ANET": 186.17,
@@ -2160,7 +2160,7 @@
    "WU": 6.86,
    "CHYM": 32.53,
    "U": 51.43,
-   "SITM": 457.05
+   "SITM": 152.35
   },
   "2026-11-10": {
    "ANET": 185.02,
@@ -2260,7 +2260,7 @@
    "WU": 6.94,
    "CHYM": 32.54,
    "U": 50.34,
-   "SITM": 444.45
+   "SITM": 148.15
   },
   "2026-11-11": {
    "ANET": 196.68,
@@ -2360,7 +2360,7 @@
    "WU": 6.73,
    "CHYM": 33.08,
    "U": 49.65,
-   "SITM": 472.56
+   "SITM": 157.52
   },
   "2026-11-12": {
    "ANET": 206.63,
@@ -2460,7 +2460,7 @@
    "WU": 6.65,
    "CHYM": 33.03,
    "U": 50.18,
-   "SITM": 470.55
+   "SITM": 156.85
   },
   "2026-11-13": {
    "ANET": 197.29,
@@ -2560,7 +2560,7 @@
    "WU": 6.74,
    "CHYM": 33.55,
    "U": 52.81,
-   "SITM": 444.54
+   "SITM": 148.18
   },
   "2026-11-16": {
    "TSEM": 133.42,
@@ -2572,7 +2572,7 @@
    "PAM": 60.94,
    "DHT": 21.49,
    "EXK": 7.15,
-   "SITM": 421.16,
+   "SITM": 140.3867,
    "FN": 311.01,
    "TME": 8.88,
    "TLN": 359.74,
@@ -2671,7 +2671,7 @@
    "PAM": 62.57,
    "DHT": 21.47,
    "EXK": 7.13,
-   "SITM": 422.27,
+   "SITM": 140.7567,
    "FN": 314.75,
    "TME": 9.47,
    "TLN": 354.71,
@@ -2770,7 +2770,7 @@
    "PAM": 62.42,
    "DHT": 20.8,
    "EXK": 6.56,
-   "SITM": 418.78,
+   "SITM": 139.5933,
    "FN": 320.06,
    "TME": 9.35,
    "TLN": 360.18,
@@ -2869,7 +2869,7 @@
    "PAM": 62.04,
    "DHT": 21.51,
    "EXK": 6.08,
-   "SITM": 405.1,
+   "SITM": 135.0333,
    "FN": 311.71,
    "TME": 9.13,
    "TLN": 355.91,
@@ -2968,7 +2968,7 @@
    "PAM": 60.63,
    "DHT": 21.58,
    "EXK": 5.69,
-   "SITM": 361.24,
+   "SITM": 120.4133,
    "FN": 285.04,
    "TME": 8.91,
    "TLN": 332.92,
@@ -3155,7 +3155,7 @@
    "FLY": 19.14,
    "HALO": 94.07,
    "NBIX": 158.08,
-   "SITM": 438.82,
+   "SITM": 146.2733,
    "INSW": 100.17,
    "CI": 270.46,
    "VSXY": 94.21,
@@ -3275,7 +3275,7 @@
    "FLY": 18.18,
    "HALO": 94.99,
    "NBIX": 163.47,
-   "SITM": 378.29,
+   "SITM": 126.0967,
    "INSW": 101.34,
    "CI": 275.0,
    "VSXY": 93.38,
@@ -3395,7 +3395,7 @@
    "FLY": 18.14,
    "HALO": 95.11,
    "NBIX": 166.0,
-   "SITM": 386.13,
+   "SITM": 128.71,
    "INSW": 102.39,
    "CI": 271.42,
    "VSXY": 91.54,
@@ -3505,7 +3505,7 @@
    "NBIX": 165.18,
    "WSE": 11.81,
    "FPS": 19.66,
-   "SITM": 413.31,
+   "SITM": 137.77,
    "SE": 69.11,
    "MTDR": 47.98,
    "CROX": 162.02,
@@ -3628,7 +3628,7 @@
    "NBIX": 166.82,
    "WSE": 11.73,
    "FPS": 20.73,
-   "SITM": 440.95,
+   "SITM": 146.9833,
    "SE": 70.34,
    "MTDR": 49.18,
    "CROX": 160.93,
@@ -3751,7 +3751,7 @@
    "NBIX": 166.96,
    "WSE": 11.64,
    "FPS": 23.16,
-   "SITM": 463.5,
+   "SITM": 154.5,
    "SE": 69.73,
    "MTDR": 50.67,
    "CROX": 162.03,
@@ -3874,7 +3874,7 @@
    "NBIX": 172.99,
    "WSE": 11.83,
    "FPS": 22.83,
-   "SITM": 452.8,
+   "SITM": 150.9333,
    "SE": 69.92,
    "MTDR": 50.47,
    "CROX": 163.43,
@@ -3997,7 +3997,7 @@
    "NBIX": 172.54,
    "WSE": 11.66,
    "FPS": 24.01,
-   "SITM": 472.5,
+   "SITM": 157.5,
    "SE": 70.01,
    "MTDR": 48.49,
    "CROX": 164.61,
@@ -4120,7 +4120,7 @@
    "NBIX": 174.66,
    "WSE": 11.81,
    "FPS": 21.9,
-   "SITM": 424.31,
+   "SITM": 141.4367,
    "SE": 69.02,
    "MTDR": 49.52,
    "CROX": 161.09,
@@ -4154,6 +4154,641 @@
    "TXN": 282.19,
    "ICHR": 27.13,
    "ATHM": 22.03
+  },
+  "2026-12-07": {
+   "EXEL": 69.42,
+   "TER": 221.81,
+   "WHD": 61.79,
+   "OFRM": 12.0,
+   "FMS": 20.78,
+   "GPRE": 12.41,
+   "AEIS": 211.2,
+   "CART": 56.79,
+   "CI": 269.63,
+   "EXPD": 207.56,
+   "BCRX": 7.43,
+   "DBX": 38.01,
+   "HNGE": 119.04,
+   "TTMI": 60.24,
+   "RDDT": 96.57,
+   "VSTM": 8.1,
+   "ADBE": 214.91,
+   "ZETA": 33.54,
+   "JKHY": 173.63,
+   "EAT": 217.96,
+   "TSEM": 123.58,
+   "ELE": 14.5,
+   "ONDS": 4.07,
+   "HALO": 101.15,
+   "ILMN": 212.25,
+   "COCO": 59.6,
+   "LKFT": 38.97,
+   "GCT": 71.48,
+   "CHYM": 36.13,
+   "EXE": 83.54,
+   "TXR": 50.61,
+   "KSS": 25.21,
+   "MKSI": 201.57,
+   "GNL": 6.12,
+   "ABNB": 184.18,
+   "LIFE": 38.2,
+   "U": 50.45,
+   "TEAM": 133.37,
+   "DHT": 22.91,
+   "RMIX": 6.89,
+   "CRMD": 5.7,
+   "SITM": 130.09,
+   "BZ": 14.31,
+   "SNDK": 90.83,
+   "NU": 12.08,
+   "LTM": 48.03,
+   "IX": 33.62,
+   "MTDR": 48.62,
+   "TLN": 368.77,
+   "LITE": 552.29,
+   "TXN": 274.31,
+   "ELF": 119.77,
+   "AER": 177.34,
+   "PGNY": 37.4,
+   "QLYS": 232.26,
+   "ECVT": 9.86,
+   "ICHR": 26.22,
+   "LRMR": 3.13,
+   "URGN": 29.63,
+   "MTCH": 42.09,
+   "PAGS": 7.95,
+   "SKHY": 124.67,
+   "WST": 373.77,
+   "IMAX": 48.98,
+   "HAS": 114.04,
+   "BVN": 22.2,
+   "YMM": 9.16,
+   "ANET": 191.2,
+   "SMCI": 23.08,
+   "IDXX": 718.38,
+   "WU": 6.38,
+   "MPC": 370.3,
+   "QQQ": 644.16,
+   "PLTR": 177.56,
+   "NBIX": 165.43,
+   "BW": 4.05,
+   "CSQR": 15.74,
+   "NTES": 104.57,
+   "ITG": 6.44,
+   "SMTC": 101.16,
+   "RCAT": 2.17,
+   "KNSA": 109.97,
+   "OCTV": 22.0,
+   "CAAP": 22.89,
+   "DOCU": 87.96,
+   "GRMN": 286.69,
+   "NVST": 23.58,
+   "MU": 678.12,
+   "LUNR": 9.87,
+   "HLIT": 10.25,
+   "ORCL": 94.8,
+   "ADIG": 9.08,
+   "VICR": 131.81,
+   "PDD": 86.68,
+   "BOX": 49.06,
+   "ETN": 328.21,
+   "NLST": 4.875,
+   "NTR": 67.7,
+   "VSXY": 80.06,
+   "NBIS": 93.71,
+   "IAG": 18.45,
+   "APTV": 36.78,
+   "WTS": 364.26,
+   "WSE": 11.9,
+   "WEX": 191.29,
+   "SIMO": 147.92,
+   "SPY": 721.14,
+   "CWBC": 23.0,
+   "HRMY": 34.74,
+   "FN": 312.71,
+   "CORT": 71.62,
+   "FPS": 20.33,
+   "LPL": 2.48,
+   "SEI": 65.47,
+   "NVDA": 130.87,
+   "CROX": 156.98,
+   "ALM": 7.095,
+   "CLS": 188.73,
+   "PLMR": 170.62,
+   "AXTI": 33.72,
+   "SE": 70.66,
+   "INSW": 108.65,
+   "KEP": 9.75,
+   "DOX": 44.12,
+   "SGHC": 11.86
+  },
+  "2026-12-08": {
+   "EXEL": 68.67,
+   "TER": 221.44,
+   "WHD": 61.81,
+   "OFRM": 11.38,
+   "FMS": 20.45,
+   "GPRE": 12.06,
+   "AEIS": 209.42,
+   "CART": 56.51,
+   "CI": 267.6,
+   "EXPD": 205.71,
+   "BCRX": 7.24,
+   "DBX": 39.25,
+   "HNGE": 122.65,
+   "TTMI": 60.82,
+   "RDDT": 96.7,
+   "VSTM": 7.54,
+   "ADBE": 220.58,
+   "ZETA": 35.13,
+   "JKHY": 162.39,
+   "EAT": 214.05,
+   "TSEM": 124.99,
+   "ELE": 14.52,
+   "ONDS": 3.95,
+   "HALO": 100.62,
+   "ILMN": 215.36,
+   "COCO": 57.48,
+   "LKFT": 37.76,
+   "GCT": 70.51,
+   "CHYM": 36.16,
+   "EXE": 83.82,
+   "TXR": 49.92,
+   "KSS": 24.31,
+   "MKSI": 198.66,
+   "GNL": 5.98,
+   "ABNB": 185.76,
+   "LIFE": 37.29,
+   "U": 52.31,
+   "TEAM": 139.53,
+   "DHT": 23.06,
+   "RMIX": 6.62,
+   "CRMD": 5.53,
+   "SITM": 133.64,
+   "BZ": 14.75,
+   "SNDK": 89.6,
+   "NU": 12.01,
+   "LTM": 47.97,
+   "IX": 33.9,
+   "MTDR": 48.52,
+   "TLN": 365.52,
+   "LITE": 557.22,
+   "TXN": 276.17,
+   "ELF": 123.16,
+   "AER": 176.11,
+   "PGNY": 37.46,
+   "QLYS": 251.35,
+   "ECVT": 9.76,
+   "ICHR": 25.9,
+   "LRMR": 2.71,
+   "URGN": 28.64,
+   "MTCH": 42.61,
+   "PAGS": 7.76,
+   "SKHY": 127.75,
+   "WST": 359.82,
+   "IMAX": 48.98,
+   "HAS": 117.08,
+   "BVN": 21.99,
+   "YMM": 9.19,
+   "ANET": 193.62,
+   "SMCI": 22.34,
+   "IDXX": 722.32,
+   "WU": 6.18,
+   "MPC": 362.08,
+   "QQQ": 649.73,
+   "PLTR": 184.42,
+   "NBIX": 163.65,
+   "BW": 4.03,
+   "CSQR": 15.54,
+   "NTES": 104.85,
+   "ITG": 6.31,
+   "SMTC": 99.97,
+   "RCAT": 2.06,
+   "KNSA": 107.81,
+   "OCTV": 22.15,
+   "CAAP": 23.76,
+   "DOCU": 88.76,
+   "GRMN": 287.05,
+   "NVST": 24.04,
+   "MU": 665.15,
+   "LUNR": 9.99,
+   "HLIT": 10.39,
+   "ORCL": 97.18,
+   "ADIG": 8.99,
+   "VICR": 134.0,
+   "PDD": 89.15,
+   "BOX": 49.85,
+   "ETN": 329.02,
+   "NLST": 5.12,
+   "NTR": 66.3,
+   "VSXY": 81.76,
+   "NBIS": 92.535,
+   "IAG": 18.23,
+   "APTV": 36.36,
+   "WTS": 362.38,
+   "WSE": 11.97,
+   "WEX": 187.8,
+   "SIMO": 148.42,
+   "SPY": 724.36,
+   "CWBC": 23.09,
+   "HRMY": 34.79,
+   "FN": 311.5,
+   "CORT": 70.07,
+   "FPS": 20.71,
+   "LPL": 2.59,
+   "SEI": 64.92,
+   "NVDA": 129.86,
+   "CROX": 157.34,
+   "ALM": 7.25,
+   "CLS": 191.35,
+   "PLMR": 170.13,
+   "AXTI": 33.36,
+   "SE": 73.4,
+   "INSW": 109.95,
+   "KEP": 10.0,
+   "DOX": 44.48,
+   "SGHC": 11.64
+  },
+  "2026-12-09": {
+   "EXEL": 69.1,
+   "TER": 228.66,
+   "WHD": 64.33,
+   "OFRM": 11.48,
+   "FMS": 20.51,
+   "GPRE": 12.38,
+   "AEIS": 210.93,
+   "CART": 56.67,
+   "CI": 268.19,
+   "EXPD": 203.9,
+   "BCRX": 7.37,
+   "DBX": 37.87,
+   "HNGE": 120.35,
+   "TTMI": 63.79,
+   "RDDT": 96.29,
+   "VSTM": 7.93,
+   "ADBE": 208.1,
+   "ZETA": 34.83,
+   "JKHY": 162.1,
+   "EAT": 201.73,
+   "TSEM": 129.74,
+   "ELE": 14.95,
+   "ONDS": 4.12,
+   "HALO": 101.97,
+   "ILMN": 211.94,
+   "COCO": 59.47,
+   "LKFT": 37.48,
+   "GCT": 70.95,
+   "CHYM": 36.74,
+   "EXE": 84.79,
+   "TXR": 50.31,
+   "KSS": 24.2,
+   "MKSI": 202.2,
+   "GNL": 6.12,
+   "ABNB": 189.58,
+   "LIFE": 36.24,
+   "U": 54.15,
+   "TEAM": 133.59,
+   "DHT": 22.7,
+   "RMIX": 6.46,
+   "CRMD": 5.65,
+   "SITM": 141.69,
+   "BZ": 14.8,
+   "SNDK": 93.42,
+   "NU": 13.03,
+   "LTM": 50.59,
+   "IX": 33.68,
+   "MTDR": 47.85,
+   "TLN": 378.56,
+   "LITE": 582.62,
+   "TXN": 284.52,
+   "ELF": 122.66,
+   "AER": 177.55,
+   "PGNY": 37.37,
+   "QLYS": 242.1,
+   "ECVT": 9.98,
+   "ICHR": 26.31,
+   "LRMR": 2.76,
+   "URGN": 29.0,
+   "MTCH": 42.46,
+   "PAGS": 7.79,
+   "SKHY": 133.79,
+   "WST": 360.39,
+   "IMAX": 50.35,
+   "HAS": 120.2,
+   "BVN": 23.14,
+   "YMM": 9.46,
+   "ANET": 195.0,
+   "SMCI": 23.87,
+   "IDXX": 719.47,
+   "WU": 6.26,
+   "MPC": 365.9,
+   "QQQ": 653.69,
+   "PLTR": 188.41,
+   "NBIX": 168.93,
+   "BW": 4.23,
+   "CSQR": 16.32,
+   "NTES": 105.9,
+   "ITG": 6.87,
+   "SMTC": 104.05,
+   "RCAT": 2.16,
+   "KNSA": 110.89,
+   "OCTV": 21.67,
+   "CAAP": 23.68,
+   "DOCU": 84.32,
+   "GRMN": 286.68,
+   "NVST": 24.0,
+   "MU": 739.08,
+   "LUNR": 10.25,
+   "HLIT": 10.73,
+   "ORCL": 99.35,
+   "ADIG": 9.4,
+   "VICR": 132.81,
+   "PDD": 89.12,
+   "BOX": 48.45,
+   "ETN": 336.56,
+   "NLST": 5.09,
+   "NTR": 67.09,
+   "VSXY": 79.36,
+   "NBIS": 100.11,
+   "IAG": 18.73,
+   "APTV": 36.8,
+   "WTS": 364.42,
+   "WSE": 12.1,
+   "WEX": 186.02,
+   "SIMO": 155.48,
+   "SPY": 724.75,
+   "CWBC": 22.93,
+   "HRMY": 35.35,
+   "FN": 336.56,
+   "CORT": 74.29,
+   "FPS": 22.55,
+   "LPL": 2.61,
+   "SEI": 68.9,
+   "NVDA": 132.82,
+   "CROX": 156.56,
+   "ALM": 7.74,
+   "CLS": 202.85,
+   "PLMR": 171.43,
+   "AXTI": 34.62,
+   "SE": 72.98,
+   "INSW": 104.77,
+   "KEP": 10.25,
+   "DOX": 44.23,
+   "SGHC": 11.63
+  },
+  "2026-12-10": {
+   "EXEL": 68.49,
+   "TER": 211.44,
+   "WHD": 61.17,
+   "OFRM": 11.17,
+   "FMS": 20.21,
+   "GPRE": 12.27,
+   "AEIS": 206.33,
+   "CART": 56.36,
+   "CI": 265.29,
+   "EXPD": 200.59,
+   "BCRX": 7.12,
+   "DBX": 37.05,
+   "HNGE": 118.52,
+   "TTMI": 59.75,
+   "RDDT": 93.52,
+   "VSTM": 8.44,
+   "ADBE": 204.015,
+   "ZETA": 34.09,
+   "JKHY": 161.93,
+   "EAT": 206.26,
+   "TSEM": 121.44,
+   "ELE": 13.83,
+   "ONDS": 4.11,
+   "HALO": 100.88,
+   "ILMN": 201.6,
+   "COCO": 57.06,
+   "LKFT": 36.05,
+   "GCT": 68.76,
+   "CHYM": 33.43,
+   "EXE": 84.66,
+   "TXR": 48.85,
+   "KSS": 23.3,
+   "MKSI": 191.76,
+   "GNL": 5.93,
+   "ABNB": 184.07,
+   "LIFE": 35.51,
+   "U": 52.49,
+   "TEAM": 128.5,
+   "DHT": 22.57,
+   "RMIX": 5.76,
+   "CRMD": 5.2,
+   "SITM": 135.91,
+   "BZ": 14.75,
+   "SNDK": 85.43,
+   "NU": 12.23,
+   "LTM": 48.79,
+   "IX": 32.5,
+   "MTDR": 47.18,
+   "TLN": 357.98,
+   "LITE": 552.6,
+   "TXN": 269.79,
+   "ELF": 113.82,
+   "AER": 169.54,
+   "PGNY": 36.97,
+   "QLYS": 228.33,
+   "ECVT": 9.34,
+   "ICHR": 24.63,
+   "LRMR": 2.71,
+   "URGN": 28.67,
+   "MTCH": 42.19,
+   "PAGS": 7.66,
+   "SKHY": 124.62,
+   "WST": 365.01,
+   "IMAX": 50.95,
+   "HAS": 117.33,
+   "BVN": 21.39,
+   "YMM": 9.22,
+   "ANET": 188.07,
+   "SMCI": 22.37,
+   "IDXX": 707.59,
+   "WU": 6.11,
+   "MPC": 358.23,
+   "QQQ": 632.6,
+   "PLTR": 180.87,
+   "NBIX": 165.35,
+   "BW": 3.82,
+   "CSQR": 14.89,
+   "NTES": 106.95,
+   "ITG": 6.145,
+   "SMTC": 99.38,
+   "RCAT": 2.15,
+   "KNSA": 101.17,
+   "OCTV": 20.39,
+   "CAAP": 23.05,
+   "DOCU": 83.27,
+   "GRMN": 277.92,
+   "NVST": 22.99,
+   "MU": 709.77,
+   "LUNR": 9.87,
+   "HLIT": 10.31,
+   "ORCL": 96.76,
+   "ADIG": 8.85,
+   "VICR": 122.94,
+   "PDD": 87.46,
+   "BOX": 46.97,
+   "ETN": 319.93,
+   "NLST": 5.04,
+   "NTR": 66.19,
+   "VSXY": 80.67,
+   "NBIS": 90.23,
+   "IAG": 17.6,
+   "APTV": 35.87,
+   "WTS": 347.93,
+   "WSE": 11.67,
+   "WEX": 176.29,
+   "SIMO": 146.93,
+   "SPY": 703.5,
+   "CWBC": 22.53,
+   "HRMY": 34.2,
+   "FN": 325.8,
+   "CORT": 69.05,
+   "FPS": 21.04,
+   "LPL": 2.55,
+   "SEI": 63.99,
+   "NVDA": 125.57,
+   "CROX": 153.67,
+   "ALM": 7.27,
+   "CLS": 198.4,
+   "PLMR": 167.61,
+   "AXTI": 32.67,
+   "SE": 69.48,
+   "INSW": 104.74,
+   "KEP": 9.97,
+   "DOX": 43.76,
+   "SGHC": 11.17
+  },
+  "2026-12-11": {
+   "EXEL": 67.78,
+   "TER": 225.77,
+   "WHD": 56.83,
+   "OFRM": 11.43,
+   "FMS": 19.99,
+   "GPRE": 12.08,
+   "AEIS": 209.96,
+   "CART": 56.6,
+   "CI": 258.95,
+   "EXPD": 201.22,
+   "BCRX": 7.215,
+   "DBX": 36.56,
+   "HNGE": 115.06,
+   "TTMI": 61.28,
+   "RDDT": 94.78,
+   "VSTM": 7.92,
+   "ADBE": 207.89,
+   "ZETA": 34.2,
+   "JKHY": 153.46,
+   "EAT": 214.76,
+   "TSEM": 128.85,
+   "ELE": 13.87,
+   "ONDS": 4.0,
+   "HALO": 100.24,
+   "ILMN": 198.65,
+   "COCO": 55.73,
+   "LKFT": 35.26,
+   "GCT": 71.2,
+   "CHYM": 33.84,
+   "EXE": 81.61,
+   "TXR": 49.35,
+   "KSS": 22.23,
+   "MKSI": 198.93,
+   "GNL": 5.99,
+   "ABNB": 189.61,
+   "LIFE": 38.32,
+   "U": 52.69,
+   "TEAM": 122.23,
+   "DHT": 21.54,
+   "RMIX": 6.2,
+   "CRMD": 5.31,
+   "SITM": 147.71,
+   "BZ": 15.81,
+   "SNDK": 85.59,
+   "NU": 12.62,
+   "LTM": 53.57,
+   "IX": 32.15,
+   "MTDR": 42.61,
+   "TLN": 360.81,
+   "LITE": 574.78,
+   "TXN": 275.85,
+   "ELF": 114.96,
+   "AER": 171.84,
+   "PGNY": 36.41,
+   "QLYS": 232.44,
+   "ECVT": 9.29,
+   "ICHR": 25.85,
+   "LRMR": 2.81,
+   "URGN": 28.16,
+   "MTCH": 43.48,
+   "PAGS": 7.72,
+   "SKHY": 128.85,
+   "WST": 366.52,
+   "IMAX": 50.89,
+   "HAS": 118.85,
+   "BVN": 21.03,
+   "YMM": 9.56,
+   "ANET": 189.56,
+   "SMCI": 21.58,
+   "IDXX": 710.58,
+   "WU": 5.85,
+   "MPC": 347.71,
+   "QQQ": 640.57,
+   "PLTR": 179.83,
+   "NBIX": 166.64,
+   "BW": 3.76,
+   "CSQR": 15.15,
+   "NTES": 110.24,
+   "ITG": 6.41,
+   "SMTC": 104.2,
+   "RCAT": 2.09,
+   "KNSA": 103.05,
+   "OCTV": 20.17,
+   "CAAP": 23.83,
+   "DOCU": 81.94,
+   "GRMN": 275.48,
+   "NVST": 23.22,
+   "MU": 756.75,
+   "LUNR": 9.41,
+   "HLIT": 10.43,
+   "ORCL": 97.18,
+   "ADIG": 8.66,
+   "VICR": 127.33,
+   "PDD": 91.52,
+   "BOX": 45.91,
+   "ETN": 320.37,
+   "NLST": 4.81,
+   "NTR": 64.36,
+   "VSXY": 77.53,
+   "NBIS": 84.29,
+   "IAG": 17.72,
+   "APTV": 36.34,
+   "WTS": 352.75,
+   "WSE": 11.76,
+   "WEX": 167.83,
+   "SIMO": 149.35,
+   "SPY": 705.29,
+   "CWBC": 22.14,
+   "HRMY": 34.41,
+   "FN": 332.9,
+   "CORT": 74.55,
+   "FPS": 21.15,
+   "LPL": 2.57,
+   "SEI": 61.09,
+   "NVDA": 127.53,
+   "CROX": 153.76,
+   "ALM": 7.21,
+   "CLS": 202.33,
+   "PLMR": 163.18,
+   "AXTI": 33.66,
+   "SE": 73.3,
+   "INSW": 96.6,
+   "KEP": 9.98,
+   "DOX": 43.15,
+   "SGHC": 11.14
   }
  },
  "lists": {
@@ -4166,11 +4801,11 @@
      "entryDate": "2026-10-07",
      "entryPriceDate": "2026-10-06",
      "entryPrice": 1045.56,
-     "lastPrice": 727.08,
-     "lastPriceDate": "2026-12-04",
-     "returnPct": -30.46,
-     "qqqPct": -13.85,
-     "spyPct": -6.55,
+     "lastPrice": 756.75,
+     "lastPriceDate": "2026-12-11",
+     "returnPct": -27.62,
+     "qqqPct": -15.68,
+     "spyPct": -9.47,
      "beatQQQ": false
     },
     {
@@ -4179,11 +4814,11 @@
      "entryDate": "2026-10-07",
      "entryPriceDate": "2026-10-06",
      "entryPrice": 144.77,
-     "lastPrice": 97.52,
-     "lastPriceDate": "2026-12-04",
-     "returnPct": -32.64,
-     "qqqPct": -13.85,
-     "spyPct": -6.55,
+     "lastPrice": 97.18,
+     "lastPriceDate": "2026-12-11",
+     "returnPct": -32.87,
+     "qqqPct": -15.68,
+     "spyPct": -9.47,
      "beatQQQ": false
     },
     {
@@ -4192,11 +4827,11 @@
      "entryDate": "2026-10-07",
      "entryPriceDate": "2026-10-06",
      "entryPrice": 148.95,
-     "lastPrice": 97.39,
-     "lastPriceDate": "2026-12-04",
-     "returnPct": -34.62,
-     "qqqPct": -13.85,
-     "spyPct": -6.55,
+     "lastPrice": 94.78,
+     "lastPriceDate": "2026-12-11",
+     "returnPct": -36.37,
+     "qqqPct": -15.68,
+     "spyPct": -9.47,
      "beatQQQ": false
     },
     {
@@ -4205,11 +4840,11 @@
      "entryDate": "2026-10-07",
      "entryPriceDate": "2026-10-06",
      "entryPrice": 15.66,
-     "lastPrice": 11.99,
-     "lastPriceDate": "2026-12-04",
-     "returnPct": -23.44,
-     "qqqPct": -13.85,
-     "spyPct": -6.55,
+     "lastPrice": 12.62,
+     "lastPriceDate": "2026-12-11",
+     "returnPct": -19.41,
+     "qqqPct": -15.68,
+     "spyPct": -9.47,
      "beatQQQ": false
     },
     {
@@ -4218,11 +4853,11 @@
      "entryDate": "2026-10-07",
      "entryPriceDate": "2026-10-06",
      "entryPrice": 96.53,
-     "lastPrice": 69.02,
-     "lastPriceDate": "2026-12-04",
-     "returnPct": -28.5,
-     "qqqPct": -13.85,
-     "spyPct": -6.55,
+     "lastPrice": 73.3,
+     "lastPriceDate": "2026-12-11",
+     "returnPct": -24.07,
+     "qqqPct": -15.68,
+     "spyPct": -9.47,
      "beatQQQ": false
     },
     {
@@ -4231,11 +4866,11 @@
      "entryDate": "2026-10-07",
      "entryPriceDate": "2026-10-06",
      "entryPrice": 373.11,
-     "lastPrice": 380.78,
-     "lastPriceDate": "2026-12-04",
-     "returnPct": 2.06,
-     "qqqPct": -13.85,
-     "spyPct": -6.55,
+     "lastPrice": 360.81,
+     "lastPriceDate": "2026-12-11",
+     "returnPct": -3.3,
+     "qqqPct": -15.68,
+     "spyPct": -9.47,
      "beatQQQ": true
     },
     {
@@ -4244,11 +4879,11 @@
      "entryDate": "2026-10-07",
      "entryPriceDate": "2026-10-06",
      "entryPrice": 489.16,
-     "lastPrice": 323.13,
-     "lastPriceDate": "2026-12-04",
-     "returnPct": -33.94,
-     "qqqPct": -13.85,
-     "spyPct": -6.55,
+     "lastPrice": 332.9,
+     "lastPriceDate": "2026-12-11",
+     "returnPct": -31.94,
+     "qqqPct": -15.68,
+     "spyPct": -9.47,
      "beatQQQ": false
     },
     {
@@ -4257,11 +4892,11 @@
      "entryDate": "2026-10-09",
      "entryPriceDate": "2026-10-08",
      "entryPrice": 230.48,
-     "lastPrice": 138.81,
-     "lastPriceDate": "2026-12-04",
-     "returnPct": -39.77,
-     "qqqPct": -12.46,
-     "spyPct": -5.92,
+     "lastPrice": 127.53,
+     "lastPriceDate": "2026-12-11",
+     "returnPct": -44.67,
+     "qqqPct": -14.31,
+     "spyPct": -8.87,
      "beatQQQ": false
     },
     {
@@ -4270,11 +4905,11 @@
      "entryDate": "2026-10-30",
      "entryPriceDate": "2026-10-29",
      "entryPrice": 166.2562,
-     "lastPrice": 102.46,
-     "lastPriceDate": "2026-12-04",
-     "returnPct": -38.37,
-     "qqqPct": -8.52,
-     "spyPct": -5.37,
+     "lastPrice": 85.59,
+     "lastPriceDate": "2026-12-11",
+     "returnPct": -48.52,
+     "qqqPct": -10.45,
+     "spyPct": -8.33,
      "beatQQQ": false
     },
     {
@@ -4283,11 +4918,11 @@
      "entryDate": "2026-11-07",
      "entryPriceDate": "2026-11-06",
      "entryPrice": 538.59,
-     "lastPrice": 577.87,
-     "lastPriceDate": "2026-12-04",
-     "returnPct": 7.29,
-     "qqqPct": -0.26,
-     "spyPct": -0.98,
+     "lastPrice": 574.78,
+     "lastPriceDate": "2026-12-11",
+     "returnPct": 6.72,
+     "qqqPct": -2.37,
+     "spyPct": -4.08,
      "beatQQQ": true
     },
     {
@@ -4296,11 +4931,11 @@
      "entryDate": "2026-11-14",
      "entryPriceDate": "2026-11-13",
      "entryPrice": 240.34,
-     "lastPrice": 205.1,
-     "lastPriceDate": "2026-12-04",
-     "returnPct": -14.66,
-     "qqqPct": -3.75,
-     "spyPct": -3.49,
+     "lastPrice": 202.33,
+     "lastPriceDate": "2026-12-11",
+     "returnPct": -15.82,
+     "qqqPct": -5.78,
+     "spyPct": -6.51,
      "beatQQQ": false
     },
     {
@@ -4309,11 +4944,11 @@
      "entryDate": "2026-12-06",
      "entryPriceDate": "2026-12-04",
      "entryPrice": 235.6,
-     "lastPrice": 235.6,
-     "lastPriceDate": "2026-12-04",
-     "returnPct": 0.0,
-     "qqqPct": 0.0,
-     "spyPct": 0.0,
+     "lastPrice": 225.77,
+     "lastPriceDate": "2026-12-11",
+     "returnPct": -4.17,
+     "qqqPct": -2.11,
+     "spyPct": -3.13,
      "beatQQQ": false
     }
    ],
@@ -4833,16 +5468,36 @@
     [
      "2026-12-04",
      78.016
+    ],
+    [
+     "2026-12-07",
+     74.833
+    ],
+    [
+     "2026-12-08",
+     75.028
+    ],
+    [
+     "2026-12-09",
+     78.277
+    ],
+    [
+     "2026-12-10",
+     74.526
+    ],
+    [
+     "2026-12-11",
+     76.692
     ]
    ],
-   "returnPct": -21.98,
-   "vsQQQPct": -8.13,
-   "vsSPYPct": -15.43,
+   "returnPct": -23.31,
+   "vsQQQPct": -7.63,
+   "vsSPYPct": -13.84,
    "hitRate": {
     "beat": 6,
-    "of": 17,
+    "of": 18,
     "openBeat": 2,
-    "openOf": 11
+    "openOf": 12
    },
    "startDate": "2026-10-07",
    "startPriceDate": "2026-10-06"
@@ -4856,11 +5511,11 @@
      "entryDate": "2026-10-07",
      "entryPriceDate": "2026-10-06",
      "entryPrice": 13.04,
-     "lastPrice": 7.35,
-     "lastPriceDate": "2026-12-04",
-     "returnPct": -43.63,
-     "qqqPct": -13.85,
-     "spyPct": -6.55,
+     "lastPrice": 7.21,
+     "lastPriceDate": "2026-12-11",
+     "returnPct": -44.71,
+     "qqqPct": -15.68,
+     "spyPct": -9.47,
      "beatQQQ": false
     },
     {
@@ -4869,11 +5524,11 @@
      "entryDate": "2026-10-07",
      "entryPriceDate": "2026-10-06",
      "entryPrice": 7.41,
-     "lastPrice": 4.34,
-     "lastPriceDate": "2026-12-04",
-     "returnPct": -41.43,
-     "qqqPct": -13.85,
-     "spyPct": -6.55,
+     "lastPrice": 4.0,
+     "lastPriceDate": "2026-12-11",
+     "returnPct": -46.02,
+     "qqqPct": -15.68,
+     "spyPct": -9.47,
      "beatQQQ": false
     },
     {
@@ -4882,12 +5537,12 @@
      "entryDate": "2026-10-28",
      "entryPriceDate": "2026-10-27",
      "entryPrice": 145.36,
-     "lastPrice": 132.32,
-     "lastPriceDate": "2026-12-04",
-     "returnPct": -8.97,
-     "qqqPct": -9.27,
-     "spyPct": -5.4,
-     "beatQQQ": true
+     "lastPrice": 128.85,
+     "lastPriceDate": "2026-12-11",
+     "returnPct": -11.36,
+     "qqqPct": -11.19,
+     "spyPct": -8.36,
+     "beatQQQ": false
     },
     {
      "ticker": "SIMO",
@@ -4895,11 +5550,11 @@
      "entryDate": "2026-10-29",
      "entryPriceDate": "2026-10-28",
      "entryPrice": 219.61,
-     "lastPrice": 158.04,
-     "lastPriceDate": "2026-12-04",
-     "returnPct": -28.04,
-     "qqqPct": -9.81,
-     "spyPct": -5.73,
+     "lastPrice": 149.35,
+     "lastPriceDate": "2026-12-11",
+     "returnPct": -31.99,
+     "qqqPct": -11.72,
+     "spyPct": -8.68,
      "beatQQQ": false
     },
     {
@@ -4908,11 +5563,11 @@
      "entryDate": "2026-10-30",
      "entryPriceDate": "2026-10-29",
      "entryPrice": 33.48,
-     "lastPrice": 29.62,
-     "lastPriceDate": "2026-12-04",
-     "returnPct": -11.53,
-     "qqqPct": -8.52,
-     "spyPct": -5.37,
+     "lastPrice": 28.16,
+     "lastPriceDate": "2026-12-11",
+     "returnPct": -15.89,
+     "qqqPct": -10.45,
+     "spyPct": -8.33,
      "beatQQQ": false
     },
     {
@@ -4921,11 +5576,11 @@
      "entryDate": "2026-11-07",
      "entryPriceDate": "2026-11-06",
      "entryPrice": 38.88,
-     "lastPrice": 36.7,
-     "lastPriceDate": "2026-12-04",
-     "returnPct": -5.61,
-     "qqqPct": -0.26,
-     "spyPct": -0.98,
+     "lastPrice": 33.66,
+     "lastPriceDate": "2026-12-11",
+     "returnPct": -13.43,
+     "qqqPct": -2.37,
+     "spyPct": -4.08,
      "beatQQQ": false
     },
     {
@@ -4934,25 +5589,12 @@
      "entryDate": "2026-11-07",
      "entryPriceDate": "2026-11-06",
      "entryPrice": 129.49,
-     "lastPrice": 101.65,
-     "lastPriceDate": "2026-12-04",
-     "returnPct": -21.5,
-     "qqqPct": -0.26,
-     "spyPct": -0.98,
+     "lastPrice": 84.29,
+     "lastPriceDate": "2026-12-11",
+     "returnPct": -34.91,
+     "qqqPct": -2.37,
+     "spyPct": -4.08,
      "beatQQQ": false
-    },
-    {
-     "ticker": "SITM",
-     "company": "SiTime Corporation",
-     "entryDate": "2026-11-07",
-     "entryPriceDate": "2026-11-06",
-     "entryPrice": 416.915,
-     "lastPrice": 424.31,
-     "lastPriceDate": "2026-12-04",
-     "returnPct": 1.77,
-     "qqqPct": -0.26,
-     "spyPct": -0.98,
-     "beatQQQ": true
     },
     {
      "ticker": "LUNR",
@@ -4960,11 +5602,11 @@
      "entryDate": "2026-11-14",
      "entryPriceDate": "2026-11-13",
      "entryPrice": 13.0,
-     "lastPrice": 10.47,
-     "lastPriceDate": "2026-12-04",
-     "returnPct": -19.46,
-     "qqqPct": -3.75,
-     "spyPct": -3.49,
+     "lastPrice": 9.41,
+     "lastPriceDate": "2026-12-11",
+     "returnPct": -27.62,
+     "qqqPct": -5.78,
+     "spyPct": -6.51,
      "beatQQQ": false
     },
     {
@@ -4973,11 +5615,11 @@
      "entryDate": "2026-11-28",
      "entryPriceDate": "2026-11-25",
      "entryPrice": 7.73,
-     "lastPrice": 9.08,
-     "lastPriceDate": "2026-12-04",
-     "returnPct": 17.46,
-     "qqqPct": 3.23,
-     "spyPct": 1.59,
+     "lastPrice": 7.92,
+     "lastPriceDate": "2026-12-11",
+     "returnPct": 2.46,
+     "qqqPct": 1.05,
+     "spyPct": -1.59,
      "beatQQQ": true
     },
     {
@@ -4986,12 +5628,12 @@
      "entryDate": "2026-12-06",
      "entryPriceDate": "2026-12-04",
      "entryPrice": 37.5,
-     "lastPrice": 37.5,
-     "lastPriceDate": "2026-12-04",
-     "returnPct": 0.0,
-     "qqqPct": 0.0,
-     "spyPct": 0.0,
-     "beatQQQ": false
+     "lastPrice": 38.32,
+     "lastPriceDate": "2026-12-11",
+     "returnPct": 2.19,
+     "qqqPct": -2.11,
+     "spyPct": -3.13,
+     "beatQQQ": true
     },
     {
      "ticker": "ELE",
@@ -4999,8 +5641,21 @@
      "entryDate": "2026-12-06",
      "entryPriceDate": "2026-12-04",
      "entryPrice": 14.34,
-     "lastPrice": 14.34,
-     "lastPriceDate": "2026-12-04",
+     "lastPrice": 13.87,
+     "lastPriceDate": "2026-12-11",
+     "returnPct": -3.28,
+     "qqqPct": -2.11,
+     "spyPct": -3.13,
+     "beatQQQ": false
+    },
+    {
+     "ticker": "RCAT",
+     "company": "Red Cat Holdings Inc.",
+     "entryDate": "2026-12-13",
+     "entryPriceDate": "2026-12-11",
+     "entryPrice": 2.09,
+     "lastPrice": 2.09,
+     "lastPriceDate": "2026-12-11",
      "returnPct": 0.0,
      "qqqPct": 0.0,
      "spyPct": 0.0,
@@ -5427,6 +6082,20 @@
      "exitDate": "2026-12-06",
      "exitPriceDate": "2026-12-04",
      "exitPrice": 30.99
+    },
+    {
+     "ticker": "SITM",
+     "company": "SiTime Corporation",
+     "entryDate": "2026-11-07",
+     "entryPriceDate": "2026-11-06",
+     "entryPrice": 138.9717,
+     "returnPct": 6.29,
+     "qqqPct": -2.37,
+     "spyPct": -4.08,
+     "beatQQQ": true,
+     "exitDate": "2026-12-13",
+     "exitPriceDate": "2026-12-11",
+     "exitPrice": 147.71
     }
    ],
    "segments": [
@@ -5788,6 +6457,24 @@
       "VSTM",
       "LIFE",
       "ELE"
+     ]
+    },
+    {
+     "start": "2026-12-11",
+     "startValue": 69.959641,
+     "tickers": [
+      "ALM",
+      "ONDS",
+      "SKHY",
+      "SIMO",
+      "URGN",
+      "AXTI",
+      "NBIS",
+      "LUNR",
+      "VSTM",
+      "LIFE",
+      "ELE",
+      "RCAT"
      ]
     }
    ],
@@ -6252,7 +6939,7 @@
      "action": "add",
      "ticker": "SITM",
      "company": "SiTime Corporation",
-     "price": 416.915
+     "price": 138.9717
     },
     {
      "date": "2026-11-07",
@@ -6409,6 +7096,28 @@
     {
      "date": "2026-12-06",
      "priceDate": "2026-12-04",
+     "action": "rebalance",
+     "note": "Rebalanced to equal weight across 12 picks"
+    },
+    {
+     "date": "2026-12-13",
+     "priceDate": "2026-12-11",
+     "action": "remove",
+     "ticker": "SITM",
+     "company": "SiTime Corporation",
+     "price": 147.71
+    },
+    {
+     "date": "2026-12-13",
+     "priceDate": "2026-12-11",
+     "action": "add",
+     "ticker": "RCAT",
+     "company": "Red Cat Holdings Inc.",
+     "price": 2.09
+    },
+    {
+     "date": "2026-12-13",
+     "priceDate": "2026-12-11",
      "action": "rebalance",
      "note": "Rebalanced to equal weight across 12 picks"
     }
@@ -6585,16 +7294,36 @@
     [
      "2026-12-04",
      74.143
+    ],
+    [
+     "2026-12-07",
+     70.477
+    ],
+    [
+     "2026-12-08",
+     69.965
+    ],
+    [
+     "2026-12-09",
+     72.707
+    ],
+    [
+     "2026-12-10",
+     69.805
+    ],
+    [
+     "2026-12-11",
+     69.96
     ]
    ],
-   "returnPct": -25.86,
-   "vsQQQPct": -12.01,
-   "vsSPYPct": -19.31,
+   "returnPct": -30.04,
+   "vsQQQPct": -14.36,
+   "vsSPYPct": -20.57,
    "hitRate": {
     "beat": 17,
-    "of": 39,
-    "openBeat": 3,
-    "openOf": 10
+    "of": 41,
+    "openBeat": 2,
+    "openOf": 11
    },
    "startDate": "2026-10-07",
    "startPriceDate": "2026-10-06"
@@ -6610,11 +7339,11 @@
      "entryDate": "2026-10-07",
      "entryPriceDate": "2026-10-07",
      "entryPrice": 285.78,
-     "lastPrice": 158.04,
-     "lastPriceDate": "2026-12-04",
-     "returnPct": -44.7,
-     "qqqPct": -13.64,
-     "spyPct": -6.32,
+     "lastPrice": 149.35,
+     "lastPriceDate": "2026-12-11",
+     "returnPct": -47.74,
+     "qqqPct": -15.46,
+     "spyPct": -9.25,
      "beatQQQ": false
     },
     {
@@ -6623,11 +7352,11 @@
      "entryDate": "2026-10-07",
      "entryPriceDate": "2026-10-07",
      "entryPrice": 40.7,
-     "lastPrice": 29.62,
-     "lastPriceDate": "2026-12-04",
-     "returnPct": -27.22,
-     "qqqPct": -13.64,
-     "spyPct": -6.32,
+     "lastPrice": 28.16,
+     "lastPriceDate": "2026-12-11",
+     "returnPct": -30.81,
+     "qqqPct": -15.46,
+     "spyPct": -9.25,
      "beatQQQ": false
     },
     {
@@ -6636,11 +7365,11 @@
      "entryDate": "2026-10-07",
      "entryPriceDate": "2026-10-07",
      "entryPrice": 44.94,
-     "lastPrice": 24.53,
-     "lastPriceDate": "2026-12-04",
-     "returnPct": -45.42,
-     "qqqPct": -13.64,
-     "spyPct": -6.32,
+     "lastPrice": 21.58,
+     "lastPriceDate": "2026-12-11",
+     "returnPct": -51.98,
+     "qqqPct": -15.46,
+     "spyPct": -9.25,
      "beatQQQ": false
     },
     {
@@ -6649,11 +7378,11 @@
      "entryDate": "2026-10-17",
      "entryPriceDate": "2026-10-16",
      "entryPrice": 23.6,
-     "lastPrice": 22.0,
-     "lastPriceDate": "2026-12-04",
-     "returnPct": -6.78,
-     "qqqPct": -7.8,
-     "spyPct": -4.61,
+     "lastPrice": 21.54,
+     "lastPriceDate": "2026-12-11",
+     "returnPct": -8.73,
+     "qqqPct": -9.75,
+     "spyPct": -7.59,
      "beatQQQ": true
     },
     {
@@ -6662,11 +7391,11 @@
      "entryDate": "2026-11-07",
      "entryPriceDate": "2026-11-06",
      "entryPrice": 197.01,
-     "lastPrice": 221.64,
-     "lastPriceDate": "2026-12-04",
-     "returnPct": 12.5,
-     "qqqPct": -0.26,
-     "spyPct": -0.98,
+     "lastPrice": 209.96,
+     "lastPriceDate": "2026-12-11",
+     "returnPct": 6.57,
+     "qqqPct": -2.37,
+     "spyPct": -4.08,
      "beatQQQ": true
     },
     {
@@ -6675,11 +7404,11 @@
      "entryDate": "2026-11-07",
      "entryPriceDate": "2026-11-06",
      "entryPrice": 137.34,
-     "lastPrice": 133.15,
-     "lastPriceDate": "2026-12-04",
-     "returnPct": -3.05,
-     "qqqPct": -0.26,
-     "spyPct": -0.98,
+     "lastPrice": 128.85,
+     "lastPriceDate": "2026-12-11",
+     "returnPct": -6.18,
+     "qqqPct": -2.37,
+     "spyPct": -4.08,
      "beatQQQ": false
     },
     {
@@ -6688,11 +7417,11 @@
      "entryDate": "2026-11-14",
      "entryPriceDate": "2026-11-13",
      "entryPrice": 10.34,
-     "lastPrice": 10.55,
-     "lastPriceDate": "2026-12-04",
-     "returnPct": 2.03,
-     "qqqPct": -3.75,
-     "spyPct": -3.49,
+     "lastPrice": 10.43,
+     "lastPriceDate": "2026-12-11",
+     "returnPct": 0.87,
+     "qqqPct": -5.78,
+     "spyPct": -6.51,
      "beatQQQ": true
     },
     {
@@ -6701,12 +7430,12 @@
      "entryDate": "2026-11-14",
      "entryPriceDate": "2026-11-13",
      "entryPrice": 52.81,
-     "lastPrice": 50.02,
-     "lastPriceDate": "2026-12-04",
-     "returnPct": -5.28,
-     "qqqPct": -3.75,
-     "spyPct": -3.49,
-     "beatQQQ": false
+     "lastPrice": 52.69,
+     "lastPriceDate": "2026-12-11",
+     "returnPct": -0.23,
+     "qqqPct": -5.78,
+     "spyPct": -6.51,
+     "beatQQQ": true
     },
     {
      "ticker": "VICR",
@@ -6714,12 +7443,12 @@
      "entryDate": "2026-11-21",
      "entryPriceDate": "2026-11-20",
      "entryPrice": 125.09,
-     "lastPrice": 140.75,
-     "lastPriceDate": "2026-12-04",
-     "returnPct": 12.52,
-     "qqqPct": 7.55,
-     "spyPct": 5.55,
-     "beatQQQ": true
+     "lastPrice": 127.33,
+     "lastPriceDate": "2026-12-11",
+     "returnPct": 1.79,
+     "qqqPct": 5.28,
+     "spyPct": 2.24,
+     "beatQQQ": false
     },
     {
      "ticker": "SMTC",
@@ -6727,11 +7456,11 @@
      "entryDate": "2026-11-28",
      "entryPriceDate": "2026-11-25",
      "entryPrice": 92.93,
-     "lastPrice": 105.37,
-     "lastPriceDate": "2026-12-04",
-     "returnPct": 13.39,
-     "qqqPct": 3.23,
-     "spyPct": 1.59,
+     "lastPrice": 104.2,
+     "lastPriceDate": "2026-12-11",
+     "returnPct": 12.13,
+     "qqqPct": 1.05,
+     "spyPct": -1.59,
      "beatQQQ": true
     },
     {
@@ -6740,21 +7469,21 @@
      "entryDate": "2026-11-28",
      "entryPriceDate": "2026-11-25",
      "entryPrice": 102.39,
-     "lastPrice": 105.8,
-     "lastPriceDate": "2026-12-04",
-     "returnPct": 3.33,
-     "qqqPct": 3.23,
-     "spyPct": 1.59,
-     "beatQQQ": true
+     "lastPrice": 96.6,
+     "lastPriceDate": "2026-12-11",
+     "returnPct": -5.65,
+     "qqqPct": 1.05,
+     "spyPct": -1.59,
+     "beatQQQ": false
     },
     {
-     "ticker": "ICHR",
-     "company": "Ichor Holdings",
-     "entryDate": "2026-12-06",
-     "entryPriceDate": "2026-12-04",
-     "entryPrice": 27.13,
-     "lastPrice": 27.13,
-     "lastPriceDate": "2026-12-04",
+     "ticker": "MKSI",
+     "company": "MKS Inc.",
+     "entryDate": "2026-12-13",
+     "entryPriceDate": "2026-12-11",
+     "entryPrice": 198.93,
+     "lastPrice": 198.93,
+     "lastPriceDate": "2026-12-11",
      "returnPct": 0.0,
      "qqqPct": 0.0,
      "spyPct": 0.0,
@@ -7103,14 +7832,14 @@
      "company": "SiTime Corporation",
      "entryDate": "2026-10-07",
      "entryPriceDate": "2026-10-07",
-     "entryPrice": 665.16,
+     "entryPrice": 221.72,
      "returnPct": -37.32,
      "qqqPct": -13.41,
      "spyPct": -5.39,
      "beatQQQ": false,
      "exitDate": "2026-11-07",
      "exitPriceDate": "2026-11-06",
-     "exitPrice": 416.915
+     "exitPrice": 138.9717
     },
     {
      "ticker": "TTMI",
@@ -7265,6 +7994,20 @@
      "exitDate": "2026-12-06",
      "exitPriceDate": "2026-12-04",
      "exitPrice": 65.43
+    },
+    {
+     "ticker": "ICHR",
+     "company": "Ichor Holdings",
+     "entryDate": "2026-12-06",
+     "entryPriceDate": "2026-12-04",
+     "entryPrice": 27.13,
+     "returnPct": -4.72,
+     "qqqPct": -2.11,
+     "spyPct": -3.13,
+     "beatQQQ": false,
+     "exitDate": "2026-12-13",
+     "exitPriceDate": "2026-12-11",
+     "exitPrice": 25.85
     }
    ],
    "segments": [
@@ -7590,6 +8333,24 @@
       "SMTC",
       "INSW",
       "ICHR"
+     ]
+    },
+    {
+     "start": "2026-12-11",
+     "startValue": 65.307144,
+     "tickers": [
+      "SIMO",
+      "URGN",
+      "SMCI",
+      "DHT",
+      "AEIS",
+      "TSEM",
+      "HLIT",
+      "U",
+      "VICR",
+      "SMTC",
+      "INSW",
+      "MKSI"
      ]
     }
    ],
@@ -8088,7 +8849,7 @@
      "action": "remove",
      "ticker": "SITM",
      "company": "SiTime Corporation",
-     "price": 416.915
+     "price": 138.9717
     },
     {
      "date": "2026-11-07",
@@ -8303,6 +9064,28 @@
      "priceDate": "2026-12-04",
      "action": "rebalance",
      "note": "Rebalanced to equal weight across 12 picks"
+    },
+    {
+     "date": "2026-12-13",
+     "priceDate": "2026-12-11",
+     "action": "remove",
+     "ticker": "ICHR",
+     "company": "Ichor Holdings",
+     "price": 25.85
+    },
+    {
+     "date": "2026-12-13",
+     "priceDate": "2026-12-11",
+     "action": "add",
+     "ticker": "MKSI",
+     "company": "MKS Inc.",
+     "price": 198.93
+    },
+    {
+     "date": "2026-12-13",
+     "priceDate": "2026-12-11",
+     "action": "rebalance",
+     "note": "Rebalanced to equal weight across 12 picks"
     }
    ],
    "series": [
@@ -8473,15 +9256,35 @@
     [
      "2026-12-04",
      68.319
+    ],
+    [
+     "2026-12-07",
+     66.438
+    ],
+    [
+     "2026-12-08",
+     66.462
+    ],
+    [
+     "2026-12-09",
+     67.662
+    ],
+    [
+     "2026-12-10",
+     65.014
+    ],
+    [
+     "2026-12-11",
+     65.307
     ]
    ],
-   "returnPct": -31.68,
-   "vsQQQPct": -18.04,
-   "vsSPYPct": -25.36,
+   "returnPct": -34.69,
+   "vsQQQPct": -19.23,
+   "vsSPYPct": -25.44,
    "hitRate": {
-    "beat": 18,
-    "of": 47,
-    "openBeat": 6,
+    "beat": 17,
+    "of": 48,
+    "openBeat": 5,
     "openOf": 11
    }
   },
@@ -8491,81 +9294,16 @@
    "startPriceDate": "2026-10-09",
    "holdings": [
     {
-     "ticker": "WHD",
-     "company": "Cactus Inc.",
-     "entryDate": "2026-11-28",
-     "entryPriceDate": "2026-11-25",
-     "entryPrice": 61.43,
-     "lastPrice": 62.85,
-     "lastPriceDate": "2026-12-04",
-     "returnPct": 2.31,
-     "qqqPct": 3.23,
-     "spyPct": 1.59,
-     "beatQQQ": false
-    },
-    {
-     "ticker": "WTS",
-     "company": "Watts Water Technologies Inc.",
-     "entryDate": "2026-11-28",
-     "entryPriceDate": "2026-11-25",
-     "entryPrice": 357.19,
-     "lastPrice": 373.55,
-     "lastPriceDate": "2026-12-04",
-     "returnPct": 4.58,
-     "qqqPct": 3.23,
-     "spyPct": 1.59,
-     "beatQQQ": true
-    },
-    {
-     "ticker": "GCT",
-     "company": "GigaCloud Technology Inc",
-     "entryDate": "2026-11-28",
-     "entryPriceDate": "2026-11-25",
-     "entryPrice": 61.71,
-     "lastPrice": 71.71,
-     "lastPriceDate": "2026-12-04",
-     "returnPct": 16.2,
-     "qqqPct": 3.23,
-     "spyPct": 1.59,
-     "beatQQQ": true
-    },
-    {
-     "ticker": "NLST",
-     "company": "Netlist Inc.",
-     "entryDate": "2026-12-06",
-     "entryPriceDate": "2026-12-04",
-     "entryPrice": 5.65,
-     "lastPrice": 5.65,
-     "lastPriceDate": "2026-12-04",
-     "returnPct": 0.0,
-     "qqqPct": 0.0,
-     "spyPct": 0.0,
-     "beatQQQ": false
-    },
-    {
      "ticker": "HNGE",
      "company": "Hinge Health Inc.",
      "entryDate": "2026-12-06",
      "entryPriceDate": "2026-12-04",
      "entryPrice": 118.72,
-     "lastPrice": 118.72,
-     "lastPriceDate": "2026-12-04",
-     "returnPct": 0.0,
-     "qqqPct": 0.0,
-     "spyPct": 0.0,
-     "beatQQQ": false
-    },
-    {
-     "ticker": "IAG",
-     "company": "Iamgold Corporation",
-     "entryDate": "2026-12-06",
-     "entryPriceDate": "2026-12-04",
-     "entryPrice": 18.47,
-     "lastPrice": 18.47,
-     "lastPriceDate": "2026-12-04",
-     "returnPct": 0.0,
-     "qqqPct": 0.0,
-     "spyPct": 0.0,
+     "lastPrice": 115.06,
+     "lastPriceDate": "2026-12-11",
+     "returnPct": -3.08,
+     "qqqPct": -2.11,
+     "spyPct": -3.13,
      "beatQQQ": false
     },
     {
@@ -8574,11 +9312,11 @@
      "entryDate": "2026-12-06",
      "entryPriceDate": "2026-12-04",
      "entryPrice": 196.05,
-     "lastPrice": 196.05,
-     "lastPriceDate": "2026-12-04",
-     "returnPct": 0.0,
-     "qqqPct": 0.0,
-     "spyPct": 0.0,
+     "lastPrice": 189.56,
+     "lastPriceDate": "2026-12-11",
+     "returnPct": -3.31,
+     "qqqPct": -2.11,
+     "spyPct": -3.13,
      "beatQQQ": false
     },
     {
@@ -8587,12 +9325,12 @@
      "entryDate": "2026-12-06",
      "entryPriceDate": "2026-12-04",
      "entryPrice": 50.11,
-     "lastPrice": 50.11,
-     "lastPriceDate": "2026-12-04",
-     "returnPct": 0.0,
-     "qqqPct": 0.0,
-     "spyPct": 0.0,
-     "beatQQQ": false
+     "lastPrice": 49.35,
+     "lastPriceDate": "2026-12-11",
+     "returnPct": -1.52,
+     "qqqPct": -2.11,
+     "spyPct": -3.13,
+     "beatQQQ": true
     },
     {
      "ticker": "ABNB",
@@ -8600,12 +9338,12 @@
      "entryDate": "2026-12-06",
      "entryPriceDate": "2026-12-04",
      "entryPrice": 180.46,
-     "lastPrice": 180.46,
-     "lastPriceDate": "2026-12-04",
-     "returnPct": 0.0,
-     "qqqPct": 0.0,
-     "spyPct": 0.0,
-     "beatQQQ": false
+     "lastPrice": 189.61,
+     "lastPriceDate": "2026-12-11",
+     "returnPct": 5.07,
+     "qqqPct": -2.11,
+     "spyPct": -3.13,
+     "beatQQQ": true
     },
     {
      "ticker": "IMAX",
@@ -8613,8 +9351,99 @@
      "entryDate": "2026-12-06",
      "entryPriceDate": "2026-12-04",
      "entryPrice": 50.16,
-     "lastPrice": 50.16,
-     "lastPriceDate": "2026-12-04",
+     "lastPrice": 50.89,
+     "lastPriceDate": "2026-12-11",
+     "returnPct": 1.46,
+     "qqqPct": -2.11,
+     "spyPct": -3.13,
+     "beatQQQ": true
+    },
+    {
+     "ticker": "KNSA",
+     "company": "Kiniksa Pharmaceuticals International plc",
+     "entryDate": "2026-12-13",
+     "entryPriceDate": "2026-12-11",
+     "entryPrice": 103.05,
+     "lastPrice": 103.05,
+     "lastPriceDate": "2026-12-11",
+     "returnPct": 0.0,
+     "qqqPct": 0.0,
+     "spyPct": 0.0,
+     "beatQQQ": false
+    },
+    {
+     "ticker": "CHYM",
+     "company": "Chime Financial Inc.",
+     "entryDate": "2026-12-13",
+     "entryPriceDate": "2026-12-11",
+     "entryPrice": 33.84,
+     "lastPrice": 33.84,
+     "lastPriceDate": "2026-12-11",
+     "returnPct": 0.0,
+     "qqqPct": 0.0,
+     "spyPct": 0.0,
+     "beatQQQ": false
+    },
+    {
+     "ticker": "NBIX",
+     "company": "Neurocrine Biosciences Inc.",
+     "entryDate": "2026-12-13",
+     "entryPriceDate": "2026-12-11",
+     "entryPrice": 166.64,
+     "lastPrice": 166.64,
+     "lastPriceDate": "2026-12-11",
+     "returnPct": 0.0,
+     "qqqPct": 0.0,
+     "spyPct": 0.0,
+     "beatQQQ": false
+    },
+    {
+     "ticker": "EXPD",
+     "company": "Expeditors International of Washington Inc.",
+     "entryDate": "2026-12-13",
+     "entryPriceDate": "2026-12-11",
+     "entryPrice": 201.22,
+     "lastPrice": 201.22,
+     "lastPriceDate": "2026-12-11",
+     "returnPct": 0.0,
+     "qqqPct": 0.0,
+     "spyPct": 0.0,
+     "beatQQQ": false
+    },
+    {
+     "ticker": "HAS",
+     "company": "Hasbro Inc.",
+     "entryDate": "2026-12-13",
+     "entryPriceDate": "2026-12-11",
+     "entryPrice": 118.85,
+     "lastPrice": 118.85,
+     "lastPriceDate": "2026-12-11",
+     "returnPct": 0.0,
+     "qqqPct": 0.0,
+     "spyPct": 0.0,
+     "beatQQQ": false
+    },
+    {
+     "ticker": "PLMR",
+     "company": "Palomar Holdings Inc.",
+     "entryDate": "2026-12-13",
+     "entryPriceDate": "2026-12-11",
+     "entryPrice": 163.18,
+     "lastPrice": 163.18,
+     "lastPriceDate": "2026-12-11",
+     "returnPct": 0.0,
+     "qqqPct": 0.0,
+     "spyPct": 0.0,
+     "beatQQQ": false
+    },
+    {
+     "ticker": "LTM",
+     "company": "LATAM Airlines Group S.A.",
+     "entryDate": "2026-12-13",
+     "entryPriceDate": "2026-12-11",
+     "entryPrice": 53.57,
+     "lastPrice": 53.57,
+     "lastPriceDate": "2026-12-11",
      "returnPct": 0.0,
      "qqqPct": 0.0,
      "spyPct": 0.0,
@@ -9671,6 +10500,76 @@
      "exitDate": "2026-12-06",
      "exitPriceDate": "2026-12-04",
      "exitPrice": 206.97
+    },
+    {
+     "ticker": "WHD",
+     "company": "Cactus Inc.",
+     "entryDate": "2026-11-28",
+     "entryPriceDate": "2026-11-25",
+     "entryPrice": 61.43,
+     "returnPct": -7.49,
+     "qqqPct": 1.05,
+     "spyPct": -1.59,
+     "beatQQQ": false,
+     "exitDate": "2026-12-13",
+     "exitPriceDate": "2026-12-11",
+     "exitPrice": 56.83
+    },
+    {
+     "ticker": "WTS",
+     "company": "Watts Water Technologies Inc.",
+     "entryDate": "2026-11-28",
+     "entryPriceDate": "2026-11-25",
+     "entryPrice": 357.19,
+     "returnPct": -1.24,
+     "qqqPct": 1.05,
+     "spyPct": -1.59,
+     "beatQQQ": false,
+     "exitDate": "2026-12-13",
+     "exitPriceDate": "2026-12-11",
+     "exitPrice": 352.75
+    },
+    {
+     "ticker": "GCT",
+     "company": "GigaCloud Technology Inc",
+     "entryDate": "2026-11-28",
+     "entryPriceDate": "2026-11-25",
+     "entryPrice": 61.71,
+     "returnPct": 15.38,
+     "qqqPct": 1.05,
+     "spyPct": -1.59,
+     "beatQQQ": true,
+     "exitDate": "2026-12-13",
+     "exitPriceDate": "2026-12-11",
+     "exitPrice": 71.2
+    },
+    {
+     "ticker": "NLST",
+     "company": "Netlist Inc.",
+     "entryDate": "2026-12-06",
+     "entryPriceDate": "2026-12-04",
+     "entryPrice": 5.65,
+     "returnPct": -14.87,
+     "qqqPct": -2.11,
+     "spyPct": -3.13,
+     "beatQQQ": false,
+     "exitDate": "2026-12-13",
+     "exitPriceDate": "2026-12-11",
+     "exitPrice": 4.81
+    },
+    {
+     "ticker": "IAG",
+     "company": "Iamgold Corporation",
+     "entryDate": "2026-12-06",
+     "entryPriceDate": "2026-12-04",
+     "entryPrice": 18.47,
+     "returnPct": -4.06,
+     "qqqPct": -2.11,
+     "spyPct": -3.13,
+     "beatQQQ": false,
+     "exitDate": "2026-12-13",
+     "exitPriceDate": "2026-12-11",
+     "exitPrice": 17.72
     }
    ],
    "segments": [
@@ -10006,6 +10905,24 @@
       "TXR",
       "ABNB",
       "IMAX"
+     ]
+    },
+    {
+     "start": "2026-12-11",
+     "startValue": 94.583331,
+     "tickers": [
+      "HNGE",
+      "ANET",
+      "TXR",
+      "ABNB",
+      "IMAX",
+      "KNSA",
+      "CHYM",
+      "NBIX",
+      "EXPD",
+      "HAS",
+      "PLMR",
+      "LTM"
      ]
     }
    ],
@@ -11333,6 +12250,108 @@
      "priceDate": "2026-12-04",
      "action": "rebalance",
      "note": "Rebalanced to equal weight across 10 picks"
+    },
+    {
+     "date": "2026-12-13",
+     "priceDate": "2026-12-11",
+     "action": "remove",
+     "ticker": "WHD",
+     "company": "Cactus Inc.",
+     "price": 56.83
+    },
+    {
+     "date": "2026-12-13",
+     "priceDate": "2026-12-11",
+     "action": "remove",
+     "ticker": "WTS",
+     "company": "Watts Water Technologies Inc.",
+     "price": 352.75
+    },
+    {
+     "date": "2026-12-13",
+     "priceDate": "2026-12-11",
+     "action": "remove",
+     "ticker": "GCT",
+     "company": "GigaCloud Technology Inc",
+     "price": 71.2
+    },
+    {
+     "date": "2026-12-13",
+     "priceDate": "2026-12-11",
+     "action": "remove",
+     "ticker": "NLST",
+     "company": "Netlist Inc.",
+     "price": 4.81
+    },
+    {
+     "date": "2026-12-13",
+     "priceDate": "2026-12-11",
+     "action": "remove",
+     "ticker": "IAG",
+     "company": "Iamgold Corporation",
+     "price": 17.72
+    },
+    {
+     "date": "2026-12-13",
+     "priceDate": "2026-12-11",
+     "action": "add",
+     "ticker": "KNSA",
+     "company": "Kiniksa Pharmaceuticals International plc",
+     "price": 103.05
+    },
+    {
+     "date": "2026-12-13",
+     "priceDate": "2026-12-11",
+     "action": "add",
+     "ticker": "CHYM",
+     "company": "Chime Financial Inc.",
+     "price": 33.84
+    },
+    {
+     "date": "2026-12-13",
+     "priceDate": "2026-12-11",
+     "action": "add",
+     "ticker": "NBIX",
+     "company": "Neurocrine Biosciences Inc.",
+     "price": 166.64
+    },
+    {
+     "date": "2026-12-13",
+     "priceDate": "2026-12-11",
+     "action": "add",
+     "ticker": "EXPD",
+     "company": "Expeditors International of Washington Inc.",
+     "price": 201.22
+    },
+    {
+     "date": "2026-12-13",
+     "priceDate": "2026-12-11",
+     "action": "add",
+     "ticker": "HAS",
+     "company": "Hasbro Inc.",
+     "price": 118.85
+    },
+    {
+     "date": "2026-12-13",
+     "priceDate": "2026-12-11",
+     "action": "add",
+     "ticker": "PLMR",
+     "company": "Palomar Holdings Inc.",
+     "price": 163.18
+    },
+    {
+     "date": "2026-12-13",
+     "priceDate": "2026-12-11",
+     "action": "add",
+     "ticker": "LTM",
+     "company": "LATAM Airlines Group S.A.",
+     "price": 53.57
+    },
+    {
+     "date": "2026-12-13",
+     "priceDate": "2026-12-11",
+     "action": "rebalance",
+     "note": "Rebalanced to equal weight across 12 picks"
     }
    ],
    "series": [
@@ -11495,16 +12514,36 @@
     [
      "2026-12-04",
      98.133
+    ],
+    [
+     "2026-12-07",
+     96.188
+    ],
+    [
+     "2026-12-08",
+     96.688
+    ],
+    [
+     "2026-12-09",
+     97.84
+    ],
+    [
+     "2026-12-10",
+     94.96
+    ],
+    [
+     "2026-12-11",
+     94.583
     ]
    ],
-   "returnPct": -1.87,
-   "vsQQQPct": 11.02,
-   "vsSPYPct": 4.61,
+   "returnPct": -5.42,
+   "vsQQQPct": 9.32,
+   "vsSPYPct": 3.99,
    "hitRate": {
-    "beat": 37,
-    "of": 78,
-    "openBeat": 2,
-    "openOf": 3
+    "beat": 39,
+    "of": 85,
+    "openBeat": 3,
+    "openOf": 5
    }
   },
   "piotroski": {
@@ -11518,11 +12557,11 @@
      "entryDate": "2026-10-09",
      "entryPriceDate": "2026-10-09",
      "entryPrice": 67.48,
-     "lastPrice": 68.63,
-     "lastPriceDate": "2026-12-04",
-     "returnPct": 1.7,
-     "qqqPct": -12.89,
-     "spyPct": -6.48,
+     "lastPrice": 64.36,
+     "lastPriceDate": "2026-12-11",
+     "returnPct": -4.62,
+     "qqqPct": -14.74,
+     "spyPct": -9.41,
      "beatQQQ": true
     },
     {
@@ -11531,11 +12570,11 @@
      "entryDate": "2026-10-09",
      "entryPriceDate": "2026-10-09",
      "entryPrice": 43.8,
-     "lastPrice": 37.98,
-     "lastPriceDate": "2026-12-04",
-     "returnPct": -13.29,
-     "qqqPct": -12.89,
-     "spyPct": -6.48,
+     "lastPrice": 36.34,
+     "lastPriceDate": "2026-12-11",
+     "returnPct": -17.03,
+     "qqqPct": -14.74,
+     "spyPct": -9.41,
      "beatQQQ": false
     },
     {
@@ -11544,11 +12583,11 @@
      "entryDate": "2026-10-09",
      "entryPriceDate": "2026-10-09",
      "entryPrice": 11.16,
-     "lastPrice": 7.86,
-     "lastPriceDate": "2026-12-04",
-     "returnPct": -29.57,
-     "qqqPct": -12.89,
-     "spyPct": -6.48,
+     "lastPrice": 7.72,
+     "lastPriceDate": "2026-12-11",
+     "returnPct": -30.82,
+     "qqqPct": -14.74,
+     "spyPct": -9.41,
      "beatQQQ": false
     },
     {
@@ -11557,11 +12596,11 @@
      "entryDate": "2026-10-09",
      "entryPriceDate": "2026-10-09",
      "entryPrice": 88.22,
-     "lastPrice": 84.7,
-     "lastPriceDate": "2026-12-04",
-     "returnPct": -3.99,
-     "qqqPct": -12.89,
-     "spyPct": -6.48,
+     "lastPrice": 81.61,
+     "lastPriceDate": "2026-12-11",
+     "returnPct": -7.49,
+     "qqqPct": -14.74,
+     "spyPct": -9.41,
      "beatQQQ": true
     },
     {
@@ -11570,11 +12609,11 @@
      "entryDate": "2026-10-09",
      "entryPriceDate": "2026-10-09",
      "entryPrice": 20.52,
-     "lastPrice": 22.6,
-     "lastPriceDate": "2026-12-04",
-     "returnPct": 10.14,
-     "qqqPct": -12.89,
-     "spyPct": -6.48,
+     "lastPrice": 20.17,
+     "lastPriceDate": "2026-12-11",
+     "returnPct": -1.71,
+     "qqqPct": -14.74,
+     "spyPct": -9.41,
      "beatQQQ": true
     },
     {
@@ -11583,11 +12622,11 @@
      "entryDate": "2026-10-29",
      "entryPriceDate": "2026-10-28",
      "entryPrice": 155.48,
-     "lastPrice": 177.0,
-     "lastPriceDate": "2026-12-04",
-     "returnPct": 13.84,
-     "qqqPct": -9.81,
-     "spyPct": -5.73,
+     "lastPrice": 171.84,
+     "lastPriceDate": "2026-12-11",
+     "returnPct": 10.52,
+     "qqqPct": -11.72,
+     "spyPct": -8.68,
      "beatQQQ": true
     },
     {
@@ -11596,11 +12635,11 @@
      "entryDate": "2026-11-07",
      "entryPriceDate": "2026-11-06",
      "entryPrice": 25.17,
-     "lastPrice": 23.43,
-     "lastPriceDate": "2026-12-04",
-     "returnPct": -6.91,
-     "qqqPct": -0.26,
-     "spyPct": -0.98,
+     "lastPrice": 23.22,
+     "lastPriceDate": "2026-12-11",
+     "returnPct": -7.75,
+     "qqqPct": -2.37,
+     "spyPct": -4.08,
      "beatQQQ": false
     },
     {
@@ -11609,11 +12648,11 @@
      "entryDate": "2026-11-07",
      "entryPriceDate": "2026-11-06",
      "entryPrice": 23.4,
-     "lastPrice": 20.72,
-     "lastPriceDate": "2026-12-04",
-     "returnPct": -11.45,
-     "qqqPct": -0.26,
-     "spyPct": -0.98,
+     "lastPrice": 19.99,
+     "lastPriceDate": "2026-12-11",
+     "returnPct": -14.57,
+     "qqqPct": -2.37,
+     "spyPct": -4.08,
      "beatQQQ": false
     },
     {
@@ -11622,11 +12661,11 @@
      "entryDate": "2026-11-14",
      "entryPriceDate": "2026-11-13",
      "entryPrice": 24.83,
-     "lastPrice": 22.69,
-     "lastPriceDate": "2026-12-04",
-     "returnPct": -8.62,
-     "qqqPct": -3.75,
-     "spyPct": -3.49,
+     "lastPrice": 21.03,
+     "lastPriceDate": "2026-12-11",
+     "returnPct": -15.3,
+     "qqqPct": -5.78,
+     "spyPct": -6.51,
      "beatQQQ": false
     },
     {
@@ -11635,11 +12674,11 @@
      "entryDate": "2026-11-28",
      "entryPriceDate": "2026-11-25",
      "entryPrice": 9.32,
-     "lastPrice": 9.71,
-     "lastPriceDate": "2026-12-04",
-     "returnPct": 4.18,
-     "qqqPct": 3.23,
-     "spyPct": 1.59,
+     "lastPrice": 9.98,
+     "lastPriceDate": "2026-12-11",
+     "returnPct": 7.08,
+     "qqqPct": 1.05,
+     "spyPct": -1.59,
      "beatQQQ": true
     },
     {
@@ -11648,24 +12687,24 @@
      "entryDate": "2026-11-28",
      "entryPriceDate": "2026-11-25",
      "entryPrice": 2.38,
-     "lastPrice": 2.47,
-     "lastPriceDate": "2026-12-04",
-     "returnPct": 3.78,
-     "qqqPct": 3.23,
-     "spyPct": 1.59,
+     "lastPrice": 2.57,
+     "lastPriceDate": "2026-12-11",
+     "returnPct": 7.98,
+     "qqqPct": 1.05,
+     "spyPct": -1.59,
      "beatQQQ": true
     },
     {
-     "ticker": "IX",
-     "company": "ORIX Corporation",
-     "entryDate": "2026-11-28",
-     "entryPriceDate": "2026-11-25",
-     "entryPrice": 33.74,
-     "lastPrice": 34.19,
-     "lastPriceDate": "2026-12-04",
-     "returnPct": 1.33,
-     "qqqPct": 3.23,
-     "spyPct": 1.59,
+     "ticker": "KSS",
+     "company": "Kohl's Corporation",
+     "entryDate": "2026-12-13",
+     "entryPriceDate": "2026-12-11",
+     "entryPrice": 22.23,
+     "lastPrice": 22.23,
+     "lastPriceDate": "2026-12-11",
+     "returnPct": 0.0,
+     "qqqPct": 0.0,
+     "spyPct": 0.0,
      "beatQQQ": false
     }
    ],
@@ -11949,6 +12988,20 @@
      "exitDate": "2026-11-28",
      "exitPriceDate": "2026-11-25",
      "exitPrice": 23.39
+    },
+    {
+     "ticker": "IX",
+     "company": "ORIX Corporation",
+     "entryDate": "2026-11-28",
+     "entryPriceDate": "2026-11-25",
+     "entryPrice": 33.74,
+     "returnPct": -4.71,
+     "qqqPct": 1.05,
+     "spyPct": -1.59,
+     "beatQQQ": false,
+     "exitDate": "2026-12-13",
+     "exitPriceDate": "2026-12-11",
+     "exitPrice": 32.15
     }
    ],
    "segments": [
@@ -12166,6 +13219,24 @@
       "KEP",
       "LPL",
       "IX"
+     ]
+    },
+    {
+     "start": "2026-12-11",
+     "startValue": 99.991765,
+     "tickers": [
+      "NTR",
+      "APTV",
+      "PAGS",
+      "EXE",
+      "OCTV",
+      "AER",
+      "NVST",
+      "FMS",
+      "BVN",
+      "KEP",
+      "LPL",
+      "KSS"
      ]
     }
    ],
@@ -12581,6 +13652,28 @@
      "priceDate": "2026-11-25",
      "action": "rebalance",
      "note": "Rebalanced to equal weight across 12 picks"
+    },
+    {
+     "date": "2026-12-13",
+     "priceDate": "2026-12-11",
+     "action": "remove",
+     "ticker": "IX",
+     "company": "ORIX Corporation",
+     "price": 32.15
+    },
+    {
+     "date": "2026-12-13",
+     "priceDate": "2026-12-11",
+     "action": "add",
+     "ticker": "KSS",
+     "company": "Kohl's Corporation",
+     "price": 22.23
+    },
+    {
+     "date": "2026-12-13",
+     "priceDate": "2026-12-11",
+     "action": "rebalance",
+     "note": "Rebalanced to equal weight across 12 picks"
     }
    ],
    "series": [
@@ -12743,16 +13836,36 @@
     [
      "2026-12-04",
      103.495
+    ],
+    [
+     "2026-12-07",
+     102.685
+    ],
+    [
+     "2026-12-08",
+     102.854
+    ],
+    [
+     "2026-12-09",
+     103.805
+    ],
+    [
+     "2026-12-10",
+     100.483
+    ],
+    [
+     "2026-12-11",
+     99.992
     ]
    ],
-   "returnPct": 3.5,
-   "vsQQQPct": 16.39,
-   "vsSPYPct": 9.98,
+   "returnPct": -0.01,
+   "vsQQQPct": 14.73,
+   "vsSPYPct": 9.4,
    "hitRate": {
     "beat": 21,
     "of": 32,
     "openBeat": 6,
-    "openOf": 12
+    "openOf": 11
    }
   },
   "magic": {
@@ -12766,11 +13879,11 @@
      "entryDate": "2026-10-09",
      "entryPriceDate": "2026-10-09",
      "entryPrice": 81.35,
-     "lastPrice": 83.94,
-     "lastPriceDate": "2026-12-04",
-     "returnPct": 3.18,
-     "qqqPct": -12.89,
-     "spyPct": -6.48,
+     "lastPrice": 91.52,
+     "lastPriceDate": "2026-12-11",
+     "returnPct": 12.5,
+     "qqqPct": -14.74,
+     "spyPct": -9.41,
      "beatQQQ": true
     },
     {
@@ -12779,11 +13892,11 @@
      "entryDate": "2026-10-09",
      "entryPriceDate": "2026-10-09",
      "entryPrice": 24.54,
-     "lastPrice": 23.11,
-     "lastPriceDate": "2026-12-04",
-     "returnPct": -5.83,
-     "qqqPct": -12.89,
-     "spyPct": -6.48,
+     "lastPrice": 23.83,
+     "lastPriceDate": "2026-12-11",
+     "returnPct": -2.89,
+     "qqqPct": -14.74,
+     "spyPct": -9.41,
      "beatQQQ": true
     },
     {
@@ -12792,11 +13905,11 @@
      "entryDate": "2026-10-21",
      "entryPriceDate": "2026-10-20",
      "entryPrice": 125.11,
-     "lastPrice": 104.29,
-     "lastPriceDate": "2026-12-04",
-     "returnPct": -16.64,
-     "qqqPct": -8.81,
-     "spyPct": -5.33,
+     "lastPrice": 110.24,
+     "lastPriceDate": "2026-12-11",
+     "returnPct": -11.89,
+     "qqqPct": -10.74,
+     "spyPct": -8.29,
      "beatQQQ": false
     },
     {
@@ -12805,11 +13918,11 @@
      "entryDate": "2026-10-30",
      "entryPriceDate": "2026-10-29",
      "entryPrice": 166.2562,
-     "lastPrice": 102.46,
-     "lastPriceDate": "2026-12-04",
-     "returnPct": -38.37,
-     "qqqPct": -8.52,
-     "spyPct": -5.37,
+     "lastPrice": 85.59,
+     "lastPriceDate": "2026-12-11",
+     "returnPct": -48.52,
+     "qqqPct": -10.45,
+     "spyPct": -8.33,
      "beatQQQ": false
     },
     {
@@ -12818,11 +13931,11 @@
      "entryDate": "2026-11-14",
      "entryPriceDate": "2026-11-13",
      "entryPrice": 8.69,
-     "lastPrice": 9.09,
-     "lastPriceDate": "2026-12-04",
-     "returnPct": 4.6,
-     "qqqPct": -3.75,
-     "spyPct": -3.49,
+     "lastPrice": 9.56,
+     "lastPriceDate": "2026-12-11",
+     "returnPct": 10.01,
+     "qqqPct": -5.78,
+     "spyPct": -6.51,
      "beatQQQ": true
     },
     {
@@ -12831,11 +13944,11 @@
      "entryDate": "2026-11-21",
      "entryPriceDate": "2026-11-20",
      "entryPrice": 10.85,
-     "lastPrice": 11.81,
-     "lastPriceDate": "2026-12-04",
-     "returnPct": 8.85,
-     "qqqPct": 7.55,
-     "spyPct": 5.55,
+     "lastPrice": 11.76,
+     "lastPriceDate": "2026-12-11",
+     "returnPct": 8.39,
+     "qqqPct": 5.28,
+     "spyPct": 2.24,
      "beatQQQ": true
     },
     {
@@ -12844,11 +13957,11 @@
      "entryDate": "2026-11-21",
      "entryPriceDate": "2026-11-20",
      "entryPrice": 103.57,
-     "lastPrice": 132.32,
-     "lastPriceDate": "2026-12-04",
-     "returnPct": 27.76,
-     "qqqPct": 7.55,
-     "spyPct": 5.55,
+     "lastPrice": 128.85,
+     "lastPriceDate": "2026-12-11",
+     "returnPct": 24.41,
+     "qqqPct": 5.28,
+     "spyPct": 2.24,
      "beatQQQ": true
     },
     {
@@ -12857,60 +13970,60 @@
      "entryDate": "2026-11-28",
      "entryPriceDate": "2026-11-25",
      "entryPrice": 35.26,
-     "lastPrice": 36.37,
-     "lastPriceDate": "2026-12-04",
-     "returnPct": 3.15,
-     "qqqPct": 3.23,
-     "spyPct": 1.59,
+     "lastPrice": 34.41,
+     "lastPriceDate": "2026-12-11",
+     "returnPct": -2.41,
+     "qqqPct": 1.05,
+     "spyPct": -1.59,
      "beatQQQ": false
     },
     {
-     "ticker": "LKFT",
-     "company": "Lakefront Biotherapeutics",
-     "entryDate": "2026-12-06",
-     "entryPriceDate": "2026-12-04",
-     "entryPrice": 38.81,
-     "lastPrice": 38.81,
-     "lastPriceDate": "2026-12-04",
+     "ticker": "WEX",
+     "company": "WEX Inc.",
+     "entryDate": "2026-12-13",
+     "entryPriceDate": "2026-12-11",
+     "entryPrice": 167.83,
+     "lastPrice": 167.83,
+     "lastPriceDate": "2026-12-11",
      "returnPct": 0.0,
      "qqqPct": 0.0,
      "spyPct": 0.0,
      "beatQQQ": false
     },
     {
-     "ticker": "BCRX",
-     "company": "BioCryst Pharmaceuticals Inc.",
-     "entryDate": "2026-12-06",
-     "entryPriceDate": "2026-12-04",
-     "entryPrice": 7.54,
-     "lastPrice": 7.54,
-     "lastPriceDate": "2026-12-04",
+     "ticker": "ADBE",
+     "company": "Adobe Inc.",
+     "entryDate": "2026-12-13",
+     "entryPriceDate": "2026-12-11",
+     "entryPrice": 207.89,
+     "lastPrice": 207.89,
+     "lastPriceDate": "2026-12-11",
      "returnPct": 0.0,
      "qqqPct": 0.0,
      "spyPct": 0.0,
      "beatQQQ": false
     },
     {
-     "ticker": "WU",
-     "company": "Western Union Company (The)",
-     "entryDate": "2026-12-06",
-     "entryPriceDate": "2026-12-04",
-     "entryPrice": 6.59,
-     "lastPrice": 6.59,
-     "lastPriceDate": "2026-12-04",
+     "ticker": "SGHC",
+     "company": "Super Group (SGHC) Limited",
+     "entryDate": "2026-12-13",
+     "entryPriceDate": "2026-12-11",
+     "entryPrice": 11.14,
+     "lastPrice": 11.14,
+     "lastPriceDate": "2026-12-11",
      "returnPct": 0.0,
      "qqqPct": 0.0,
      "spyPct": 0.0,
      "beatQQQ": false
     },
     {
-     "ticker": "BZ",
-     "company": "KANZHUN LIMITED American Depository Shares",
-     "entryDate": "2026-12-06",
-     "entryPriceDate": "2026-12-04",
-     "entryPrice": 13.91,
-     "lastPrice": 13.91,
-     "lastPriceDate": "2026-12-04",
+     "ticker": "CI",
+     "company": "The Cigna Group",
+     "entryDate": "2026-12-13",
+     "entryPriceDate": "2026-12-11",
+     "entryPrice": 258.95,
+     "lastPrice": 258.95,
+     "lastPriceDate": "2026-12-11",
      "returnPct": 0.0,
      "qqqPct": 0.0,
      "spyPct": 0.0,
@@ -13365,6 +14478,62 @@
      "exitDate": "2026-12-06",
      "exitPriceDate": "2026-12-04",
      "exitPrice": 273.82
+    },
+    {
+     "ticker": "LKFT",
+     "company": "Lakefront Biotherapeutics",
+     "entryDate": "2026-12-06",
+     "entryPriceDate": "2026-12-04",
+     "entryPrice": 38.81,
+     "returnPct": -9.15,
+     "qqqPct": -2.11,
+     "spyPct": -3.13,
+     "beatQQQ": false,
+     "exitDate": "2026-12-13",
+     "exitPriceDate": "2026-12-11",
+     "exitPrice": 35.26
+    },
+    {
+     "ticker": "BCRX",
+     "company": "BioCryst Pharmaceuticals Inc.",
+     "entryDate": "2026-12-06",
+     "entryPriceDate": "2026-12-04",
+     "entryPrice": 7.54,
+     "returnPct": -4.31,
+     "qqqPct": -2.11,
+     "spyPct": -3.13,
+     "beatQQQ": false,
+     "exitDate": "2026-12-13",
+     "exitPriceDate": "2026-12-11",
+     "exitPrice": 7.215
+    },
+    {
+     "ticker": "WU",
+     "company": "Western Union Company (The)",
+     "entryDate": "2026-12-06",
+     "entryPriceDate": "2026-12-04",
+     "entryPrice": 6.59,
+     "returnPct": -11.23,
+     "qqqPct": -2.11,
+     "spyPct": -3.13,
+     "beatQQQ": false,
+     "exitDate": "2026-12-13",
+     "exitPriceDate": "2026-12-11",
+     "exitPrice": 5.85
+    },
+    {
+     "ticker": "BZ",
+     "company": "KANZHUN LIMITED American Depository Shares",
+     "entryDate": "2026-12-06",
+     "entryPriceDate": "2026-12-04",
+     "entryPrice": 13.91,
+     "returnPct": 13.66,
+     "qqqPct": -2.11,
+     "spyPct": -3.13,
+     "beatQQQ": true,
+     "exitDate": "2026-12-13",
+     "exitPriceDate": "2026-12-11",
+     "exitPrice": 15.81
     }
    ],
    "segments": [
@@ -13654,6 +14823,24 @@
       "BCRX",
       "WU",
       "BZ"
+     ]
+    },
+    {
+     "start": "2026-12-11",
+     "startValue": 96.303837,
+     "tickers": [
+      "PDD",
+      "CAAP",
+      "NTES",
+      "SNDK",
+      "YMM",
+      "WSE",
+      "SKHY",
+      "HRMY",
+      "WEX",
+      "ADBE",
+      "SGHC",
+      "CI"
      ]
     }
    ],
@@ -14285,6 +15472,76 @@
      "priceDate": "2026-12-04",
      "action": "rebalance",
      "note": "Rebalanced to equal weight across 12 picks"
+    },
+    {
+     "date": "2026-12-13",
+     "priceDate": "2026-12-11",
+     "action": "remove",
+     "ticker": "LKFT",
+     "company": "Lakefront Biotherapeutics",
+     "price": 35.26
+    },
+    {
+     "date": "2026-12-13",
+     "priceDate": "2026-12-11",
+     "action": "remove",
+     "ticker": "BCRX",
+     "company": "BioCryst Pharmaceuticals Inc.",
+     "price": 7.215
+    },
+    {
+     "date": "2026-12-13",
+     "priceDate": "2026-12-11",
+     "action": "remove",
+     "ticker": "WU",
+     "company": "Western Union Company (The)",
+     "price": 5.85
+    },
+    {
+     "date": "2026-12-13",
+     "priceDate": "2026-12-11",
+     "action": "remove",
+     "ticker": "BZ",
+     "company": "KANZHUN LIMITED American Depository Shares",
+     "price": 15.81
+    },
+    {
+     "date": "2026-12-13",
+     "priceDate": "2026-12-11",
+     "action": "add",
+     "ticker": "WEX",
+     "company": "WEX Inc.",
+     "price": 167.83
+    },
+    {
+     "date": "2026-12-13",
+     "priceDate": "2026-12-11",
+     "action": "add",
+     "ticker": "ADBE",
+     "company": "Adobe Inc.",
+     "price": 207.89
+    },
+    {
+     "date": "2026-12-13",
+     "priceDate": "2026-12-11",
+     "action": "add",
+     "ticker": "SGHC",
+     "company": "Super Group (SGHC) Limited",
+     "price": 11.14
+    },
+    {
+     "date": "2026-12-13",
+     "priceDate": "2026-12-11",
+     "action": "add",
+     "ticker": "CI",
+     "company": "The Cigna Group",
+     "price": 258.95
+    },
+    {
+     "date": "2026-12-13",
+     "priceDate": "2026-12-11",
+     "action": "rebalance",
+     "note": "Rebalanced to equal weight across 12 picks"
     }
    ],
    "series": [
@@ -14447,14 +15704,34 @@
     [
      "2026-12-04",
      97.351
+    ],
+    [
+     "2026-12-07",
+     95.821
+    ],
+    [
+     "2026-12-08",
+     96.117
+    ],
+    [
+     "2026-12-09",
+     97.505
+    ],
+    [
+     "2026-12-10",
+     94.462
+    ],
+    [
+     "2026-12-11",
+     96.304
     ]
    ],
-   "returnPct": -2.65,
-   "vsQQQPct": 10.24,
-   "vsSPYPct": 3.83,
+   "returnPct": -3.7,
+   "vsQQQPct": 11.04,
+   "vsSPYPct": 5.71,
    "hitRate": {
-    "beat": 24,
-    "of": 40,
+    "beat": 25,
+    "of": 44,
     "openBeat": 5,
     "openOf": 8
    }
@@ -14465,68 +15742,16 @@
    "startPriceDate": "2026-10-13",
    "holdings": [
     {
-     "ticker": "MTDR",
-     "company": "Matador Resources Company",
-     "entryDate": "2026-11-14",
-     "entryPriceDate": "2026-11-13",
-     "entryPrice": 53.47,
-     "lastPrice": 49.52,
-     "lastPriceDate": "2026-12-04",
-     "returnPct": -7.39,
-     "qqqPct": -3.75,
-     "spyPct": -3.49,
-     "beatQQQ": false
-    },
-    {
-     "ticker": "BW",
-     "company": "Babcock & Wilcox Enterprises Inc.",
-     "entryDate": "2026-11-14",
-     "entryPriceDate": "2026-11-13",
-     "entryPrice": 4.56,
-     "lastPrice": 4.48,
-     "lastPriceDate": "2026-12-04",
-     "returnPct": -1.75,
-     "qqqPct": -3.75,
-     "spyPct": -3.49,
-     "beatQQQ": true
-    },
-    {
-     "ticker": "DOX",
-     "company": "Amdocs Limited",
-     "entryDate": "2026-11-14",
-     "entryPriceDate": "2026-11-13",
-     "entryPrice": 44.79,
-     "lastPrice": 44.73,
-     "lastPriceDate": "2026-12-04",
-     "returnPct": -0.13,
-     "qqqPct": -3.75,
-     "spyPct": -3.49,
-     "beatQQQ": true
-    },
-    {
-     "ticker": "LRMR",
-     "company": "Larimar Therapeutics Inc.",
-     "entryDate": "2026-11-21",
-     "entryPriceDate": "2026-11-20",
-     "entryPrice": 3.14,
-     "lastPrice": 3.33,
-     "lastPriceDate": "2026-12-04",
-     "returnPct": 6.05,
-     "qqqPct": 7.55,
-     "spyPct": 5.55,
-     "beatQQQ": false
-    },
-    {
      "ticker": "RMIX",
      "company": "Suncrete Inc.",
      "entryDate": "2026-11-21",
      "entryPriceDate": "2026-11-20",
      "entryPrice": 5.85,
-     "lastPrice": 6.94,
-     "lastPriceDate": "2026-12-04",
-     "returnPct": 18.63,
-     "qqqPct": 7.55,
-     "spyPct": 5.55,
+     "lastPrice": 6.2,
+     "lastPriceDate": "2026-12-11",
+     "returnPct": 5.98,
+     "qqqPct": 5.28,
+     "spyPct": 2.24,
      "beatQQQ": true
     },
     {
@@ -14535,12 +15760,12 @@
      "entryDate": "2026-11-21",
      "entryPriceDate": "2026-11-20",
      "entryPrice": 8.96,
-     "lastPrice": 9.86,
-     "lastPriceDate": "2026-12-04",
-     "returnPct": 10.04,
-     "qqqPct": 7.55,
-     "spyPct": 5.55,
-     "beatQQQ": true
+     "lastPrice": 8.66,
+     "lastPriceDate": "2026-12-11",
+     "returnPct": -3.35,
+     "qqqPct": 5.28,
+     "spyPct": 2.24,
+     "beatQQQ": false
     },
     {
      "ticker": "ITG",
@@ -14548,11 +15773,11 @@
      "entryDate": "2026-11-21",
      "entryPriceDate": "2026-11-20",
      "entryPrice": 5.53,
-     "lastPrice": 6.8,
-     "lastPriceDate": "2026-12-04",
-     "returnPct": 22.97,
-     "qqqPct": 7.55,
-     "spyPct": 5.55,
+     "lastPrice": 6.41,
+     "lastPriceDate": "2026-12-11",
+     "returnPct": 15.91,
+     "qqqPct": 5.28,
+     "spyPct": 2.24,
      "beatQQQ": true
     },
     {
@@ -14561,11 +15786,11 @@
      "entryDate": "2026-11-21",
      "entryPriceDate": "2026-11-20",
      "entryPrice": 18.0,
-     "lastPrice": 21.9,
-     "lastPriceDate": "2026-12-04",
-     "returnPct": 21.67,
-     "qqqPct": 7.55,
-     "spyPct": 5.55,
+     "lastPrice": 21.15,
+     "lastPriceDate": "2026-12-11",
+     "returnPct": 17.5,
+     "qqqPct": 5.28,
+     "spyPct": 2.24,
      "beatQQQ": true
     },
     {
@@ -14574,11 +15799,11 @@
      "entryDate": "2026-11-21",
      "entryPriceDate": "2026-11-20",
      "entryPrice": 12.17,
-     "lastPrice": 12.58,
-     "lastPriceDate": "2026-12-04",
-     "returnPct": 3.37,
-     "qqqPct": 7.55,
-     "spyPct": 5.55,
+     "lastPrice": 11.43,
+     "lastPriceDate": "2026-12-11",
+     "returnPct": -6.08,
+     "qqqPct": 5.28,
+     "spyPct": 2.24,
      "beatQQQ": false
     },
     {
@@ -14587,25 +15812,12 @@
      "entryDate": "2026-11-28",
      "entryPriceDate": "2026-11-25",
      "entryPrice": 6.55,
-     "lastPrice": 6.32,
-     "lastPriceDate": "2026-12-04",
-     "returnPct": -3.51,
-     "qqqPct": 3.23,
-     "spyPct": 1.59,
+     "lastPrice": 5.99,
+     "lastPriceDate": "2026-12-11",
+     "returnPct": -8.55,
+     "qqqPct": 1.05,
+     "spyPct": -1.59,
      "beatQQQ": false
-    },
-    {
-     "ticker": "CSQR",
-     "company": "Csquare Inc.",
-     "entryDate": "2026-11-28",
-     "entryPriceDate": "2026-11-25",
-     "entryPrice": 14.91,
-     "lastPrice": 16.74,
-     "lastPriceDate": "2026-12-04",
-     "returnPct": 12.27,
-     "qqqPct": 3.23,
-     "spyPct": 1.59,
-     "beatQQQ": true
     },
     {
      "ticker": "GPRE",
@@ -14613,8 +15825,73 @@
      "entryDate": "2026-12-06",
      "entryPriceDate": "2026-12-04",
      "entryPrice": 12.44,
-     "lastPrice": 12.44,
-     "lastPriceDate": "2026-12-04",
+     "lastPrice": 12.08,
+     "lastPriceDate": "2026-12-11",
+     "returnPct": -2.89,
+     "qqqPct": -2.11,
+     "spyPct": -3.13,
+     "beatQQQ": false
+    },
+    {
+     "ticker": "SEI",
+     "company": "Solaris Energy Infrastructure Inc.",
+     "entryDate": "2026-12-13",
+     "entryPriceDate": "2026-12-11",
+     "entryPrice": 61.09,
+     "lastPrice": 61.09,
+     "lastPriceDate": "2026-12-11",
+     "returnPct": 0.0,
+     "qqqPct": 0.0,
+     "spyPct": 0.0,
+     "beatQQQ": false
+    },
+    {
+     "ticker": "CWBC",
+     "company": "Community West Bancshares",
+     "entryDate": "2026-12-13",
+     "entryPriceDate": "2026-12-11",
+     "entryPrice": 22.14,
+     "lastPrice": 22.14,
+     "lastPriceDate": "2026-12-11",
+     "returnPct": 0.0,
+     "qqqPct": 0.0,
+     "spyPct": 0.0,
+     "beatQQQ": false
+    },
+    {
+     "ticker": "ETN",
+     "company": "Eaton Corporation PLC",
+     "entryDate": "2026-12-13",
+     "entryPriceDate": "2026-12-11",
+     "entryPrice": 320.37,
+     "lastPrice": 320.37,
+     "lastPriceDate": "2026-12-11",
+     "returnPct": 0.0,
+     "qqqPct": 0.0,
+     "spyPct": 0.0,
+     "beatQQQ": false
+    },
+    {
+     "ticker": "CRMD",
+     "company": "CorMedix Inc.",
+     "entryDate": "2026-12-13",
+     "entryPriceDate": "2026-12-11",
+     "entryPrice": 5.31,
+     "lastPrice": 5.31,
+     "lastPriceDate": "2026-12-11",
+     "returnPct": 0.0,
+     "qqqPct": 0.0,
+     "spyPct": 0.0,
+     "beatQQQ": false
+    },
+    {
+     "ticker": "ECVT",
+     "company": "Ecovyst Inc.",
+     "entryDate": "2026-12-13",
+     "entryPriceDate": "2026-12-11",
+     "entryPrice": 9.29,
+     "lastPrice": 9.29,
+     "lastPriceDate": "2026-12-11",
      "returnPct": 0.0,
      "qqqPct": 0.0,
      "spyPct": 0.0,
@@ -15027,6 +16304,76 @@
      "exitDate": "2026-12-06",
      "exitPriceDate": "2026-12-04",
      "exitPrice": 30.31
+    },
+    {
+     "ticker": "MTDR",
+     "company": "Matador Resources Company",
+     "entryDate": "2026-11-14",
+     "entryPriceDate": "2026-11-13",
+     "entryPrice": 53.47,
+     "returnPct": -20.31,
+     "qqqPct": -5.78,
+     "spyPct": -6.51,
+     "beatQQQ": false,
+     "exitDate": "2026-12-13",
+     "exitPriceDate": "2026-12-11",
+     "exitPrice": 42.61
+    },
+    {
+     "ticker": "BW",
+     "company": "Babcock & Wilcox Enterprises Inc.",
+     "entryDate": "2026-11-14",
+     "entryPriceDate": "2026-11-13",
+     "entryPrice": 4.56,
+     "returnPct": -17.54,
+     "qqqPct": -5.78,
+     "spyPct": -6.51,
+     "beatQQQ": false,
+     "exitDate": "2026-12-13",
+     "exitPriceDate": "2026-12-11",
+     "exitPrice": 3.76
+    },
+    {
+     "ticker": "DOX",
+     "company": "Amdocs Limited",
+     "entryDate": "2026-11-14",
+     "entryPriceDate": "2026-11-13",
+     "entryPrice": 44.79,
+     "returnPct": -3.66,
+     "qqqPct": -5.78,
+     "spyPct": -6.51,
+     "beatQQQ": true,
+     "exitDate": "2026-12-13",
+     "exitPriceDate": "2026-12-11",
+     "exitPrice": 43.15
+    },
+    {
+     "ticker": "LRMR",
+     "company": "Larimar Therapeutics Inc.",
+     "entryDate": "2026-11-21",
+     "entryPriceDate": "2026-11-20",
+     "entryPrice": 3.14,
+     "returnPct": -10.51,
+     "qqqPct": 5.28,
+     "spyPct": 2.24,
+     "beatQQQ": false,
+     "exitDate": "2026-12-13",
+     "exitPriceDate": "2026-12-11",
+     "exitPrice": 2.81
+    },
+    {
+     "ticker": "CSQR",
+     "company": "Csquare Inc.",
+     "entryDate": "2026-11-28",
+     "entryPriceDate": "2026-11-25",
+     "entryPrice": 14.91,
+     "returnPct": 1.61,
+     "qqqPct": 1.05,
+     "spyPct": -1.59,
+     "beatQQQ": true,
+     "exitDate": "2026-12-13",
+     "exitPriceDate": "2026-12-11",
+     "exitPrice": 15.15
     }
    ],
    "segments": [
@@ -15256,6 +16603,24 @@
       "GNL",
       "CSQR",
       "GPRE"
+     ]
+    },
+    {
+     "start": "2026-12-11",
+     "startValue": 100.195958,
+     "tickers": [
+      "RMIX",
+      "ADIG",
+      "ITG",
+      "FPS",
+      "OFRM",
+      "GNL",
+      "GPRE",
+      "SEI",
+      "CWBC",
+      "ETN",
+      "CRMD",
+      "ECVT"
      ]
     }
    ],
@@ -15839,6 +17204,92 @@
      "priceDate": "2026-12-04",
      "action": "rebalance",
      "note": "Rebalanced to equal weight across 12 picks"
+    },
+    {
+     "date": "2026-12-13",
+     "priceDate": "2026-12-11",
+     "action": "remove",
+     "ticker": "MTDR",
+     "company": "Matador Resources Company",
+     "price": 42.61
+    },
+    {
+     "date": "2026-12-13",
+     "priceDate": "2026-12-11",
+     "action": "remove",
+     "ticker": "BW",
+     "company": "Babcock & Wilcox Enterprises Inc.",
+     "price": 3.76
+    },
+    {
+     "date": "2026-12-13",
+     "priceDate": "2026-12-11",
+     "action": "remove",
+     "ticker": "DOX",
+     "company": "Amdocs Limited",
+     "price": 43.15
+    },
+    {
+     "date": "2026-12-13",
+     "priceDate": "2026-12-11",
+     "action": "remove",
+     "ticker": "LRMR",
+     "company": "Larimar Therapeutics Inc.",
+     "price": 2.81
+    },
+    {
+     "date": "2026-12-13",
+     "priceDate": "2026-12-11",
+     "action": "remove",
+     "ticker": "CSQR",
+     "company": "Csquare Inc.",
+     "price": 15.15
+    },
+    {
+     "date": "2026-12-13",
+     "priceDate": "2026-12-11",
+     "action": "add",
+     "ticker": "SEI",
+     "company": "Solaris Energy Infrastructure Inc.",
+     "price": 61.09
+    },
+    {
+     "date": "2026-12-13",
+     "priceDate": "2026-12-11",
+     "action": "add",
+     "ticker": "CWBC",
+     "company": "Community West Bancshares",
+     "price": 22.14
+    },
+    {
+     "date": "2026-12-13",
+     "priceDate": "2026-12-11",
+     "action": "add",
+     "ticker": "ETN",
+     "company": "Eaton Corporation PLC",
+     "price": 320.37
+    },
+    {
+     "date": "2026-12-13",
+     "priceDate": "2026-12-11",
+     "action": "add",
+     "ticker": "CRMD",
+     "company": "CorMedix Inc.",
+     "price": 5.31
+    },
+    {
+     "date": "2026-12-13",
+     "priceDate": "2026-12-11",
+     "action": "add",
+     "ticker": "ECVT",
+     "company": "Ecovyst Inc.",
+     "price": 9.29
+    },
+    {
+     "date": "2026-12-13",
+     "priceDate": "2026-12-11",
+     "action": "rebalance",
+     "note": "Rebalanced to equal weight across 12 picks"
     }
    ],
    "series": [
@@ -15993,20 +17444,40 @@
     [
      "2026-12-04",
      110.098
+    ],
+    [
+     "2026-12-07",
+     105.155
+    ],
+    [
+     "2026-12-08",
+     102.532
+    ],
+    [
+     "2026-12-09",
+     105.54
+    ],
+    [
+     "2026-12-10",
+     99.928
+    ],
+    [
+     "2026-12-11",
+     100.196
     ]
    ],
-   "returnPct": 10.1,
-   "vsQQQPct": 22.09,
-   "vsSPYPct": 16.52,
+   "returnPct": 0.2,
+   "vsQQQPct": 14.05,
+   "vsSPYPct": 9.55,
    "hitRate": {
-    "beat": 30,
-    "of": 37,
-    "openBeat": 7,
-    "openOf": 11
+    "beat": 28,
+    "of": 38,
+    "openBeat": 3,
+    "openOf": 7
    }
   }
  },
- "latestDate": "2026-12-04",
+ "latestDate": "2026-12-11",
  "benchSeries": {
   "QQQ": [
    [
@@ -16180,6 +17651,26 @@
    [
     "2026-12-04",
     86.145
+   ],
+   [
+    "2026-12-07",
+    84.796
+   ],
+   [
+    "2026-12-08",
+    85.529
+   ],
+   [
+    "2026-12-09",
+    86.05
+   ],
+   [
+    "2026-12-10",
+    83.274
+   ],
+   [
+    "2026-12-11",
+    84.323
    ]
   ],
   "SPY": [
@@ -16354,6 +17845,26 @@
    [
     "2026-12-04",
     93.453
+   ],
+   [
+    "2026-12-07",
+    92.562
+   ],
+   [
+    "2026-12-08",
+    92.975
+   ],
+   [
+    "2026-12-09",
+    93.025
+   ],
+   [
+    "2026-12-10",
+    90.298
+   ],
+   [
+    "2026-12-11",
+    90.527
    ]
   ]
  },
@@ -16372,11 +17883,11 @@
       "entryDate": "2026-11-16",
       "entryPriceDate": "2026-11-13",
       "entryPrice": 26.865,
-      "lastPrice": 24.53,
-      "lastPriceDate": "2026-12-04",
-      "returnPct": -8.69,
-      "qqqPct": -3.75,
-      "spyPct": -3.49,
+      "lastPrice": 21.58,
+      "lastPriceDate": "2026-12-11",
+      "returnPct": -19.67,
+      "qqqPct": -5.78,
+      "spyPct": -6.51,
       "beatQQQ": false
      },
      {
@@ -16385,11 +17896,11 @@
       "entryDate": "2026-11-16",
       "entryPriceDate": "2026-11-13",
       "entryPrice": 219.68,
-      "lastPrice": 221.64,
-      "lastPriceDate": "2026-12-04",
-      "returnPct": 0.89,
-      "qqqPct": -3.75,
-      "spyPct": -3.49,
+      "lastPrice": 209.96,
+      "lastPriceDate": "2026-12-11",
+      "returnPct": -4.42,
+      "qqqPct": -5.78,
+      "spyPct": -6.51,
       "beatQQQ": true
      },
      {
@@ -16398,11 +17909,11 @@
       "entryDate": "2026-11-16",
       "entryPriceDate": "2026-11-13",
       "entryPrice": 169.45,
-      "lastPrice": 158.04,
-      "lastPriceDate": "2026-12-04",
-      "returnPct": -6.73,
-      "qqqPct": -3.75,
-      "spyPct": -3.49,
+      "lastPrice": 149.35,
+      "lastPriceDate": "2026-12-11",
+      "returnPct": -11.86,
+      "qqqPct": -5.78,
+      "spyPct": -6.51,
       "beatQQQ": false
      },
      {
@@ -16411,11 +17922,11 @@
       "entryDate": "2026-11-16",
       "entryPriceDate": "2026-11-13",
       "entryPrice": 10.34,
-      "lastPrice": 10.55,
-      "lastPriceDate": "2026-12-04",
-      "returnPct": 2.03,
-      "qqqPct": -3.75,
-      "spyPct": -3.49,
+      "lastPrice": 10.43,
+      "lastPriceDate": "2026-12-11",
+      "returnPct": 0.87,
+      "qqqPct": -5.78,
+      "spyPct": -6.51,
       "beatQQQ": true
      },
      {
@@ -16424,11 +17935,11 @@
       "entryDate": "2026-11-16",
       "entryPriceDate": "2026-11-13",
       "entryPrice": 146.89,
-      "lastPrice": 133.15,
-      "lastPriceDate": "2026-12-04",
-      "returnPct": -9.35,
-      "qqqPct": -3.75,
-      "spyPct": -3.49,
+      "lastPrice": 128.85,
+      "lastPriceDate": "2026-12-11",
+      "returnPct": -12.28,
+      "qqqPct": -5.78,
+      "spyPct": -6.51,
       "beatQQQ": false
      },
      {
@@ -16437,25 +17948,12 @@
       "entryDate": "2026-11-16",
       "entryPriceDate": "2026-11-13",
       "entryPrice": 26.18,
-      "lastPrice": 29.62,
-      "lastPriceDate": "2026-12-04",
-      "returnPct": 13.14,
-      "qqqPct": -3.75,
-      "spyPct": -3.49,
+      "lastPrice": 28.16,
+      "lastPriceDate": "2026-12-11",
+      "returnPct": 7.56,
+      "qqqPct": -5.78,
+      "spyPct": -6.51,
       "beatQQQ": true
-     },
-     {
-      "ticker": "TTMI",
-      "company": "TTM Technologies Inc.",
-      "entryDate": "2026-11-16",
-      "entryPriceDate": "2026-11-13",
-      "entryPrice": 74.08,
-      "lastPrice": 65.43,
-      "lastPriceDate": "2026-12-04",
-      "returnPct": -11.68,
-      "qqqPct": -3.75,
-      "spyPct": -3.49,
-      "beatQQQ": false
      },
      {
       "ticker": "VICR",
@@ -16463,11 +17961,11 @@
       "entryDate": "2026-11-16",
       "entryPriceDate": "2026-11-13",
       "entryPrice": 159.05,
-      "lastPrice": 140.75,
-      "lastPriceDate": "2026-12-04",
-      "returnPct": -11.51,
-      "qqqPct": -3.75,
-      "spyPct": -3.49,
+      "lastPrice": 127.33,
+      "lastPriceDate": "2026-12-11",
+      "returnPct": -19.94,
+      "qqqPct": -5.78,
+      "spyPct": -6.51,
       "beatQQQ": false
      },
      {
@@ -16476,11 +17974,11 @@
       "entryDate": "2026-11-28",
       "entryPriceDate": "2026-11-25",
       "entryPrice": 92.93,
-      "lastPrice": 105.37,
-      "lastPriceDate": "2026-12-04",
-      "returnPct": 13.39,
-      "qqqPct": 3.23,
-      "spyPct": 1.59,
+      "lastPrice": 104.2,
+      "lastPriceDate": "2026-12-11",
+      "returnPct": 12.13,
+      "qqqPct": 1.05,
+      "spyPct": -1.59,
       "beatQQQ": true
      },
      {
@@ -16489,12 +17987,12 @@
       "entryDate": "2026-11-28",
       "entryPriceDate": "2026-11-25",
       "entryPrice": 102.39,
-      "lastPrice": 105.8,
-      "lastPriceDate": "2026-12-04",
-      "returnPct": 3.33,
-      "qqqPct": 3.23,
-      "spyPct": 1.59,
-      "beatQQQ": true
+      "lastPrice": 96.6,
+      "lastPriceDate": "2026-12-11",
+      "returnPct": -5.65,
+      "qqqPct": 1.05,
+      "spyPct": -1.59,
+      "beatQQQ": false
      },
      {
       "ticker": "MKSI",
@@ -16502,21 +18000,34 @@
       "entryDate": "2026-11-28",
       "entryPriceDate": "2026-11-25",
       "entryPrice": 183.82,
-      "lastPrice": 208.82,
-      "lastPriceDate": "2026-12-04",
-      "returnPct": 13.6,
-      "qqqPct": 3.23,
-      "spyPct": 1.59,
+      "lastPrice": 198.93,
+      "lastPriceDate": "2026-12-11",
+      "returnPct": 8.22,
+      "qqqPct": 1.05,
+      "spyPct": -1.59,
       "beatQQQ": true
      },
      {
-      "ticker": "ICHR",
-      "company": "Ichor Holdings",
-      "entryDate": "2026-12-06",
-      "entryPriceDate": "2026-12-04",
-      "entryPrice": 27.13,
-      "lastPrice": 27.13,
-      "lastPriceDate": "2026-12-04",
+      "ticker": "DHT",
+      "company": "DHT Holdings Inc.",
+      "entryDate": "2026-12-13",
+      "entryPriceDate": "2026-12-11",
+      "entryPrice": 21.54,
+      "lastPrice": 21.54,
+      "lastPriceDate": "2026-12-11",
+      "returnPct": 0.0,
+      "qqqPct": 0.0,
+      "spyPct": 0.0,
+      "beatQQQ": false
+     },
+     {
+      "ticker": "U",
+      "company": "Unity Software Inc.",
+      "entryDate": "2026-12-13",
+      "entryPriceDate": "2026-12-11",
+      "entryPrice": 52.69,
+      "lastPrice": 52.69,
+      "lastPriceDate": "2026-12-11",
       "returnPct": 0.0,
       "qqqPct": 0.0,
       "spyPct": 0.0,
@@ -16593,6 +18104,34 @@
       "exitDate": "2026-12-06",
       "exitPriceDate": "2026-12-04",
       "exitPrice": 79.83
+     },
+     {
+      "ticker": "TTMI",
+      "company": "TTM Technologies Inc.",
+      "entryDate": "2026-11-16",
+      "entryPriceDate": "2026-11-13",
+      "entryPrice": 74.08,
+      "returnPct": -17.28,
+      "qqqPct": -5.78,
+      "spyPct": -6.51,
+      "beatQQQ": false,
+      "exitDate": "2026-12-13",
+      "exitPriceDate": "2026-12-11",
+      "exitPrice": 61.28
+     },
+     {
+      "ticker": "ICHR",
+      "company": "Ichor Holdings",
+      "entryDate": "2026-12-06",
+      "entryPriceDate": "2026-12-04",
+      "entryPrice": 27.13,
+      "returnPct": -4.72,
+      "qqqPct": -2.11,
+      "spyPct": -3.13,
+      "beatQQQ": false,
+      "exitDate": "2026-12-13",
+      "exitPriceDate": "2026-12-11",
+      "exitPrice": 25.85
      }
     ],
     "segments": [
@@ -16666,6 +18205,24 @@
        "INSW",
        "MKSI",
        "ICHR"
+      ]
+     },
+     {
+      "start": "2026-12-11",
+      "startValue": 88.810463,
+      "tickers": [
+       "SMCI",
+       "AEIS",
+       "SIMO",
+       "HLIT",
+       "TSEM",
+       "URGN",
+       "VICR",
+       "SMTC",
+       "INSW",
+       "MKSI",
+       "DHT",
+       "U"
       ]
      }
     ],
@@ -16787,6 +18344,44 @@
       "priceDate": "2026-12-04",
       "action": "rebalance",
       "note": "Rebalanced to equal weight across 12 picks"
+     },
+     {
+      "date": "2026-12-13",
+      "priceDate": "2026-12-11",
+      "action": "remove",
+      "ticker": "TTMI",
+      "company": "TTM Technologies Inc.",
+      "price": 61.28
+     },
+     {
+      "date": "2026-12-13",
+      "priceDate": "2026-12-11",
+      "action": "remove",
+      "ticker": "ICHR",
+      "company": "Ichor Holdings",
+      "price": 25.85
+     },
+     {
+      "date": "2026-12-13",
+      "priceDate": "2026-12-11",
+      "action": "add",
+      "ticker": "DHT",
+      "company": "DHT Holdings Inc.",
+      "price": 21.54
+     },
+     {
+      "date": "2026-12-13",
+      "priceDate": "2026-12-11",
+      "action": "add",
+      "ticker": "U",
+      "company": "Unity Software Inc.",
+      "price": 52.69
+     },
+     {
+      "date": "2026-12-13",
+      "priceDate": "2026-12-11",
+      "action": "rebalance",
+      "note": "Rebalanced to equal weight across 12 picks"
      }
     ],
     "series": [
@@ -16849,16 +18444,36 @@
      [
       "2026-12-04",
       94.081
+     ],
+     [
+      "2026-12-07",
+      90.206
+     ],
+     [
+      "2026-12-08",
+      89.853
+     ],
+     [
+      "2026-12-09",
+      91.834
+     ],
+     [
+      "2026-12-10",
+      87.619
+     ],
+     [
+      "2026-12-11",
+      88.81
      ]
     ],
-    "returnPct": -5.92,
-    "vsQQQPct": -2.17,
-    "vsSPYPct": -2.43,
+    "returnPct": -11.19,
+    "vsQQQPct": -5.41,
+    "vsSPYPct": -4.68,
     "hitRate": {
-     "beat": 7,
-     "of": 16,
-     "openBeat": 6,
-     "openOf": 11
+     "beat": 6,
+     "of": 17,
+     "openBeat": 5,
+     "openOf": 10
     }
    },
    "eiShadowB": {
@@ -16874,11 +18489,11 @@
       "entryDate": "2026-11-16",
       "entryPriceDate": "2026-11-13",
       "entryPrice": 26.865,
-      "lastPrice": 24.53,
-      "lastPriceDate": "2026-12-04",
-      "returnPct": -8.69,
-      "qqqPct": -3.75,
-      "spyPct": -3.49,
+      "lastPrice": 21.58,
+      "lastPriceDate": "2026-12-11",
+      "returnPct": -19.67,
+      "qqqPct": -5.78,
+      "spyPct": -6.51,
       "beatQQQ": false
      },
      {
@@ -16887,11 +18502,11 @@
       "entryDate": "2026-11-16",
       "entryPriceDate": "2026-11-13",
       "entryPrice": 169.45,
-      "lastPrice": 158.04,
-      "lastPriceDate": "2026-12-04",
-      "returnPct": -6.73,
-      "qqqPct": -3.75,
-      "spyPct": -3.49,
+      "lastPrice": 149.35,
+      "lastPriceDate": "2026-12-11",
+      "returnPct": -11.86,
+      "qqqPct": -5.78,
+      "spyPct": -6.51,
       "beatQQQ": false
      },
      {
@@ -16900,11 +18515,11 @@
       "entryDate": "2026-11-16",
       "entryPriceDate": "2026-11-13",
       "entryPrice": 219.68,
-      "lastPrice": 221.64,
-      "lastPriceDate": "2026-12-04",
-      "returnPct": 0.89,
-      "qqqPct": -3.75,
-      "spyPct": -3.49,
+      "lastPrice": 209.96,
+      "lastPriceDate": "2026-12-11",
+      "returnPct": -4.42,
+      "qqqPct": -5.78,
+      "spyPct": -6.51,
       "beatQQQ": true
      },
      {
@@ -16913,11 +18528,11 @@
       "entryDate": "2026-11-16",
       "entryPriceDate": "2026-11-13",
       "entryPrice": 10.34,
-      "lastPrice": 10.55,
-      "lastPriceDate": "2026-12-04",
-      "returnPct": 2.03,
-      "qqqPct": -3.75,
-      "spyPct": -3.49,
+      "lastPrice": 10.43,
+      "lastPriceDate": "2026-12-11",
+      "returnPct": 0.87,
+      "qqqPct": -5.78,
+      "spyPct": -6.51,
       "beatQQQ": true
      },
      {
@@ -16926,11 +18541,11 @@
       "entryDate": "2026-11-16",
       "entryPriceDate": "2026-11-13",
       "entryPrice": 26.18,
-      "lastPrice": 29.62,
-      "lastPriceDate": "2026-12-04",
-      "returnPct": 13.14,
-      "qqqPct": -3.75,
-      "spyPct": -3.49,
+      "lastPrice": 28.16,
+      "lastPriceDate": "2026-12-11",
+      "returnPct": 7.56,
+      "qqqPct": -5.78,
+      "spyPct": -6.51,
       "beatQQQ": true
      },
      {
@@ -16939,24 +18554,11 @@
       "entryDate": "2026-11-16",
       "entryPriceDate": "2026-11-13",
       "entryPrice": 146.89,
-      "lastPrice": 133.15,
-      "lastPriceDate": "2026-12-04",
-      "returnPct": -9.35,
-      "qqqPct": -3.75,
-      "spyPct": -3.49,
-      "beatQQQ": false
-     },
-     {
-      "ticker": "TTMI",
-      "company": "TTM Technologies Inc.",
-      "entryDate": "2026-11-16",
-      "entryPriceDate": "2026-11-13",
-      "entryPrice": 74.08,
-      "lastPrice": 65.43,
-      "lastPriceDate": "2026-12-04",
-      "returnPct": -11.68,
-      "qqqPct": -3.75,
-      "spyPct": -3.49,
+      "lastPrice": 128.85,
+      "lastPriceDate": "2026-12-11",
+      "returnPct": -12.28,
+      "qqqPct": -5.78,
+      "spyPct": -6.51,
       "beatQQQ": false
      },
      {
@@ -16965,12 +18567,12 @@
       "entryDate": "2026-11-21",
       "entryPriceDate": "2026-11-20",
       "entryPrice": 125.09,
-      "lastPrice": 140.75,
-      "lastPriceDate": "2026-12-04",
-      "returnPct": 12.52,
-      "qqqPct": 7.55,
-      "spyPct": 5.55,
-      "beatQQQ": true
+      "lastPrice": 127.33,
+      "lastPriceDate": "2026-12-11",
+      "returnPct": 1.79,
+      "qqqPct": 5.28,
+      "spyPct": 2.24,
+      "beatQQQ": false
      },
      {
       "ticker": "SMTC",
@@ -16978,11 +18580,11 @@
       "entryDate": "2026-11-28",
       "entryPriceDate": "2026-11-25",
       "entryPrice": 92.93,
-      "lastPrice": 105.37,
-      "lastPriceDate": "2026-12-04",
-      "returnPct": 13.39,
-      "qqqPct": 3.23,
-      "spyPct": 1.59,
+      "lastPrice": 104.2,
+      "lastPriceDate": "2026-12-11",
+      "returnPct": 12.13,
+      "qqqPct": 1.05,
+      "spyPct": -1.59,
       "beatQQQ": true
      },
      {
@@ -16991,24 +18593,11 @@
       "entryDate": "2026-11-28",
       "entryPriceDate": "2026-11-25",
       "entryPrice": 102.39,
-      "lastPrice": 105.8,
-      "lastPriceDate": "2026-12-04",
-      "returnPct": 3.33,
-      "qqqPct": 3.23,
-      "spyPct": 1.59,
-      "beatQQQ": true
-     },
-     {
-      "ticker": "ICHR",
-      "company": "Ichor Holdings",
-      "entryDate": "2026-12-06",
-      "entryPriceDate": "2026-12-04",
-      "entryPrice": 27.13,
-      "lastPrice": 27.13,
-      "lastPriceDate": "2026-12-04",
-      "returnPct": 0.0,
-      "qqqPct": 0.0,
-      "spyPct": 0.0,
+      "lastPrice": 96.6,
+      "lastPriceDate": "2026-12-11",
+      "returnPct": -5.65,
+      "qqqPct": 1.05,
+      "spyPct": -1.59,
       "beatQQQ": false
      },
      {
@@ -17017,8 +18606,34 @@
       "entryDate": "2026-12-06",
       "entryPriceDate": "2026-12-04",
       "entryPrice": 22.0,
-      "lastPrice": 22.0,
-      "lastPriceDate": "2026-12-04",
+      "lastPrice": 21.54,
+      "lastPriceDate": "2026-12-11",
+      "returnPct": -2.09,
+      "qqqPct": -2.11,
+      "spyPct": -3.13,
+      "beatQQQ": true
+     },
+     {
+      "ticker": "MKSI",
+      "company": "MKS Inc.",
+      "entryDate": "2026-12-13",
+      "entryPriceDate": "2026-12-11",
+      "entryPrice": 198.93,
+      "lastPrice": 198.93,
+      "lastPriceDate": "2026-12-11",
+      "returnPct": 0.0,
+      "qqqPct": 0.0,
+      "spyPct": 0.0,
+      "beatQQQ": false
+     },
+     {
+      "ticker": "CORT",
+      "company": "Corcept Therapeutics Incorporated",
+      "entryDate": "2026-12-13",
+      "entryPriceDate": "2026-12-11",
+      "entryPrice": 74.55,
+      "lastPrice": 74.55,
+      "lastPriceDate": "2026-12-11",
       "returnPct": 0.0,
       "qqqPct": 0.0,
       "spyPct": 0.0,
@@ -17095,6 +18710,34 @@
       "exitDate": "2026-12-06",
       "exitPriceDate": "2026-12-04",
       "exitPrice": 50.02
+     },
+     {
+      "ticker": "TTMI",
+      "company": "TTM Technologies Inc.",
+      "entryDate": "2026-11-16",
+      "entryPriceDate": "2026-11-13",
+      "entryPrice": 74.08,
+      "returnPct": -17.28,
+      "qqqPct": -5.78,
+      "spyPct": -6.51,
+      "beatQQQ": false,
+      "exitDate": "2026-12-13",
+      "exitPriceDate": "2026-12-11",
+      "exitPrice": 61.28
+     },
+     {
+      "ticker": "ICHR",
+      "company": "Ichor Holdings",
+      "entryDate": "2026-12-06",
+      "entryPriceDate": "2026-12-04",
+      "entryPrice": 27.13,
+      "returnPct": -4.72,
+      "qqqPct": -2.11,
+      "spyPct": -3.13,
+      "beatQQQ": false,
+      "exitDate": "2026-12-13",
+      "exitPriceDate": "2026-12-11",
+      "exitPrice": 25.85
      }
     ],
     "segments": [
@@ -17168,6 +18811,24 @@
        "INSW",
        "ICHR",
        "DHT"
+      ]
+     },
+     {
+      "start": "2026-12-11",
+      "startValue": 89.886499,
+      "tickers": [
+       "SMCI",
+       "SIMO",
+       "AEIS",
+       "HLIT",
+       "URGN",
+       "TSEM",
+       "VICR",
+       "SMTC",
+       "INSW",
+       "DHT",
+       "MKSI",
+       "CORT"
       ]
      }
     ],
@@ -17289,6 +18950,44 @@
       "priceDate": "2026-12-04",
       "action": "rebalance",
       "note": "Rebalanced to equal weight across 12 picks"
+     },
+     {
+      "date": "2026-12-13",
+      "priceDate": "2026-12-11",
+      "action": "remove",
+      "ticker": "TTMI",
+      "company": "TTM Technologies Inc.",
+      "price": 61.28
+     },
+     {
+      "date": "2026-12-13",
+      "priceDate": "2026-12-11",
+      "action": "remove",
+      "ticker": "ICHR",
+      "company": "Ichor Holdings",
+      "price": 25.85
+     },
+     {
+      "date": "2026-12-13",
+      "priceDate": "2026-12-11",
+      "action": "add",
+      "ticker": "MKSI",
+      "company": "MKS Inc.",
+      "price": 198.93
+     },
+     {
+      "date": "2026-12-13",
+      "priceDate": "2026-12-11",
+      "action": "add",
+      "ticker": "CORT",
+      "company": "Corcept Therapeutics Incorporated",
+      "price": 74.55
+     },
+     {
+      "date": "2026-12-13",
+      "priceDate": "2026-12-11",
+      "action": "rebalance",
+      "note": "Rebalanced to equal weight across 12 picks"
      }
     ],
     "series": [
@@ -17351,15 +19050,35 @@
      [
       "2026-12-04",
       94.999
+     ],
+     [
+      "2026-12-07",
+      91.688
+     ],
+     [
+      "2026-12-08",
+      91.497
+     ],
+     [
+      "2026-12-09",
+      93.233
+     ],
+     [
+      "2026-12-10",
+      89.326
+     ],
+     [
+      "2026-12-11",
+      89.886
      ]
     ],
-    "returnPct": -5.0,
-    "vsQQQPct": -1.25,
-    "vsSPYPct": -1.51,
+    "returnPct": -10.11,
+    "vsQQQPct": -4.33,
+    "vsSPYPct": -3.6,
     "hitRate": {
-     "beat": 7,
-     "of": 15,
-     "openBeat": 6,
+     "beat": 6,
+     "of": 17,
+     "openBeat": 5,
      "openOf": 10
     }
    }
@@ -17367,21 +19086,21 @@
   "startPriceDate": "2026-11-13",
   "startDate": "2026-11-16",
   "status": "Shadow test, not a live list",
-  "latestDate": "2026-12-04",
+  "latestDate": "2026-12-11",
   "comparison": [
    {
     "key": "early",
     "label": "Early Inflection (live)",
     "live": true,
-    "returnPct": -5.65,
-    "vsQQQPct": -1.9
+    "returnPct": -9.81,
+    "vsQQQPct": -4.03
    },
    {
     "key": "eiShadowA",
     "label": "Shadow A: trend counts half",
     "rule": "Same as live Early Inflection, except the Trend score counts 0\u20135 instead of 0\u201310 (live trend points are halved).",
     "live": false,
-    "returnPct": -5.92,
+    "returnPct": -11.19,
     "picks": [
      "SMCI",
      "AEIS",
@@ -17389,27 +19108,27 @@
      "HLIT",
      "TSEM",
      "URGN",
-     "TTMI",
      "VICR",
      "SMTC",
      "INSW",
      "MKSI",
-     "ICHR"
+     "DHT",
+     "U"
     ],
     "hitRate": {
-     "beat": 7,
-     "of": 16,
-     "openBeat": 6,
-     "openOf": 11
+     "beat": 6,
+     "of": 17,
+     "openBeat": 5,
+     "openOf": 10
     },
-    "vsQQQPct": -2.17
+    "vsQQQPct": -5.41
    },
    {
     "key": "eiShadowB",
     "label": "Shadow B: run-up penalty",
     "rule": "Same as live Early Inflection, except a stock up more than 15% over the prior 3 months loses 5 points, and one up more than 30% loses 10.",
     "live": false,
-    "returnPct": -5.0,
+    "returnPct": -10.11,
     "picks": [
      "SMCI",
      "SIMO",
@@ -17417,32 +19136,32 @@
      "HLIT",
      "URGN",
      "TSEM",
-     "TTMI",
      "VICR",
      "SMTC",
      "INSW",
-     "ICHR",
-     "DHT"
+     "DHT",
+     "MKSI",
+     "CORT"
     ],
     "hitRate": {
-     "beat": 7,
-     "of": 15,
-     "openBeat": 6,
+     "beat": 6,
+     "of": 17,
+     "openBeat": 5,
      "openOf": 10
     },
-    "vsQQQPct": -1.25
+    "vsQQQPct": -4.33
    },
    {
     "key": "QQQ",
     "label": "QQQ",
     "benchmark": true,
-    "returnPct": -3.75
+    "returnPct": -5.78
    },
    {
     "key": "SPY",
     "label": "SPY",
     "benchmark": true,
-    "returnPct": -3.49
+    "returnPct": -6.51
    }
   ],
   "series": {
@@ -17506,6 +19225,26 @@
     [
      "2026-12-04",
      94.081
+    ],
+    [
+     "2026-12-07",
+     90.206
+    ],
+    [
+     "2026-12-08",
+     89.853
+    ],
+    [
+     "2026-12-09",
+     91.834
+    ],
+    [
+     "2026-12-10",
+     87.619
+    ],
+    [
+     "2026-12-11",
+     88.81
     ]
    ],
    "eiShadowB": [
@@ -17568,6 +19307,26 @@
     [
      "2026-12-04",
      94.999
+    ],
+    [
+     "2026-12-07",
+     91.688
+    ],
+    [
+     "2026-12-08",
+     91.497
+    ],
+    [
+     "2026-12-09",
+     93.233
+    ],
+    [
+     "2026-12-10",
+     89.326
+    ],
+    [
+     "2026-12-11",
+     89.886
     ]
    ],
    "early": [
@@ -17630,6 +19389,26 @@
     [
      "2026-12-04",
      94.346
+    ],
+    [
+     "2026-12-07",
+     91.749
+    ],
+    [
+     "2026-12-08",
+     91.782
+    ],
+    [
+     "2026-12-09",
+     93.439
+    ],
+    [
+     "2026-12-10",
+     89.782
+    ],
+    [
+     "2026-12-11",
+     90.187
     ]
    ],
    "QQQ": [
@@ -17692,6 +19471,26 @@
     [
      "2026-12-04",
      96.252
+    ],
+    [
+     "2026-12-07",
+     94.745
+    ],
+    [
+     "2026-12-08",
+     95.564
+    ],
+    [
+     "2026-12-09",
+     96.146
+    ],
+    [
+     "2026-12-10",
+     93.044
+    ],
+    [
+     "2026-12-11",
+     94.217
     ]
    ]
   }
@@ -17711,11 +19510,11 @@
       "entryDate": "2026-11-28",
       "entryPriceDate": "2026-11-23",
       "entryPrice": 94.07,
-      "lastPrice": 99.06,
-      "lastPriceDate": "2026-12-04",
-      "returnPct": 5.3,
-      "qqqPct": 0.52,
-      "spyPct": 0.8,
+      "lastPrice": 100.24,
+      "lastPriceDate": "2026-12-11",
+      "returnPct": 6.56,
+      "qqqPct": -1.61,
+      "spyPct": -2.35,
       "beatQQQ": true
      },
      {
@@ -17724,11 +19523,11 @@
       "entryDate": "2026-11-28",
       "entryPriceDate": "2026-11-23",
       "entryPrice": 66.82,
-      "lastPrice": 70.32,
-      "lastPriceDate": "2026-12-04",
-      "returnPct": 5.24,
-      "qqqPct": 0.52,
-      "spyPct": 0.8,
+      "lastPrice": 67.78,
+      "lastPriceDate": "2026-12-11",
+      "returnPct": 1.44,
+      "qqqPct": -1.61,
+      "spyPct": -2.35,
       "beatQQQ": true
      },
      {
@@ -17737,11 +19536,11 @@
       "entryDate": "2026-11-28",
       "entryPriceDate": "2026-11-23",
       "entryPrice": 197.69,
-      "lastPrice": 243.81,
-      "lastPriceDate": "2026-12-04",
-      "returnPct": 23.33,
-      "qqqPct": 0.52,
-      "spyPct": 0.8,
+      "lastPrice": 232.44,
+      "lastPriceDate": "2026-12-11",
+      "returnPct": 17.58,
+      "qqqPct": -1.61,
+      "spyPct": -2.35,
       "beatQQQ": true
      },
      {
@@ -17750,11 +19549,11 @@
       "entryDate": "2026-11-28",
       "entryPriceDate": "2026-11-23",
       "entryPrice": 98.69,
-      "lastPrice": 108.905,
-      "lastPriceDate": "2026-12-04",
-      "returnPct": 10.35,
-      "qqqPct": 0.52,
-      "spyPct": 0.8,
+      "lastPrice": 103.05,
+      "lastPriceDate": "2026-12-11",
+      "returnPct": 4.42,
+      "qqqPct": -1.61,
+      "spyPct": -2.35,
       "beatQQQ": true
      },
      {
@@ -17763,11 +19562,11 @@
       "entryDate": "2026-11-28",
       "entryPriceDate": "2026-11-23",
       "entryPrice": 190.16,
-      "lastPrice": 222.21,
-      "lastPriceDate": "2026-12-04",
-      "returnPct": 16.85,
-      "qqqPct": 0.52,
-      "spyPct": 0.8,
+      "lastPrice": 214.76,
+      "lastPriceDate": "2026-12-11",
+      "returnPct": 12.94,
+      "qqqPct": -1.61,
+      "spyPct": -2.35,
       "beatQQQ": true
      },
      {
@@ -17776,11 +19575,11 @@
       "entryDate": "2026-11-28",
       "entryPriceDate": "2026-11-23",
       "entryPrice": 291.19,
-      "lastPrice": 282.19,
-      "lastPriceDate": "2026-12-04",
-      "returnPct": -3.09,
-      "qqqPct": 0.52,
-      "spyPct": 0.8,
+      "lastPrice": 275.85,
+      "lastPriceDate": "2026-12-11",
+      "returnPct": -5.27,
+      "qqqPct": -1.61,
+      "spyPct": -2.35,
       "beatQQQ": false
      },
      {
@@ -17789,12 +19588,12 @@
       "entryDate": "2026-11-28",
       "entryPriceDate": "2026-11-23",
       "entryPrice": 205.28,
-      "lastPrice": 210.75,
-      "lastPriceDate": "2026-12-04",
-      "returnPct": 2.66,
-      "qqqPct": 0.52,
-      "spyPct": 0.8,
-      "beatQQQ": true
+      "lastPrice": 198.65,
+      "lastPriceDate": "2026-12-11",
+      "returnPct": -3.23,
+      "qqqPct": -1.61,
+      "spyPct": -2.35,
+      "beatQQQ": false
      },
      {
       "ticker": "BOX",
@@ -17802,11 +19601,11 @@
       "entryDate": "2026-11-28",
       "entryPriceDate": "2026-11-23",
       "entryPrice": 45.55,
-      "lastPrice": 50.13,
-      "lastPriceDate": "2026-12-04",
-      "returnPct": 10.05,
-      "qqqPct": 0.52,
-      "spyPct": 0.8,
+      "lastPrice": 45.91,
+      "lastPriceDate": "2026-12-11",
+      "returnPct": 0.79,
+      "qqqPct": -1.61,
+      "spyPct": -2.35,
       "beatQQQ": true
      },
      {
@@ -17815,12 +19614,12 @@
       "entryDate": "2026-11-28",
       "entryPriceDate": "2026-11-23",
       "entryPrice": 56.94,
-      "lastPrice": 56.23,
-      "lastPriceDate": "2026-12-04",
-      "returnPct": -1.25,
-      "qqqPct": 0.52,
-      "spyPct": 0.8,
-      "beatQQQ": false
+      "lastPrice": 56.6,
+      "lastPriceDate": "2026-12-11",
+      "returnPct": -0.6,
+      "qqqPct": -1.61,
+      "spyPct": -2.35,
+      "beatQQQ": true
      },
      {
       "ticker": "CROX",
@@ -17828,12 +19627,12 @@
       "entryDate": "2026-11-28",
       "entryPriceDate": "2026-11-23",
       "entryPrice": 157.78,
-      "lastPrice": 161.09,
-      "lastPriceDate": "2026-12-04",
-      "returnPct": 2.1,
-      "qqqPct": 0.52,
-      "spyPct": 0.8,
-      "beatQQQ": true
+      "lastPrice": 153.76,
+      "lastPriceDate": "2026-12-11",
+      "returnPct": -2.55,
+      "qqqPct": -1.61,
+      "spyPct": -2.35,
+      "beatQQQ": false
      },
      {
       "ticker": "ZETA",
@@ -17841,11 +19640,11 @@
       "entryDate": "2026-11-28",
       "entryPriceDate": "2026-11-23",
       "entryPrice": 32.43,
-      "lastPrice": 35.54,
-      "lastPriceDate": "2026-12-04",
-      "returnPct": 9.59,
-      "qqqPct": 0.52,
-      "spyPct": 0.8,
+      "lastPrice": 34.2,
+      "lastPriceDate": "2026-12-11",
+      "returnPct": 5.46,
+      "qqqPct": -1.61,
+      "spyPct": -2.35,
       "beatQQQ": true
      },
      {
@@ -17854,12 +19653,12 @@
       "entryDate": "2026-11-28",
       "entryPriceDate": "2026-11-23",
       "entryPrice": 113.53,
-      "lastPrice": 112.62,
-      "lastPriceDate": "2026-12-04",
-      "returnPct": -0.8,
-      "qqqPct": 0.52,
-      "spyPct": 0.8,
-      "beatQQQ": false
+      "lastPrice": 118.85,
+      "lastPriceDate": "2026-12-11",
+      "returnPct": 4.69,
+      "qqqPct": -1.61,
+      "spyPct": -2.35,
+      "beatQQQ": true
      }
     ],
     "closed": [],
@@ -17941,11 +19740,31 @@
      [
       "2026-12-04",
       106.695
+     ],
+     [
+      "2026-12-07",
+      105.28
+     ],
+     [
+      "2026-12-08",
+      106.524
+     ],
+     [
+      "2026-12-09",
+      106.006
+     ],
+     [
+      "2026-12-10",
+      102.92
+     ],
+     [
+      "2026-12-11",
+      103.518
      ]
     ],
-    "returnPct": 6.69,
-    "vsQQQPct": 6.17,
-    "vsSPYPct": 5.89,
+    "returnPct": 3.52,
+    "vsQQQPct": 5.13,
+    "vsSPYPct": 5.87,
     "hitRate": {
      "beat": 9,
      "of": 12,
@@ -17966,11 +19785,11 @@
       "entryDate": "2026-11-28",
       "entryPriceDate": "2026-11-23",
       "entryPrice": 291.19,
-      "lastPrice": 282.19,
-      "lastPriceDate": "2026-12-04",
-      "returnPct": -3.09,
-      "qqqPct": 0.52,
-      "spyPct": 0.8,
+      "lastPrice": 275.85,
+      "lastPriceDate": "2026-12-11",
+      "returnPct": -5.27,
+      "qqqPct": -1.61,
+      "spyPct": -2.35,
       "beatQQQ": false
      },
      {
@@ -17979,11 +19798,11 @@
       "entryDate": "2026-11-28",
       "entryPriceDate": "2026-11-23",
       "entryPrice": 46.66,
-      "lastPrice": 50.16,
-      "lastPriceDate": "2026-12-04",
-      "returnPct": 7.5,
-      "qqqPct": 0.52,
-      "spyPct": 0.8,
+      "lastPrice": 50.89,
+      "lastPriceDate": "2026-12-11",
+      "returnPct": 9.07,
+      "qqqPct": -1.61,
+      "spyPct": -2.35,
       "beatQQQ": true
      },
      {
@@ -17992,11 +19811,11 @@
       "entryDate": "2026-11-28",
       "entryPriceDate": "2026-11-23",
       "entryPrice": 159.36,
-      "lastPrice": 177.92,
-      "lastPriceDate": "2026-12-04",
-      "returnPct": 11.65,
-      "qqqPct": 0.52,
-      "spyPct": 0.8,
+      "lastPrice": 179.83,
+      "lastPriceDate": "2026-12-11",
+      "returnPct": 12.85,
+      "qqqPct": -1.61,
+      "spyPct": -2.35,
       "beatQQQ": true
      },
      {
@@ -18005,11 +19824,11 @@
       "entryDate": "2026-11-28",
       "entryPriceDate": "2026-11-23",
       "entryPrice": 94.21,
-      "lastPrice": 75.92,
-      "lastPriceDate": "2026-12-04",
-      "returnPct": -19.41,
-      "qqqPct": 0.52,
-      "spyPct": 0.8,
+      "lastPrice": 77.53,
+      "lastPriceDate": "2026-12-11",
+      "returnPct": -17.71,
+      "qqqPct": -1.61,
+      "spyPct": -2.35,
       "beatQQQ": false
      },
      {
@@ -18018,11 +19837,11 @@
       "entryDate": "2026-11-28",
       "entryPriceDate": "2026-11-23",
       "entryPrice": 197.69,
-      "lastPrice": 243.81,
-      "lastPriceDate": "2026-12-04",
-      "returnPct": 23.33,
-      "qqqPct": 0.52,
-      "spyPct": 0.8,
+      "lastPrice": 232.44,
+      "lastPriceDate": "2026-12-11",
+      "returnPct": 17.58,
+      "qqqPct": -1.61,
+      "spyPct": -2.35,
       "beatQQQ": true
      },
      {
@@ -18031,11 +19850,11 @@
       "entryDate": "2026-11-28",
       "entryPriceDate": "2026-11-23",
       "entryPrice": 139.58,
-      "lastPrice": 136.45,
-      "lastPriceDate": "2026-12-04",
-      "returnPct": -2.24,
-      "qqqPct": 0.52,
-      "spyPct": 0.8,
+      "lastPrice": 122.23,
+      "lastPriceDate": "2026-12-11",
+      "returnPct": -12.43,
+      "qqqPct": -1.61,
+      "spyPct": -2.35,
       "beatQQQ": false
      },
      {
@@ -18044,11 +19863,11 @@
       "entryDate": "2026-11-28",
       "entryPriceDate": "2026-11-23",
       "entryPrice": 66.16,
-      "lastPrice": 71.71,
-      "lastPriceDate": "2026-12-04",
-      "returnPct": 8.39,
-      "qqqPct": 0.52,
-      "spyPct": 0.8,
+      "lastPrice": 71.2,
+      "lastPriceDate": "2026-12-11",
+      "returnPct": 7.62,
+      "qqqPct": -1.61,
+      "spyPct": -2.35,
       "beatQQQ": true
      },
      {
@@ -18057,11 +19876,11 @@
       "entryDate": "2026-11-28",
       "entryPriceDate": "2026-11-23",
       "entryPrice": 107.68,
-      "lastPrice": 123.65,
-      "lastPriceDate": "2026-12-04",
-      "returnPct": 14.83,
-      "qqqPct": 0.52,
-      "spyPct": 0.8,
+      "lastPrice": 114.96,
+      "lastPriceDate": "2026-12-11",
+      "returnPct": 6.76,
+      "qqqPct": -1.61,
+      "spyPct": -2.35,
       "beatQQQ": true
      },
      {
@@ -18070,12 +19889,12 @@
       "entryDate": "2026-11-28",
       "entryPriceDate": "2026-11-23",
       "entryPrice": 360.07,
-      "lastPrice": 373.55,
-      "lastPriceDate": "2026-12-04",
-      "returnPct": 3.74,
-      "qqqPct": 0.52,
-      "spyPct": 0.8,
-      "beatQQQ": true
+      "lastPrice": 352.75,
+      "lastPriceDate": "2026-12-11",
+      "returnPct": -2.03,
+      "qqqPct": -1.61,
+      "spyPct": -2.35,
+      "beatQQQ": false
      },
      {
       "ticker": "COCO",
@@ -18083,11 +19902,11 @@
       "entryDate": "2026-11-28",
       "entryPriceDate": "2026-11-23",
       "entryPrice": 63.31,
-      "lastPrice": 61.83,
-      "lastPriceDate": "2026-12-04",
-      "returnPct": -2.34,
-      "qqqPct": 0.52,
-      "spyPct": 0.8,
+      "lastPrice": 55.73,
+      "lastPriceDate": "2026-12-11",
+      "returnPct": -11.97,
+      "qqqPct": -1.61,
+      "spyPct": -2.35,
       "beatQQQ": false
      },
      {
@@ -18096,11 +19915,11 @@
       "entryDate": "2026-11-28",
       "entryPriceDate": "2026-11-23",
       "entryPrice": 279.07,
-      "lastPrice": 290.02,
-      "lastPriceDate": "2026-12-04",
-      "returnPct": 3.92,
-      "qqqPct": 0.52,
-      "spyPct": 0.8,
+      "lastPrice": 275.48,
+      "lastPriceDate": "2026-12-11",
+      "returnPct": -1.29,
+      "qqqPct": -1.61,
+      "spyPct": -2.35,
       "beatQQQ": true
      },
      {
@@ -18109,11 +19928,11 @@
       "entryDate": "2026-11-28",
       "entryPriceDate": "2026-11-23",
       "entryPrice": 399.3,
-      "lastPrice": 366.83,
-      "lastPriceDate": "2026-12-04",
-      "returnPct": -8.13,
-      "qqqPct": 0.52,
-      "spyPct": 0.8,
+      "lastPrice": 366.52,
+      "lastPriceDate": "2026-12-11",
+      "returnPct": -8.21,
+      "qqqPct": -1.61,
+      "spyPct": -2.35,
       "beatQQQ": false
      }
     ],
@@ -18196,15 +20015,35 @@
      [
       "2026-12-04",
       103.179
+     ],
+     [
+      "2026-12-07",
+      101.627
+     ],
+     [
+      "2026-12-08",
+      102.899
+     ],
+     [
+      "2026-12-09",
+      102.961
+     ],
+     [
+      "2026-12-10",
+      99.66
+     ],
+     [
+      "2026-12-11",
+      99.58
      ]
     ],
-    "returnPct": 3.18,
-    "vsQQQPct": 2.66,
-    "vsSPYPct": 2.38,
+    "returnPct": -0.42,
+    "vsQQQPct": 1.19,
+    "vsSPYPct": 1.93,
     "hitRate": {
-     "beat": 7,
+     "beat": 6,
      "of": 12,
-     "openBeat": 7,
+     "openBeat": 6,
      "openOf": 12
     }
    },
@@ -18221,11 +20060,11 @@
       "entryDate": "2026-11-28",
       "entryPriceDate": "2026-11-23",
       "entryPrice": 66.82,
-      "lastPrice": 70.32,
-      "lastPriceDate": "2026-12-04",
-      "returnPct": 5.24,
-      "qqqPct": 0.52,
-      "spyPct": 0.8,
+      "lastPrice": 67.78,
+      "lastPriceDate": "2026-12-11",
+      "returnPct": 1.44,
+      "qqqPct": -1.61,
+      "spyPct": -2.35,
       "beatQQQ": true
      },
      {
@@ -18234,11 +20073,11 @@
       "entryDate": "2026-11-28",
       "entryPriceDate": "2026-11-23",
       "entryPrice": 77.04,
-      "lastPrice": 88.28,
-      "lastPriceDate": "2026-12-04",
-      "returnPct": 14.59,
-      "qqqPct": 0.52,
-      "spyPct": 0.8,
+      "lastPrice": 81.94,
+      "lastPriceDate": "2026-12-11",
+      "returnPct": 6.36,
+      "qqqPct": -1.61,
+      "spyPct": -2.35,
       "beatQQQ": true
      },
      {
@@ -18247,11 +20086,11 @@
       "entryDate": "2026-11-28",
       "entryPriceDate": "2026-11-23",
       "entryPrice": 190.16,
-      "lastPrice": 222.21,
-      "lastPriceDate": "2026-12-04",
-      "returnPct": 16.85,
-      "qqqPct": 0.52,
-      "spyPct": 0.8,
+      "lastPrice": 214.76,
+      "lastPriceDate": "2026-12-11",
+      "returnPct": 12.94,
+      "qqqPct": -1.61,
+      "spyPct": -2.35,
       "beatQQQ": true
      },
      {
@@ -18260,11 +20099,11 @@
       "entryDate": "2026-11-28",
       "entryPriceDate": "2026-11-23",
       "entryPrice": 197.69,
-      "lastPrice": 243.81,
-      "lastPriceDate": "2026-12-04",
-      "returnPct": 23.33,
-      "qqqPct": 0.52,
-      "spyPct": 0.8,
+      "lastPrice": 232.44,
+      "lastPriceDate": "2026-12-11",
+      "returnPct": 17.58,
+      "qqqPct": -1.61,
+      "spyPct": -2.35,
       "beatQQQ": true
      },
      {
@@ -18273,11 +20112,11 @@
       "entryDate": "2026-11-28",
       "entryPriceDate": "2026-11-23",
       "entryPrice": 35.37,
-      "lastPrice": 37.86,
-      "lastPriceDate": "2026-12-04",
-      "returnPct": 7.04,
-      "qqqPct": 0.52,
-      "spyPct": 0.8,
+      "lastPrice": 36.56,
+      "lastPriceDate": "2026-12-11",
+      "returnPct": 3.36,
+      "qqqPct": -1.61,
+      "spyPct": -2.35,
       "beatQQQ": true
      },
      {
@@ -18286,11 +20125,11 @@
       "entryDate": "2026-11-28",
       "entryPriceDate": "2026-11-23",
       "entryPrice": 94.07,
-      "lastPrice": 99.06,
-      "lastPriceDate": "2026-12-04",
-      "returnPct": 5.3,
-      "qqqPct": 0.52,
-      "spyPct": 0.8,
+      "lastPrice": 100.24,
+      "lastPriceDate": "2026-12-11",
+      "returnPct": 6.56,
+      "qqqPct": -1.61,
+      "spyPct": -2.35,
       "beatQQQ": true
      },
      {
@@ -18299,12 +20138,12 @@
       "entryDate": "2026-11-28",
       "entryPriceDate": "2026-11-23",
       "entryPrice": 56.94,
-      "lastPrice": 56.23,
-      "lastPriceDate": "2026-12-04",
-      "returnPct": -1.25,
-      "qqqPct": 0.52,
-      "spyPct": 0.8,
-      "beatQQQ": false
+      "lastPrice": 56.6,
+      "lastPriceDate": "2026-12-11",
+      "returnPct": -0.6,
+      "qqqPct": -1.61,
+      "spyPct": -2.35,
+      "beatQQQ": true
      },
      {
       "ticker": "PGNY",
@@ -18312,11 +20151,11 @@
       "entryDate": "2026-11-28",
       "entryPriceDate": "2026-11-23",
       "entryPrice": 35.53,
-      "lastPrice": 37.92,
-      "lastPriceDate": "2026-12-04",
-      "returnPct": 6.73,
-      "qqqPct": 0.52,
-      "spyPct": 0.8,
+      "lastPrice": 36.41,
+      "lastPriceDate": "2026-12-11",
+      "returnPct": 2.48,
+      "qqqPct": -1.61,
+      "spyPct": -2.35,
       "beatQQQ": true
      },
      {
@@ -18325,11 +20164,11 @@
       "entryDate": "2026-11-28",
       "entryPriceDate": "2026-11-23",
       "entryPrice": 687.02,
-      "lastPrice": 721.02,
-      "lastPriceDate": "2026-12-04",
-      "returnPct": 4.95,
-      "qqqPct": 0.52,
-      "spyPct": 0.8,
+      "lastPrice": 710.58,
+      "lastPriceDate": "2026-12-11",
+      "returnPct": 3.43,
+      "qqqPct": -1.61,
+      "spyPct": -2.35,
       "beatQQQ": true
      },
      {
@@ -18338,12 +20177,12 @@
       "entryDate": "2026-11-28",
       "entryPriceDate": "2026-11-23",
       "entryPrice": 171.62,
-      "lastPrice": 174.54,
-      "lastPriceDate": "2026-12-04",
-      "returnPct": 1.7,
-      "qqqPct": 0.52,
-      "spyPct": 0.8,
-      "beatQQQ": true
+      "lastPrice": 153.46,
+      "lastPriceDate": "2026-12-11",
+      "returnPct": -10.58,
+      "qqqPct": -1.61,
+      "spyPct": -2.35,
+      "beatQQQ": false
      },
      {
       "ticker": "MTCH",
@@ -18351,11 +20190,11 @@
       "entryDate": "2026-11-28",
       "entryPriceDate": "2026-11-23",
       "entryPrice": 40.33,
-      "lastPrice": 41.96,
-      "lastPriceDate": "2026-12-04",
-      "returnPct": 4.04,
-      "qqqPct": 0.52,
-      "spyPct": 0.8,
+      "lastPrice": 43.48,
+      "lastPriceDate": "2026-12-11",
+      "returnPct": 7.81,
+      "qqqPct": -1.61,
+      "spyPct": -2.35,
       "beatQQQ": true
      },
      {
@@ -18364,12 +20203,12 @@
       "entryDate": "2026-11-28",
       "entryPriceDate": "2026-11-23",
       "entryPrice": 357.69,
-      "lastPrice": 376.21,
-      "lastPriceDate": "2026-12-04",
-      "returnPct": 5.18,
-      "qqqPct": 0.52,
-      "spyPct": 0.8,
-      "beatQQQ": true
+      "lastPrice": 347.71,
+      "lastPriceDate": "2026-12-11",
+      "returnPct": -2.79,
+      "qqqPct": -1.61,
+      "spyPct": -2.35,
+      "beatQQQ": false
      }
     ],
     "closed": [],
@@ -18451,15 +20290,35 @@
      [
       "2026-12-04",
       107.809
+     ],
+     [
+      "2026-12-07",
+      106.982
+     ],
+     [
+      "2026-12-08",
+      107.245
+     ],
+     [
+      "2026-12-09",
+      105.695
+     ],
+     [
+      "2026-12-10",
+      104.307
+     ],
+     [
+      "2026-12-11",
+      103.999
      ]
     ],
-    "returnPct": 7.81,
-    "vsQQQPct": 7.29,
-    "vsSPYPct": 7.01,
+    "returnPct": 4.0,
+    "vsQQQPct": 5.61,
+    "vsSPYPct": 6.35,
     "hitRate": {
-     "beat": 11,
+     "beat": 10,
      "of": 12,
-     "openBeat": 11,
+     "openBeat": 10,
      "openOf": 12
     }
    }
@@ -18467,13 +20326,13 @@
   "startPriceDate": "2026-11-23",
   "startDate": "2026-11-28",
   "status": "Paper test, not a live list",
-  "latestDate": "2026-12-04",
+  "latestDate": "2026-12-11",
   "comparison": [
    {
     "key": "paperQTRX",
     "label": "Paper test #1: Quality + Trend (QTRX)",
     "code": "QTRX",
-    "returnPct": 6.69,
+    "returnPct": 3.52,
     "picks": [
      "HALO",
      "EXEL",
@@ -18494,14 +20353,14 @@
      "openBeat": 9,
      "openOf": 12
     },
-    "vsQQQPct": 6.17,
-    "vsSPYPct": 5.89
+    "vsQQQPct": 5.13,
+    "vsSPYPct": 5.87
    },
    {
     "key": "paperQGT",
     "label": "Paper test #2: Quality Growth + Trend (QGT)",
     "code": "QGT",
-    "returnPct": 3.18,
+    "returnPct": -0.42,
     "picks": [
      "TXN",
      "IMAX",
@@ -18517,19 +20376,19 @@
      "WST"
     ],
     "hitRate": {
-     "beat": 7,
+     "beat": 6,
      "of": 12,
-     "openBeat": 7,
+     "openBeat": 6,
      "openOf": 12
     },
-    "vsQQQPct": 2.66,
-    "vsSPYPct": 2.38
+    "vsQQQPct": 1.19,
+    "vsSPYPct": 1.93
    },
    {
     "key": "paperCQCD",
     "label": "Paper test #3: Cash-Quality Compounders in an uptrend (CQC-D)",
     "code": "CQC-D",
-    "returnPct": 7.81,
+    "returnPct": 4.0,
     "picks": [
      "EXEL",
      "DOCU",
@@ -18545,25 +20404,25 @@
      "MPC"
     ],
     "hitRate": {
-     "beat": 11,
+     "beat": 10,
      "of": 12,
-     "openBeat": 11,
+     "openBeat": 10,
      "openOf": 12
     },
-    "vsQQQPct": 7.29,
-    "vsSPYPct": 7.01
+    "vsQQQPct": 5.61,
+    "vsSPYPct": 6.35
    },
    {
     "key": "QQQ",
     "label": "QQQ",
     "benchmark": true,
-    "returnPct": 0.52
+    "returnPct": -1.61
    },
    {
     "key": "SPY",
     "label": "SPY",
     "benchmark": true,
-    "returnPct": 0.8
+    "returnPct": -2.35
    }
   ],
   "series": {
@@ -18603,6 +20462,26 @@
     [
      "2026-12-04",
      106.695
+    ],
+    [
+     "2026-12-07",
+     105.28
+    ],
+    [
+     "2026-12-08",
+     106.524
+    ],
+    [
+     "2026-12-09",
+     106.006
+    ],
+    [
+     "2026-12-10",
+     102.92
+    ],
+    [
+     "2026-12-11",
+     103.518
     ]
    ],
    "paperQGT": [
@@ -18641,6 +20520,26 @@
     [
      "2026-12-04",
      103.179
+    ],
+    [
+     "2026-12-07",
+     101.627
+    ],
+    [
+     "2026-12-08",
+     102.899
+    ],
+    [
+     "2026-12-09",
+     102.961
+    ],
+    [
+     "2026-12-10",
+     99.66
+    ],
+    [
+     "2026-12-11",
+     99.58
     ]
    ],
    "paperCQCD": [
@@ -18679,6 +20578,26 @@
     [
      "2026-12-04",
      107.809
+    ],
+    [
+     "2026-12-07",
+     106.982
+    ],
+    [
+     "2026-12-08",
+     107.245
+    ],
+    [
+     "2026-12-09",
+     105.695
+    ],
+    [
+     "2026-12-10",
+     104.307
+    ],
+    [
+     "2026-12-11",
+     103.999
     ]
    ],
    "QQQ": [
@@ -18717,6 +20636,26 @@
     [
      "2026-12-04",
      100.519
+    ],
+    [
+     "2026-12-07",
+     98.945
+    ],
+    [
+     "2026-12-08",
+     99.8
+    ],
+    [
+     "2026-12-09",
+     100.409
+    ],
+    [
+     "2026-12-10",
+     97.169
+    ],
+    [
+     "2026-12-11",
+     98.393
     ]
    ],
    "SPY": [
@@ -18755,6 +20694,26 @@
     [
      "2026-12-04",
      100.802
+    ],
+    [
+     "2026-12-07",
+     99.841
+    ],
+    [
+     "2026-12-08",
+     100.287
+    ],
+    [
+     "2026-12-09",
+     100.341
+    ],
+    [
+     "2026-12-10",
+     97.399
+    ],
+    [
+     "2026-12-11",
+     97.646
     ]
    ]
   }
