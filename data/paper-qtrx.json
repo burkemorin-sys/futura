@@ -2,13 +2,13 @@
   "schemaVersion": 1,
   "paperTest": true,
   "status": "PAPER TEST, not a live list",
-  "lastUpdated": "2026-12-12",
-  "asOf": "2026-12-11",
-  "priceDate": "2026-12-11",
+  "lastUpdated": "2026-12-19",
+  "asOf": "2026-12-18",
+  "priceDate": "2026-12-18",
   "title": "Paper test #1: Quality + Trend (QTRX)",
   "code": "QTRX",
   "rankInStudy": 1,
-  "method": "High cash-quality companies in an uptrend with moderate volatility, ranked by 12-month momentum and quality. Universe: US-listed stocks over $2B with SEC us-gaap filings (863 stocks; 144 pass every rule), excluding financials, real estate, bitcoin miners and crypto-treasury companies. Percentile ranks are across that universe. Picks are the top 12 in score order with at most 3 per industry and 6 semiconductor/hardware names; the next 13 are backups. As backtested, picks are held for a quarter: weekly refreshes update the numbers, and the list is rebuilt at the quarterly rebalance (next: 2027-02-22).",
+  "method": "High cash-quality companies in an uptrend with moderate volatility, ranked by 12-month momentum and quality. Universe: US-listed stocks over $2B with SEC us-gaap filings (870 stocks; 147 pass every rule), excluding financials, real estate, bitcoin miners and crypto-treasury companies. Percentile ranks are across that universe. Picks are the top 12 in score order with at most 3 per industry and 6 semiconductor/hardware names; the next 13 are backups. As backtested, picks are held for a quarter: weekly refreshes update the numbers, and the list is rebuilt at the quarterly rebalance (next: 2027-02-22).",
   "rubric": [
     {
       "component": "Cash quality in the top 40%",
@@ -41,7 +41,7 @@
       "how": "Ranked by the average of 12-1 momentum (percentile) and cash quality (percentile)."
     }
   ],
-  "dataNotes": "Fundamentals: SEC XBRL companyfacts, originally filed values, filings public by the 2026-12-11 close; quarters older than 230 days are ignored. Prices: Yahoo daily adjusted closes (month-end closes for the 10-month average, momentum and volatility; daily closes for the 150/200-day averages). Forward P/E, PEG, analysts and targets: StockAnalysis. Same code as the Nov 23, 2026 backtest harness.",
+  "dataNotes": "Fundamentals: SEC XBRL companyfacts, originally filed values, filings public by the 2026-12-18 close; quarters older than 230 days are ignored. Prices: Yahoo daily adjusted closes (month-end closes for the 10-month average, momentum and volatility; daily closes for the 150/200-day averages). Forward P/E, PEG, analysts and targets: StockAnalysis. Same code as the Nov 23, 2026 backtest harness.",
   "backtest": "Backtest 2012–Nov 2026 (SEC + Yahoo, top 1,000 US stocks, 25 names, quarterly, 10 bp costs): +1.2 to +2.2%/yr vs the same-universe equal-weight basket, Sharpe about 0.8, max drawdown about −30%. 1975–2025 survivorship-free check (OSAP/CRSP proxy): +5.0%/yr vs the market; +10.7%/yr in 1975–2004. It lagged in 2020–26 and in the Jul–Nov 2026 reversal.",
   "disclaimer": "Paper test only (user-approved Nov 23, 2026): not a live list, nothing is traded, and the live screeners are unchanged. Backtests overstate future returns. Not financial advice.",
   "portfolio": {
@@ -67,9 +67,9 @@
     ]
   },
   "universe": {
-    "nasdaqRows": 7324,
-    "screened": 863,
-    "passers": 144
+    "nasdaqRows": 7121,
+    "screened": 870,
+    "passers": 147
   },
   "excluded": {
     "sectors": [
@@ -138,10 +138,10 @@
       "company": "Halozyme Therapeutics Inc.",
       "ticker": "HALO",
       "sector": "Health Care – Biotechnology: Biological Products (No Diagnostic Substances)",
-      "price": 100.24,
-      "priceDate": "2026-12-11",
-      "marketCap": "$11.4B",
-      "forwardPE": 9.56,
+      "price": 101.92,
+      "priceDate": "2026-12-18",
+      "marketCap": "$11.6B",
+      "forwardPE": 9.72,
       "peg": "n/a",
       "revenueGrowth": "+45.0% YoY (TTM; latest quarter +39.2%)",
       "score": 84,
@@ -158,13 +158,13 @@
           "key": "r1",
           "label": "Price above its 10-month average",
           "met": true,
-          "detail": "+11.6% vs 10-month average (month-end closes)"
+          "detail": "+13.2% vs 10-month average (month-end closes)"
         },
         {
           "key": "r2",
           "label": "12-month volatility below the 80th percentile",
           "met": true,
-          "detail": "annualised volatility 49% (cut-off 62%)"
+          "detail": "annualised volatility 49% (cut-off 63%)"
         },
         {
           "key": "r3",
@@ -194,7 +194,7 @@
         },
         {
           "label": "vs 10-mo avg",
-          "value": "+12%"
+          "value": "+13%"
         },
         {
           "label": "FCF / assets",
@@ -202,10 +202,10 @@
         }
       ],
       "drivers": [
-        "Score 84/100 → #6 of 144 passers (863 stocks screened)",
+        "Score 84/100 → #6 of 147 passers (870 stocks screened)",
         "Ranked by the average of 12-1 momentum (percentile) and cash quality (percentile).",
         "Cash quality 89th percentile: cash op. profit/assets 31.5%, FCF/assets 31.1%, accruals -14.5%, EPS up YoY in 7 of 8 quarters",
-        "Fundamentals through the quarter ending 2026-09-30 (SEC filings public by 2026-12-11)"
+        "Fundamentals through the quarter ending 2026-09-30 (SEC filings public by 2026-12-18)"
       ],
       "risks": [
         "Volatile: 49% annualised",
@@ -230,15 +230,15 @@
         "eps_up8": 7.0,
         "ni_pos8": 7.0,
         "mom12_1": 0.4085,
-        "vol12": 0.4937,
-        "sma10": 0.1157,
-        "pct150": 0.0584,
-        "pct200": 0.1464
+        "vol12": 0.4946,
+        "sma10": 0.1323,
+        "pct150": 0.064,
+        "pct200": 0.1551
       },
       "grades": {
         "growth": "A-",
-        "value": "C+",
-        "momentum": "D+",
+        "value": "B-",
+        "momentum": "D-",
         "profitability": "A"
       },
       "gradeInputs": {
@@ -249,30 +249,30 @@
       },
       "metrics": {
         "revenueGrowthPct": 45.0,
-        "forwardPE": 9.56,
+        "forwardPE": 9.72,
         "peg": null,
         "epsGrowth3yPct": 42.15,
-        "evSales": 7.56,
+        "evSales": 7.67,
         "grossMarginPct": 76.002,
         "operatingMarginPct": 56.675,
         "netMarginPct": 26.931,
         "fcfMarginPct": 49.148,
-        "chg3mPct": -6.49,
-        "chg6mPct": 41.72,
-        "chg1yPct": 61.94,
-        "relStrength1yPct": 59.6,
-        "priceAsOf": "2026-12-11"
+        "chg3mPct": -9.36,
+        "chg6mPct": 48.68,
+        "chg1yPct": 56.54,
+        "relStrength1yPct": 49.01,
+        "priceAsOf": "2026-12-18"
       }
     },
     {
       "company": "Exelixis Inc.",
       "ticker": "EXEL",
       "sector": "Health Care – Biotechnology: Biological Products (No Diagnostic Substances)",
-      "price": 67.78,
-      "priceDate": "2026-12-11",
-      "marketCap": "$16.5B",
-      "forwardPE": 16.96,
-      "peg": 1.5,
+      "price": 68.42,
+      "priceDate": "2026-12-18",
+      "marketCap": "$16.7B",
+      "forwardPE": 17.12,
+      "peg": 1.49,
       "revenueGrowth": "+9.1% YoY (TTM; latest quarter +10.2%)",
       "score": 90,
       "paperRank": 2,
@@ -282,19 +282,19 @@
           "key": "r0",
           "label": "Cash quality in the top 40%",
           "met": true,
-          "detail": "cash-quality percentile 94"
+          "detail": "cash-quality percentile 93"
         },
         {
           "key": "r1",
           "label": "Price above its 10-month average",
           "met": true,
-          "detail": "+20.4% vs 10-month average (month-end closes)"
+          "detail": "+21.4% vs 10-month average (month-end closes)"
         },
         {
           "key": "r2",
           "label": "12-month volatility below the 80th percentile",
           "met": true,
-          "detail": "annualised volatility 25% (cut-off 62%)"
+          "detail": "annualised volatility 25% (cut-off 63%)"
         },
         {
           "key": "r3",
@@ -312,7 +312,7 @@
       "keyFigures": [
         {
           "label": "Cash quality",
-          "value": "94th pct"
+          "value": "93th pct"
         },
         {
           "label": "12-1 momentum",
@@ -324,7 +324,7 @@
         },
         {
           "label": "vs 10-mo avg",
-          "value": "+20%"
+          "value": "+21%"
         },
         {
           "label": "FCF / assets",
@@ -332,10 +332,10 @@
         }
       ],
       "drivers": [
-        "Score 90/100 → #1 of 144 passers (863 stocks screened)",
+        "Score 90/100 → #1 of 147 passers (870 stocks screened)",
         "Ranked by the average of 12-1 momentum (percentile) and cash quality (percentile).",
-        "Cash quality 94th percentile: cash op. profit/assets 44.0%, FCF/assets 43.5%, accruals -10.8%, EPS up YoY in 7 of 8 quarters",
-        "Fundamentals through the quarter ending 2026-10-02 (SEC filings public by 2026-12-11)"
+        "Cash quality 93th percentile: cash op. profit/assets 44.0%, FCF/assets 43.5%, accruals -10.8%, EPS up YoY in 7 of 8 quarters",
+        "Fundamentals through the quarter ending 2026-10-02 (SEC filings public by 2026-12-18)"
       ],
       "risks": [
         "Paper test: rules were chosen on 2012–26 data; a live record is needed before trusting them"
@@ -359,15 +359,15 @@
         "eps_up8": 7.0,
         "ni_pos8": 8.0,
         "mom12_1": 0.5373,
-        "vol12": 0.2514,
-        "sma10": 0.2042,
-        "pct150": 0.1638,
-        "pct200": 0.2425
+        "vol12": 0.2502,
+        "sma10": 0.2142,
+        "pct150": 0.1634,
+        "pct200": 0.2396
       },
       "grades": {
         "growth": "C+",
         "value": "D+",
-        "momentum": "C-",
+        "momentum": "C",
         "profitability": "A+"
       },
       "gradeInputs": {
@@ -378,30 +378,30 @@
       },
       "metrics": {
         "revenueGrowthPct": 9.1,
-        "forwardPE": 16.96,
-        "peg": 1.5,
-        "epsGrowth3yPct": 17.96,
-        "evSales": 6.13,
+        "forwardPE": 17.12,
+        "peg": 1.49,
+        "epsGrowth3yPct": 17.95,
+        "evSales": 6.19,
         "grossMarginPct": 96.262,
         "operatingMarginPct": 40.214,
         "netMarginPct": 35.45,
         "fcfMarginPct": 46.502,
-        "chg3mPct": 20.78,
-        "chg6mPct": 26.69,
-        "chg1yPct": 63.76,
-        "relStrength1yPct": 61.42,
-        "priceAsOf": "2026-12-11"
+        "chg3mPct": 17.24,
+        "chg6mPct": 31.81,
+        "chg1yPct": 60.72,
+        "relStrength1yPct": 53.19,
+        "priceAsOf": "2026-12-18"
       }
     },
     {
       "company": "Qualys Inc.",
       "ticker": "QLYS",
       "sector": "Technology – Computer Software: Prepackaged Software",
-      "price": 232.44,
-      "priceDate": "2026-12-11",
-      "marketCap": "$8.1B",
-      "forwardPE": 27.21,
-      "peg": 3.73,
+      "price": 240.47,
+      "priceDate": "2026-12-18",
+      "marketCap": "$8.4B",
+      "forwardPE": 28.15,
+      "peg": 3.86,
       "revenueGrowth": "+10.4% YoY (TTM; latest quarter +10.7%)",
       "score": 89,
       "paperRank": 3,
@@ -417,13 +417,13 @@
           "key": "r1",
           "label": "Price above its 10-month average",
           "met": true,
-          "detail": "+44.7% vs 10-month average (month-end closes)"
+          "detail": "+48.9% vs 10-month average (month-end closes)"
         },
         {
           "key": "r2",
           "label": "12-month volatility below the 80th percentile",
           "met": true,
-          "detail": "annualised volatility 59% (cut-off 62%)"
+          "detail": "annualised volatility 59% (cut-off 63%)"
         },
         {
           "key": "r3",
@@ -453,7 +453,7 @@
         },
         {
           "label": "vs 10-mo avg",
-          "value": "+45%"
+          "value": "+49%"
         },
         {
           "label": "FCF / assets",
@@ -461,17 +461,17 @@
         }
       ],
       "drivers": [
-        "Score 89/100 → #2 of 144 passers (863 stocks screened)",
+        "Score 89/100 → #2 of 147 passers (870 stocks screened)",
         "Ranked by the average of 12-1 momentum (percentile) and cash quality (percentile).",
         "Cash quality 90th percentile: cash op. profit/assets 30.0%, FCF/assets 29.3%, accruals -10.7%, EPS up YoY in 8 of 8 quarters",
-        "Fundamentals through the quarter ending 2026-09-30 (SEC filings public by 2026-12-11)"
+        "Fundamentals through the quarter ending 2026-09-30 (SEC filings public by 2026-12-18)"
       ],
       "risks": [
         "Volatile: 59% annualised",
         "Paper test: rules were chosen on 2012–26 data; a live record is needed before trusting them"
       ],
       "analystRating": "Hold (22 analysts)",
-      "priceTarget": 200.14,
+      "priceTarget": 204.86,
       "sourceUrl": [
         "https://data.sec.gov/api/xbrl/companyfacts/CIK0001107843.json",
         "https://stockanalysis.com/stocks/qlys/statistics/"
@@ -489,10 +489,10 @@
         "eps_up8": 8.0,
         "ni_pos8": 8.0,
         "mom12_1": 0.584,
-        "vol12": 0.5889,
-        "sma10": 0.4467,
-        "pct150": 0.3972,
-        "pct200": 0.5776
+        "vol12": 0.5932,
+        "sma10": 0.4892,
+        "pct150": 0.4055,
+        "pct200": 0.5957
       },
       "grades": {
         "growth": "D",
@@ -508,30 +508,30 @@
       },
       "metrics": {
         "revenueGrowthPct": 10.4,
-        "forwardPE": 27.21,
-        "peg": 3.73,
+        "forwardPE": 28.15,
+        "peg": 3.86,
         "epsGrowth3yPct": 9.64,
-        "evSales": 10.2,
+        "evSales": 10.59,
         "grossMarginPct": 83.34,
         "operatingMarginPct": 34.464,
         "netMarginPct": 29.588,
         "fcfMarginPct": 44.989,
-        "chg3mPct": 54.67,
-        "chg6mPct": 109.73,
-        "chg1yPct": 52.61,
-        "relStrength1yPct": 50.27,
-        "priceAsOf": "2026-12-11"
+        "chg3mPct": 37.44,
+        "chg6mPct": 116.06,
+        "chg1yPct": 68.22,
+        "relStrength1yPct": 60.69,
+        "priceAsOf": "2026-12-18"
       }
     },
     {
       "company": "Kiniksa Pharmaceuticals International plc",
       "ticker": "KNSA",
       "sector": "Health Care – Biotechnology: Pharmaceutical Preparations",
-      "price": 103.05,
-      "priceDate": "2026-12-11",
-      "marketCap": "$7.9B",
-      "forwardPE": 58.06,
-      "peg": 1.14,
+      "price": 105.45,
+      "priceDate": "2026-12-18",
+      "marketCap": "$8.2B",
+      "forwardPE": 68.51,
+      "peg": 1.34,
       "revenueGrowth": "+58.2% YoY (TTM; latest quarter +58.1%)",
       "score": 87,
       "paperRank": 4,
@@ -549,13 +549,13 @@
           "key": "r1",
           "label": "Price above its 10-month average",
           "met": true,
-          "detail": "+39.4% vs 10-month average (month-end closes)"
+          "detail": "+42.2% vs 10-month average (month-end closes)"
         },
         {
           "key": "r2",
           "label": "12-month volatility below the 80th percentile",
           "met": true,
-          "detail": "annualised volatility 41% (cut-off 62%)"
+          "detail": "annualised volatility 40% (cut-off 63%)"
         },
         {
           "key": "r3",
@@ -581,11 +581,11 @@
         },
         {
           "label": "Volatility (12m)",
-          "value": "41%"
+          "value": "40%"
         },
         {
           "label": "vs 10-mo avg",
-          "value": "+39%"
+          "value": "+42%"
         },
         {
           "label": "FCF / assets",
@@ -593,17 +593,17 @@
         }
       ],
       "drivers": [
-        "Score 87/100 → #4 of 144 passers (863 stocks screened)",
+        "Score 87/100 → #4 of 147 passers (870 stocks screened)",
         "Ranked by the average of 12-1 momentum (percentile) and cash quality (percentile).",
         "Cash quality 75th percentile: cash op. profit/assets 23.5%, FCF/assets 23.3%, accruals -10.5%, EPS up YoY in 7 of 8 quarters",
-        "Fundamentals through the quarter ending 2026-09-30 (SEC filings public by 2026-12-11)"
+        "Fundamentals through the quarter ending 2026-09-30 (SEC filings public by 2026-12-18)"
       ],
       "risks": [
         "Up 148% over the 12 months to last month: momentum names can reverse hard (Jul–Nov 2026 quality/momentum lists fell 15–33%)",
         "Paper test: rules were chosen on 2012–26 data; a live record is needed before trusting them"
       ],
       "analystRating": "Strong Buy (7 analysts)",
-      "priceTarget": 111.86,
+      "priceTarget": 115.86,
       "sourceUrl": [
         "https://data.sec.gov/api/xbrl/companyfacts/CIK0001730430.json",
         "https://stockanalysis.com/stocks/knsa/statistics/"
@@ -621,15 +621,15 @@
         "eps_up8": 7.0,
         "ni_pos8": 7.0,
         "mom12_1": 1.4776,
-        "vol12": 0.4068,
-        "sma10": 0.3938,
-        "pct150": 0.373,
-        "pct200": 0.5101
+        "vol12": 0.4026,
+        "sma10": 0.4217,
+        "pct150": 0.3768,
+        "pct200": 0.5128
       },
       "grades": {
         "growth": "A",
         "value": "F",
-        "momentum": "A",
+        "momentum": "A-",
         "profitability": "D-"
       },
       "gradeInputs": {
@@ -640,30 +640,30 @@
       },
       "metrics": {
         "revenueGrowthPct": 58.2,
-        "forwardPE": 58.06,
-        "peg": 1.14,
-        "epsGrowth3yPct": 49.05,
-        "evSales": 7.97,
+        "forwardPE": 68.51,
+        "peg": 1.34,
+        "epsGrowth3yPct": 48.11,
+        "evSales": 8.17,
         "grossMarginPct": 54.271,
         "operatingMarginPct": 13.792,
         "netMarginPct": 11.583,
         "fcfMarginPct": 20.846,
-        "chg3mPct": 35.11,
-        "chg6mPct": 99.79,
-        "chg1yPct": 151.28,
-        "relStrength1yPct": 148.94,
-        "priceAsOf": "2026-12-11"
+        "chg3mPct": 36.52,
+        "chg6mPct": 91.34,
+        "chg1yPct": 151.07,
+        "relStrength1yPct": 143.54,
+        "priceAsOf": "2026-12-18"
       }
     },
     {
       "company": "Brinker International Inc.",
       "ticker": "EAT",
       "sector": "Consumer Discretionary – Restaurants",
-      "price": 214.76,
-      "priceDate": "2026-12-11",
-      "marketCap": "$8.9B",
-      "forwardPE": 15.24,
-      "peg": 0.85,
+      "price": 212.43,
+      "priceDate": "2026-12-18",
+      "marketCap": "$8.8B",
+      "forwardPE": 15.08,
+      "peg": 0.84,
       "revenueGrowth": "+6.1% YoY (TTM; latest quarter +9.4%)",
       "score": 87,
       "paperRank": 5,
@@ -679,13 +679,13 @@
           "key": "r1",
           "label": "Price above its 10-month average",
           "met": true,
-          "detail": "+14.4% vs 10-month average (month-end closes)"
+          "detail": "+13.3% vs 10-month average (month-end closes)"
         },
         {
           "key": "r2",
           "label": "12-month volatility below the 80th percentile",
           "met": true,
-          "detail": "annualised volatility 40% (cut-off 62%)"
+          "detail": "annualised volatility 40% (cut-off 63%)"
         },
         {
           "key": "r3",
@@ -715,7 +715,7 @@
         },
         {
           "label": "vs 10-mo avg",
-          "value": "+14%"
+          "value": "+13%"
         },
         {
           "label": "FCF / assets",
@@ -723,16 +723,16 @@
         }
       ],
       "drivers": [
-        "Score 87/100 → #5 of 144 passers (863 stocks screened)",
+        "Score 87/100 → #5 of 147 passers (870 stocks screened)",
         "Ranked by the average of 12-1 momentum (percentile) and cash quality (percentile).",
         "Cash quality 91th percentile: cash op. profit/assets 30.5%, FCF/assets 21.9%, accruals -12.3%, EPS up YoY in 8 of 8 quarters",
-        "Fundamentals through the quarter ending 2026-09-23 (SEC filings public by 2026-12-11)"
+        "Fundamentals through the quarter ending 2026-09-23 (SEC filings public by 2026-12-18)"
       ],
       "risks": [
         "Paper test: rules were chosen on 2012–26 data; a live record is needed before trusting them"
       ],
       "analystRating": "Strong Buy (23 analysts)",
-      "priceTarget": 263.36,
+      "priceTarget": 262.68,
       "sourceUrl": [
         "https://data.sec.gov/api/xbrl/companyfacts/CIK0000703351.json",
         "https://stockanalysis.com/stocks/eat/statistics/"
@@ -750,15 +750,15 @@
         "eps_up8": 8.0,
         "ni_pos8": 8.0,
         "mom12_1": 0.4594,
-        "vol12": 0.4029,
-        "sma10": 0.1439,
-        "pct150": 0.112,
-        "pct200": 0.1857
+        "vol12": 0.4035,
+        "sma10": 0.1329,
+        "pct150": 0.0861,
+        "pct200": 0.1621
       },
       "grades": {
         "growth": "C",
         "value": "A-",
-        "momentum": "D-",
+        "momentum": "F",
         "profitability": "F"
       },
       "gradeInputs": {
@@ -769,52 +769,54 @@
       },
       "metrics": {
         "revenueGrowthPct": 6.1,
-        "forwardPE": 15.24,
-        "peg": 0.85,
-        "epsGrowth3yPct": 15.26,
-        "evSales": 1.8,
+        "forwardPE": 15.08,
+        "peg": 0.84,
+        "epsGrowth3yPct": 15.73,
+        "evSales": 1.79,
         "grossMarginPct": 18.971,
         "operatingMarginPct": 11.145,
         "netMarginPct": 8.44,
         "fcfMarginPct": 10.128,
-        "chg3mPct": 1.07,
-        "chg6mPct": 35.3,
-        "chg1yPct": 50.68,
-        "relStrength1yPct": 48.34,
-        "priceAsOf": "2026-12-11"
+        "chg3mPct": 7.99,
+        "chg6mPct": 28.83,
+        "chg1yPct": 41.06,
+        "relStrength1yPct": 33.53,
+        "priceAsOf": "2026-12-18"
       }
     },
     {
       "company": "Texas Instruments Incorporated",
       "ticker": "TXN",
       "sector": "Technology – Semiconductors",
-      "price": 275.85,
-      "priceDate": "2026-12-11",
-      "marketCap": "$252.1B",
-      "forwardPE": 24.05,
-      "peg": 0.88,
+      "price": 299.9,
+      "priceDate": "2026-12-18",
+      "marketCap": "$274.0B",
+      "forwardPE": 26.14,
+      "peg": 0.95,
       "revenueGrowth": "+20.3% YoY (TTM; latest quarter +27.7%)",
       "score": 82,
       "paperRank": 6,
-      "alsoIn": [],
+      "alsoIn": [
+        "Experiment"
+      ],
       "checklist": [
         {
           "key": "r0",
           "label": "Cash quality in the top 40%",
           "met": true,
-          "detail": "cash-quality percentile 74"
+          "detail": "cash-quality percentile 73"
         },
         {
           "key": "r1",
           "label": "Price above its 10-month average",
           "met": true,
-          "detail": "+0.7% vs 10-month average (month-end closes)"
+          "detail": "+8.5% vs 10-month average (month-end closes)"
         },
         {
           "key": "r2",
           "label": "12-month volatility below the 80th percentile",
           "met": true,
-          "detail": "annualised volatility 55% (cut-off 62%)"
+          "detail": "annualised volatility 54% (cut-off 63%)"
         },
         {
           "key": "r3",
@@ -832,7 +834,7 @@
       "keyFigures": [
         {
           "label": "Cash quality",
-          "value": "74th pct"
+          "value": "73th pct"
         },
         {
           "label": "12-1 momentum",
@@ -840,11 +842,11 @@
         },
         {
           "label": "Volatility (12m)",
-          "value": "55%"
+          "value": "54%"
         },
         {
           "label": "vs 10-mo avg",
-          "value": "+1%"
+          "value": "+9%"
         },
         {
           "label": "FCF / assets",
@@ -852,17 +854,17 @@
         }
       ],
       "drivers": [
-        "Score 82/100 → #8 of 144 passers (863 stocks screened)",
+        "Score 82/100 → #8 of 147 passers (870 stocks screened)",
         "Ranked by the average of 12-1 momentum (percentile) and cash quality (percentile).",
-        "Cash quality 74th percentile: cash op. profit/assets 27.5%, FCF/assets 20.4%, accruals -7.7%, EPS up YoY in 6 of 8 quarters",
-        "Fundamentals through the quarter ending 2026-09-30 (SEC filings public by 2026-12-11)"
+        "Cash quality 73th percentile: cash op. profit/assets 27.5%, FCF/assets 20.4%, accruals -7.7%, EPS up YoY in 6 of 8 quarters",
+        "Fundamentals through the quarter ending 2026-09-30 (SEC filings public by 2026-12-18)"
       ],
       "risks": [
-        "Volatile: 55% annualised",
+        "Volatile: 54% annualised",
         "Paper test: rules were chosen on 2012–26 data; a live record is needed before trusting them"
       ],
       "analystRating": "Buy (35 analysts)",
-      "priceTarget": 342.24,
+      "priceTarget": 341.55,
       "sourceUrl": [
         "https://data.sec.gov/api/xbrl/companyfacts/CIK0000097476.json",
         "https://stockanalysis.com/stocks/txn/statistics/"
@@ -880,15 +882,15 @@
         "eps_up8": 6.0,
         "ni_pos8": 8.0,
         "mom12_1": 0.6752,
-        "vol12": 0.5451,
-        "sma10": 0.0068,
-        "pct150": -0.0329,
-        "pct200": 0.0273
+        "vol12": 0.5379,
+        "sma10": 0.0851,
+        "pct150": 0.0541,
+        "pct200": 0.1091
       },
       "grades": {
         "growth": "B+",
         "value": "D-",
-        "momentum": "F",
+        "momentum": "D-",
         "profitability": "A-"
       },
       "gradeInputs": {
@@ -899,30 +901,30 @@
       },
       "metrics": {
         "revenueGrowthPct": 20.3,
-        "forwardPE": 24.05,
-        "peg": 0.88,
-        "epsGrowth3yPct": 37.27,
-        "evSales": 12.4,
+        "forwardPE": 26.14,
+        "peg": 0.95,
+        "epsGrowth3yPct": 37.46,
+        "evSales": 13.46,
         "grossMarginPct": 60.243,
         "operatingMarginPct": 41.091,
         "netMarginPct": 34.253,
         "fcfMarginPct": 35.24,
-        "chg3mPct": 2.66,
-        "chg6mPct": -7.15,
-        "chg1yPct": 51.84,
-        "relStrength1yPct": 49.5,
-        "priceAsOf": "2026-12-11"
+        "chg3mPct": 12.47,
+        "chg6mPct": -7.11,
+        "chg1yPct": 70.21,
+        "relStrength1yPct": 62.68,
+        "priceAsOf": "2026-12-18"
       }
     },
     {
       "company": "Illumina Inc.",
       "ticker": "ILMN",
       "sector": "Health Care – Medical Specialities",
-      "price": 198.65,
-      "priceDate": "2026-12-11",
-      "marketCap": "$30.0B",
-      "forwardPE": 33.34,
-      "peg": 2.76,
+      "price": 233.47,
+      "priceDate": "2026-12-18",
+      "marketCap": "$35.3B",
+      "forwardPE": 39.11,
+      "peg": 3.23,
       "revenueGrowth": "+5.8% YoY (TTM; latest quarter +4.2%)",
       "score": 81,
       "paperRank": 7,
@@ -938,13 +940,13 @@
           "key": "r1",
           "label": "Price above its 10-month average",
           "met": true,
-          "detail": "+3.0% vs 10-month average (month-end closes)"
+          "detail": "+18.9% vs 10-month average (month-end closes)"
         },
         {
           "key": "r2",
           "label": "12-month volatility below the 80th percentile",
           "met": true,
-          "detail": "annualised volatility 50% (cut-off 62%)"
+          "detail": "annualised volatility 49% (cut-off 63%)"
         },
         {
           "key": "r3",
@@ -970,11 +972,11 @@
         },
         {
           "label": "Volatility (12m)",
-          "value": "50%"
+          "value": "49%"
         },
         {
           "label": "vs 10-mo avg",
-          "value": "+3%"
+          "value": "+19%"
         },
         {
           "label": "FCF / assets",
@@ -982,17 +984,17 @@
         }
       ],
       "drivers": [
-        "Score 81/100 → #13 of 144 passers (863 stocks screened)",
+        "Score 81/100 → #13 of 147 passers (870 stocks screened)",
         "Ranked by the average of 12-1 momentum (percentile) and cash quality (percentile).",
         "Cash quality 72th percentile: cash op. profit/assets 18.9%, FCF/assets 16.3%, accruals -5.2%, EPS up YoY in 6 of 8 quarters",
-        "Fundamentals through the quarter ending 2026-09-27 (SEC filings public by 2026-12-11)"
+        "Fundamentals through the quarter ending 2026-09-27 (SEC filings public by 2026-12-18)"
       ],
       "risks": [
-        "Volatile: 50% annualised",
+        "Volatile: 49% annualised",
         "Paper test: rules were chosen on 2012–26 data; a live record is needed before trusting them"
       ],
       "analystRating": "Hold (22 analysts)",
-      "priceTarget": 250.19,
+      "priceTarget": 247.33,
       "sourceUrl": [
         "https://data.sec.gov/api/xbrl/companyfacts/CIK0001110803.json",
         "https://stockanalysis.com/stocks/ilmn/statistics/"
@@ -1010,15 +1012,15 @@
         "eps_up8": 6.0,
         "ni_pos8": 8.0,
         "mom12_1": 0.6239,
-        "vol12": 0.5006,
-        "sma10": 0.0299,
-        "pct150": -0.0414,
-        "pct200": 0.0604
+        "vol12": 0.4874,
+        "sma10": 0.189,
+        "pct150": 0.1129,
+        "pct200": 0.2315
       },
       "grades": {
         "growth": "D+",
         "value": "F",
-        "momentum": "F",
+        "momentum": "C+",
         "profitability": "B-"
       },
       "gradeInputs": {
@@ -1029,32 +1031,32 @@
       },
       "metrics": {
         "revenueGrowthPct": 5.8,
-        "forwardPE": 33.34,
-        "peg": 2.76,
+        "forwardPE": 39.11,
+        "peg": 3.23,
         "epsGrowth3yPct": 13.74,
-        "evSales": 6.83,
+        "evSales": 7.99,
         "grossMarginPct": 67.68,
         "operatingMarginPct": 19.057,
         "netMarginPct": 19.718,
         "fcfMarginPct": 23.287,
-        "chg3mPct": -3.78,
-        "chg6mPct": 19.52,
-        "chg1yPct": 45.6,
-        "relStrength1yPct": 43.26,
-        "priceAsOf": "2026-12-11"
+        "chg3mPct": -2.57,
+        "chg6mPct": 44.18,
+        "chg1yPct": 78.89,
+        "relStrength1yPct": 71.36,
+        "priceAsOf": "2026-12-18"
       }
     },
     {
       "company": "Box Inc.",
       "ticker": "BOX",
       "sector": "Technology – Computer Software: Prepackaged Software",
-      "price": 45.91,
-      "priceDate": "2026-12-11",
+      "price": 45.36,
+      "priceDate": "2026-12-18",
       "marketCap": "$6.3B",
-      "forwardPE": 28.04,
-      "peg": 3.54,
+      "forwardPE": 27.7,
+      "peg": 3.5,
       "revenueGrowth": "+10.0% YoY (TTM; latest quarter +10.6%)",
-      "score": 82,
+      "score": 81,
       "paperRank": 8,
       "alsoIn": [],
       "checklist": [
@@ -1068,13 +1070,13 @@
           "key": "r1",
           "label": "Price above its 10-month average",
           "met": true,
-          "detail": "+36.8% vs 10-month average (month-end closes)"
+          "detail": "+35.4% vs 10-month average (month-end closes)"
         },
         {
           "key": "r2",
           "label": "12-month volatility below the 80th percentile",
           "met": true,
-          "detail": "annualised volatility 43% (cut-off 62%)"
+          "detail": "annualised volatility 43% (cut-off 63%)"
         },
         {
           "key": "r3",
@@ -1104,7 +1106,7 @@
         },
         {
           "label": "vs 10-mo avg",
-          "value": "+37%"
+          "value": "+35%"
         },
         {
           "label": "FCF / assets",
@@ -1112,10 +1114,10 @@
         }
       ],
       "drivers": [
-        "Score 82/100 → #10 of 144 passers (863 stocks screened)",
+        "Score 81/100 → #11 of 147 passers (870 stocks screened)",
         "Ranked by the average of 12-1 momentum (percentile) and cash quality (percentile).",
         "Cash quality 80th percentile: cash op. profit/assets 25.7%, FCF/assets 25.5%, accruals -16.3%, EPS up YoY in 4 of 8 quarters",
-        "Fundamentals through the quarter ending 2026-10-31 (SEC filings public by 2026-12-11)"
+        "Fundamentals through the quarter ending 2026-10-31 (SEC filings public by 2026-12-18)"
       ],
       "risks": [
         "Paper test: rules were chosen on 2012–26 data; a live record is needed before trusting them"
@@ -1139,16 +1141,16 @@
         "eps_up8": 4.0,
         "ni_pos8": 8.0,
         "mom12_1": 0.4764,
-        "vol12": 0.4285,
-        "sma10": 0.3677,
-        "pct150": 0.3415,
-        "pct200": 0.4476
+        "vol12": 0.4287,
+        "sma10": 0.3535,
+        "pct150": 0.2988,
+        "pct200": 0.4075
       },
       "grades": {
         "growth": "D+",
         "value": "F",
-        "momentum": "B+",
-        "profitability": "C"
+        "momentum": "B",
+        "profitability": "C+"
       },
       "gradeInputs": {
         "growth": "2/2",
@@ -1158,29 +1160,29 @@
       },
       "metrics": {
         "revenueGrowthPct": 10.0,
-        "forwardPE": 28.04,
-        "peg": 3.54,
+        "forwardPE": 27.7,
+        "peg": 3.5,
         "epsGrowth3yPct": 11.62,
-        "evSales": 5.18,
+        "evSales": 5.12,
         "grossMarginPct": 79.442,
         "operatingMarginPct": 10.898,
         "netMarginPct": 11.783,
         "fcfMarginPct": 32.002,
-        "chg3mPct": 36.03,
-        "chg6mPct": 80.11,
-        "chg1yPct": 52.07,
-        "relStrength1yPct": 49.73,
-        "priceAsOf": "2026-12-11"
+        "chg3mPct": 34.52,
+        "chg6mPct": 82.61,
+        "chg1yPct": 50.05,
+        "relStrength1yPct": 42.52,
+        "priceAsOf": "2026-12-18"
       }
     },
     {
       "company": "Maplebear Inc.",
       "ticker": "CART",
       "sector": "Consumer Discretionary – Business Services",
-      "price": 56.6,
-      "priceDate": "2026-12-11",
-      "marketCap": "$13.4B",
-      "forwardPE": 20.59,
+      "price": 56.33,
+      "priceDate": "2026-12-18",
+      "marketCap": "$13.3B",
+      "forwardPE": 20.51,
       "peg": 0.82,
       "revenueGrowth": "+14.2% YoY (TTM; latest quarter +16.6%)",
       "score": 77,
@@ -1197,13 +1199,13 @@
           "key": "r1",
           "label": "Price above its 10-month average",
           "met": true,
-          "detail": "+19.1% vs 10-month average (month-end closes)"
+          "detail": "+18.6% vs 10-month average (month-end closes)"
         },
         {
           "key": "r2",
           "label": "12-month volatility below the 80th percentile",
           "met": true,
-          "detail": "annualised volatility 49% (cut-off 62%)"
+          "detail": "annualised volatility 49% (cut-off 63%)"
         },
         {
           "key": "r3",
@@ -1241,10 +1243,10 @@
         }
       ],
       "drivers": [
-        "Score 77/100 → #22 of 144 passers (863 stocks screened)",
+        "Score 77/100 → #23 of 147 passers (870 stocks screened)",
         "Ranked by the average of 12-1 momentum (percentile) and cash quality (percentile).",
         "Cash quality 88th percentile: cash op. profit/assets 31.2%, FCF/assets 29.8%, accruals -19.3%, EPS up YoY in 5 of 8 quarters",
-        "Fundamentals through the quarter ending 2026-09-30 (SEC filings public by 2026-12-11)"
+        "Fundamentals through the quarter ending 2026-09-30 (SEC filings public by 2026-12-18)"
       ],
       "risks": [
         "Volatile: 49% annualised",
@@ -1269,14 +1271,14 @@
         "eps_up8": 5.0,
         "ni_pos8": 8.0,
         "mom12_1": 0.2677,
-        "vol12": 0.4852,
-        "sma10": 0.1909,
-        "pct150": 0.1643,
-        "pct200": 0.2216
+        "vol12": 0.4856,
+        "sma10": 0.1859,
+        "pct150": 0.1455,
+        "pct200": 0.2033
       },
       "grades": {
         "growth": "B-",
-        "value": "B+",
+        "value": "B",
         "momentum": "F",
         "profitability": "C"
       },
@@ -1288,30 +1290,30 @@
       },
       "metrics": {
         "revenueGrowthPct": 14.2,
-        "forwardPE": 20.59,
+        "forwardPE": 20.51,
         "peg": 0.82,
-        "epsGrowth3yPct": 18.82,
-        "evSales": 3.01,
+        "epsGrowth3yPct": 18.68,
+        "evSales": 3.0,
         "grossMarginPct": 72.114,
         "operatingMarginPct": 14.534,
         "netMarginPct": 11.665,
         "fcfMarginPct": 29.164,
-        "chg3mPct": 16.15,
-        "chg6mPct": 35.08,
-        "chg1yPct": 26.76,
-        "relStrength1yPct": 24.42,
-        "priceAsOf": "2026-12-11"
+        "chg3mPct": 24.16,
+        "chg6mPct": 26.44,
+        "chg1yPct": 25.32,
+        "relStrength1yPct": 17.79,
+        "priceAsOf": "2026-12-18"
       }
     },
     {
       "company": "Crocs Inc.",
       "ticker": "CROX",
       "sector": "Consumer Discretionary – Shoe Manufacturing",
-      "price": 153.76,
-      "priceDate": "2026-12-11",
-      "marketCap": "$7.0B",
-      "forwardPE": 9.7,
-      "peg": 0.9,
+      "price": 144.53,
+      "priceDate": "2026-12-18",
+      "marketCap": "$6.6B",
+      "forwardPE": 9.11,
+      "peg": 0.85,
       "revenueGrowth": "+0.7% YoY (TTM; latest quarter +4.6%)",
       "score": 82,
       "paperRank": 10,
@@ -1327,13 +1329,13 @@
           "key": "r1",
           "label": "Price above its 10-month average",
           "met": true,
-          "detail": "+22.5% vs 10-month average (month-end closes)"
+          "detail": "+16.0% vs 10-month average (month-end closes)"
         },
         {
           "key": "r2",
           "label": "12-month volatility below the 80th percentile",
           "met": true,
-          "detail": "annualised volatility 41% (cut-off 62%)"
+          "detail": "annualised volatility 42% (cut-off 63%)"
         },
         {
           "key": "r3",
@@ -1359,11 +1361,11 @@
         },
         {
           "label": "Volatility (12m)",
-          "value": "41%"
+          "value": "42%"
         },
         {
           "label": "vs 10-mo avg",
-          "value": "+22%"
+          "value": "+16%"
         },
         {
           "label": "FCF / assets",
@@ -1371,10 +1373,10 @@
         }
       ],
       "drivers": [
-        "Score 82/100 → #9 of 144 passers (863 stocks screened)",
+        "Score 82/100 → #9 of 147 passers (870 stocks screened)",
         "Ranked by the average of 12-1 momentum (percentile) and cash quality (percentile).",
         "Cash quality 68th percentile: cash op. profit/assets 19.0%, FCF/assets 17.6%, accruals -3.5%, EPS up YoY in 4 of 8 quarters",
-        "Fundamentals through the quarter ending 2026-09-30 (SEC filings public by 2026-12-11)"
+        "Fundamentals through the quarter ending 2026-09-30 (SEC filings public by 2026-12-18)"
       ],
       "risks": [
         "Paper test: rules were chosen on 2012–26 data; a live record is needed before trusting them"
@@ -1398,15 +1400,15 @@
         "eps_up8": 4.0,
         "ni_pos8": 7.0,
         "mom12_1": 0.8818,
-        "vol12": 0.4056,
-        "sma10": 0.225,
-        "pct150": 0.1882,
-        "pct200": 0.2811
+        "vol12": 0.4246,
+        "sma10": 0.16,
+        "pct150": 0.1037,
+        "pct200": 0.1898
       },
       "grades": {
         "growth": "F",
         "value": "A",
-        "momentum": "B",
+        "momentum": "D",
         "profitability": "C"
       },
       "gradeInputs": {
@@ -1417,30 +1419,30 @@
       },
       "metrics": {
         "revenueGrowthPct": 0.7,
-        "forwardPE": 9.7,
-        "peg": 0.9,
+        "forwardPE": 9.11,
+        "peg": 0.85,
         "epsGrowth3yPct": 12.1,
-        "evSales": 2.08,
+        "evSales": 1.98,
         "grossMarginPct": 57.863,
         "operatingMarginPct": 21.098,
         "netMarginPct": 16.199,
         "fcfMarginPct": 18.385,
-        "chg3mPct": 36.7,
-        "chg6mPct": 22.16,
-        "chg1yPct": 72.09,
-        "relStrength1yPct": 69.75,
-        "priceAsOf": "2026-12-11"
+        "chg3mPct": 18.23,
+        "chg6mPct": 15.58,
+        "chg1yPct": 61.56,
+        "relStrength1yPct": 54.03,
+        "priceAsOf": "2026-12-18"
       }
     },
     {
       "company": "Zeta Global Holdings Corp.",
       "ticker": "ZETA",
       "sector": "Technology – Computer Software: Prepackaged Software",
-      "price": 34.2,
-      "priceDate": "2026-12-11",
-      "marketCap": "$9.1B",
-      "forwardPE": 26.44,
-      "peg": 0.63,
+      "price": 38.92,
+      "priceDate": "2026-12-18",
+      "marketCap": "$10.0B",
+      "forwardPE": 30.09,
+      "peg": 0.72,
       "revenueGrowth": "+41.0% YoY (TTM; latest quarter +46.1%)",
       "score": 80,
       "paperRank": 11,
@@ -1456,13 +1458,13 @@
           "key": "r1",
           "label": "Price above its 10-month average",
           "met": true,
-          "detail": "+31.2% vs 10-month average (month-end closes)"
+          "detail": "+46.6% vs 10-month average (month-end closes)"
         },
         {
           "key": "r2",
           "label": "12-month volatility below the 80th percentile",
           "met": true,
-          "detail": "annualised volatility 57% (cut-off 62%)"
+          "detail": "annualised volatility 57% (cut-off 63%)"
         },
         {
           "key": "r3",
@@ -1492,7 +1494,7 @@
         },
         {
           "label": "vs 10-mo avg",
-          "value": "+31%"
+          "value": "+47%"
         },
         {
           "label": "FCF / assets",
@@ -1500,10 +1502,10 @@
         }
       ],
       "drivers": [
-        "Score 80/100 → #14 of 144 passers (863 stocks screened)",
+        "Score 80/100 → #15 of 147 passers (870 stocks screened)",
         "Ranked by the average of 12-1 momentum (percentile) and cash quality (percentile).",
         "Cash quality 69th percentile: cash op. profit/assets 19.7%, FCF/assets 18.7%, accruals -16.9%, EPS up YoY in 7 of 8 quarters",
-        "Fundamentals through the quarter ending 2026-09-30 (SEC filings public by 2026-12-11)"
+        "Fundamentals through the quarter ending 2026-09-30 (SEC filings public by 2026-12-18)"
       ],
       "risks": [
         "Volatile: 57% annualised",
@@ -1528,15 +1530,15 @@
         "eps_up8": 7.0,
         "ni_pos8": 4.0,
         "mom12_1": 0.688,
-        "vol12": 0.5669,
-        "sma10": 0.3115,
-        "pct150": 0.2526,
-        "pct200": 0.3803
+        "vol12": 0.5678,
+        "sma10": 0.466,
+        "pct150": 0.3931,
+        "pct200": 0.5435
       },
       "grades": {
         "growth": "A-",
-        "value": "B-",
-        "momentum": "B-",
+        "value": "C",
+        "momentum": "A-",
         "profitability": "F"
       },
       "gradeInputs": {
@@ -1547,36 +1549,34 @@
       },
       "metrics": {
         "revenueGrowthPct": 41.0,
-        "forwardPE": 26.44,
-        "peg": 0.63,
+        "forwardPE": 30.09,
+        "peg": 0.72,
         "epsGrowth3yPct": 23.54,
-        "evSales": 5.02,
+        "evSales": 5.95,
         "grossMarginPct": 59.512,
         "operatingMarginPct": 5.101,
         "netMarginPct": 2.302,
         "fcfMarginPct": 15.077,
-        "chg3mPct": 13.32,
-        "chg6mPct": 70.49,
-        "chg1yPct": 75.29,
-        "relStrength1yPct": 72.95,
-        "priceAsOf": "2026-12-11"
+        "chg3mPct": 28.75,
+        "chg6mPct": 105.93,
+        "chg1yPct": 117.8,
+        "relStrength1yPct": 110.27,
+        "priceAsOf": "2026-12-18"
       }
     },
     {
       "company": "Hasbro Inc.",
       "ticker": "HAS",
       "sector": "Consumer Discretionary – Recreational Games/Products/Toys",
-      "price": 118.85,
-      "priceDate": "2026-12-11",
-      "marketCap": "$16.6B",
-      "forwardPE": 17.55,
-      "peg": 1.34,
+      "price": 112.37,
+      "priceDate": "2026-12-18",
+      "marketCap": "$15.7B",
+      "forwardPE": 16.59,
+      "peg": 1.27,
       "revenueGrowth": "+12.3% YoY (TTM; latest quarter +0.3%)",
       "score": 78,
       "paperRank": 12,
-      "alsoIn": [
-        "Experiment"
-      ],
+      "alsoIn": [],
       "checklist": [
         {
           "key": "r0",
@@ -1588,13 +1588,13 @@
           "key": "r1",
           "label": "Price above its 10-month average",
           "met": true,
-          "detail": "+22.0% vs 10-month average (month-end closes)"
+          "detail": "+16.2% vs 10-month average (month-end closes)"
         },
         {
           "key": "r2",
           "label": "12-month volatility below the 80th percentile",
           "met": true,
-          "detail": "annualised volatility 44% (cut-off 62%)"
+          "detail": "annualised volatility 44% (cut-off 63%)"
         },
         {
           "key": "r3",
@@ -1624,7 +1624,7 @@
         },
         {
           "label": "vs 10-mo avg",
-          "value": "+22%"
+          "value": "+16%"
         },
         {
           "label": "FCF / assets",
@@ -1632,16 +1632,16 @@
         }
       ],
       "drivers": [
-        "Score 78/100 → #18 of 144 passers (863 stocks screened)",
+        "Score 78/100 → #19 of 147 passers (870 stocks screened)",
         "Ranked by the average of 12-1 momentum (percentile) and cash quality (percentile).",
         "Cash quality 77th percentile: cash op. profit/assets 22.0%, FCF/assets 20.6%, accruals -6.0%, EPS up YoY in 7 of 8 quarters",
-        "Fundamentals through the quarter ending 2026-09-27 (SEC filings public by 2026-12-11)"
+        "Fundamentals through the quarter ending 2026-09-27 (SEC filings public by 2026-12-18)"
       ],
       "risks": [
         "Paper test: rules were chosen on 2012–26 data; a live record is needed before trusting them"
       ],
       "analystRating": "Buy (14 analysts)",
-      "priceTarget": 128.46,
+      "priceTarget": 128.33,
       "sourceUrl": [
         "https://data.sec.gov/api/xbrl/companyfacts/CIK0000046080.json",
         "https://stockanalysis.com/stocks/has/statistics/"
@@ -1659,15 +1659,15 @@
         "eps_up8": 7.0,
         "ni_pos8": 6.0,
         "mom12_1": 0.406,
-        "vol12": 0.4399,
-        "sma10": 0.2203,
-        "pct150": 0.2474,
-        "pct200": 0.2588
+        "vol12": 0.4408,
+        "sma10": 0.1615,
+        "pct150": 0.17,
+        "pct200": 0.1839
       },
       "grades": {
         "growth": "C+",
         "value": "C+",
-        "momentum": "C+",
+        "momentum": "C",
         "profitability": "B"
       },
       "gradeInputs": {
@@ -1678,19 +1678,19 @@
       },
       "metrics": {
         "revenueGrowthPct": 12.3,
-        "forwardPE": 17.55,
-        "peg": 1.34,
+        "forwardPE": 16.59,
+        "peg": 1.27,
         "epsGrowth3yPct": 12.38,
-        "evSales": 3.68,
+        "evSales": 3.5,
         "grossMarginPct": 65.345,
         "operatingMarginPct": 27.52,
         "netMarginPct": 18.44,
         "fcfMarginPct": 23.665,
-        "chg3mPct": 29.83,
-        "chg6mPct": 41.88,
-        "chg1yPct": 41.56,
-        "relStrength1yPct": 39.22,
-        "priceAsOf": "2026-12-11"
+        "chg3mPct": 28.32,
+        "chg6mPct": 32.61,
+        "chg1yPct": 36.99,
+        "relStrength1yPct": 29.46,
+        "priceAsOf": "2026-12-18"
       }
     }
   ],
@@ -1699,10 +1699,10 @@
       "company": "Cricut Inc.",
       "ticker": "CRCT",
       "sector": "Technology – Industrial Machinery/Components",
-      "price": 9.37,
-      "priceDate": "2026-12-11",
-      "marketCap": "$2.0B",
-      "forwardPE": 30.47,
+      "price": 10.51,
+      "priceDate": "2026-12-18",
+      "marketCap": "$2.2B",
+      "forwardPE": 34.18,
       "peg": "n/a",
       "revenueGrowth": "-0.9% YoY (TTM; latest quarter +10.7%)",
       "score": 88,
@@ -1719,13 +1719,13 @@
           "key": "r1",
           "label": "Price above its 10-month average",
           "met": true,
-          "detail": "+62.9% vs 10-month average (month-end closes)"
+          "detail": "+79.1% vs 10-month average (month-end closes)"
         },
         {
           "key": "r2",
           "label": "12-month volatility below the 80th percentile",
           "met": true,
-          "detail": "annualised volatility 57% (cut-off 62%)"
+          "detail": "annualised volatility 58% (cut-off 63%)"
         },
         {
           "key": "r3",
@@ -1751,11 +1751,11 @@
         },
         {
           "label": "Volatility (12m)",
-          "value": "57%"
+          "value": "58%"
         },
         {
           "label": "vs 10-mo avg",
-          "value": "+63%"
+          "value": "+79%"
         },
         {
           "label": "FCF / assets",
@@ -1763,13 +1763,13 @@
         }
       ],
       "drivers": [
-        "Score 88/100 → #3 of 144 passers (863 stocks screened)",
+        "Score 88/100 → #3 of 147 passers (870 stocks screened)",
         "Ranked by the average of 12-1 momentum (percentile) and cash quality (percentile).",
         "Cash quality 80th percentile: cash op. profit/assets 30.2%, FCF/assets 30.2%, accruals -14.5%, EPS up YoY in 5 of 8 quarters",
-        "Fundamentals through the quarter ending 2026-09-30 (SEC filings public by 2026-12-11)"
+        "Fundamentals through the quarter ending 2026-09-30 (SEC filings public by 2026-12-18)"
       ],
       "risks": [
-        "Volatile: 57% annualised",
+        "Volatile: 58% annualised",
         "Paper test: rules were chosen on 2012–26 data; a live record is needed before trusting them"
       ],
       "analystRating": "Strong Sell (3 analysts)",
@@ -1791,32 +1791,16 @@
         "eps_up8": 5.0,
         "ni_pos8": 8.0,
         "mom12_1": 0.8775,
-        "vol12": 0.5695,
-        "sma10": 0.6286,
-        "pct150": 0.5964,
-        "pct200": 0.7256
+        "vol12": 0.5798,
+        "sma10": 0.7912,
+        "pct150": 0.7311,
+        "pct200": 0.8848
       },
       "rank": 1,
-      "metrics": {
-        "revenueGrowthPct": -0.9,
-        "forwardPE": 30.47,
-        "peg": null,
-        "epsGrowth3yPct": -6.62,
-        "evSales": 2.38,
-        "grossMarginPct": 55.973,
-        "operatingMarginPct": 14.121,
-        "netMarginPct": 13.419,
-        "fcfMarginPct": 20.85,
-        "chg3mPct": 66.73,
-        "chg6mPct": 109.62,
-        "chg1yPct": 78.82,
-        "relStrength1yPct": 76.48,
-        "priceAsOf": "2026-12-11"
-      },
       "grades": {
         "growth": "F",
-        "value": "C-",
-        "momentum": "A",
+        "value": "D+",
+        "momentum": "A+",
         "profitability": "D+"
       },
       "gradeInputs": {
@@ -1824,19 +1808,35 @@
         "value": "2/3",
         "momentum": "3/3",
         "profitability": "4/4"
+      },
+      "metrics": {
+        "revenueGrowthPct": -0.9,
+        "forwardPE": 34.18,
+        "peg": null,
+        "epsGrowth3yPct": -6.62,
+        "evSales": 2.72,
+        "grossMarginPct": 55.973,
+        "operatingMarginPct": 14.121,
+        "netMarginPct": 13.419,
+        "fcfMarginPct": 20.85,
+        "chg3mPct": 86.35,
+        "chg6mPct": 135.65,
+        "chg1yPct": 101.73,
+        "relStrength1yPct": 94.2,
+        "priceAsOf": "2026-12-18"
       }
     },
     {
       "company": "Progyny Inc.",
       "ticker": "PGNY",
       "sector": "Health Care – Misc Health and Biotechnology Services",
-      "price": 36.41,
-      "priceDate": "2026-12-11",
+      "price": 37.14,
+      "priceDate": "2026-12-18",
       "marketCap": "$2.7B",
-      "forwardPE": 15.55,
-      "peg": 1.02,
+      "forwardPE": 15.86,
+      "peg": 1.04,
       "revenueGrowth": "+5.5% YoY (TTM; latest quarter +8.9%)",
-      "score": 84,
+      "score": 83,
       "paperRank": 14,
       "alsoIn": [],
       "checklist": [
@@ -1850,13 +1850,13 @@
           "key": "r1",
           "label": "Price above its 10-month average",
           "met": true,
-          "detail": "+32.8% vs 10-month average (month-end closes)"
+          "detail": "+35.1% vs 10-month average (month-end closes)"
         },
         {
           "key": "r2",
           "label": "12-month volatility below the 80th percentile",
           "met": true,
-          "detail": "annualised volatility 62% (cut-off 62%)"
+          "detail": "annualised volatility 61% (cut-off 63%)"
         },
         {
           "key": "r3",
@@ -1882,11 +1882,11 @@
         },
         {
           "label": "Volatility (12m)",
-          "value": "62%"
+          "value": "61%"
         },
         {
           "label": "vs 10-mo avg",
-          "value": "+33%"
+          "value": "+35%"
         },
         {
           "label": "FCF / assets",
@@ -1894,16 +1894,16 @@
         }
       ],
       "drivers": [
-        "Score 84/100 → #7 of 144 passers (863 stocks screened)",
+        "Score 83/100 → #7 of 147 passers (870 stocks screened)",
         "Ranked by the average of 12-1 momentum (percentile) and cash quality (percentile).",
         "Cash quality 87th percentile: cash op. profit/assets 28.2%, FCF/assets 24.4%, accruals -15.8%, EPS up YoY in 6 of 8 quarters",
-        "Fundamentals through the quarter ending 2026-09-30 (SEC filings public by 2026-12-11)"
+        "Fundamentals through the quarter ending 2026-09-30 (SEC filings public by 2026-12-18)"
       ],
       "risks": [
-        "Volatile: 62% annualised",
+        "Volatile: 61% annualised",
         "Paper test: rules were chosen on 2012–26 data; a live record is needed before trusting them"
       ],
-      "analystRating": "Strong Buy (12 analysts)",
+      "analystRating": "Buy (12 analysts)",
       "priceTarget": 37.75,
       "sourceUrl": [
         "https://data.sec.gov/api/xbrl/companyfacts/CIK0001551306.json",
@@ -1922,16 +1922,16 @@
         "eps_up8": 6.0,
         "ni_pos8": 8.0,
         "mom12_1": 0.4291,
-        "vol12": 0.6152,
-        "sma10": 0.3281,
-        "pct150": 0.255,
-        "pct200": 0.388
+        "vol12": 0.6137,
+        "sma10": 0.3511,
+        "pct150": 0.2618,
+        "pct200": 0.3917
       },
       "rank": 2,
       "grades": {
         "growth": "F",
         "value": "A-",
-        "momentum": "C+",
+        "momentum": "B-",
         "profitability": "F"
       },
       "gradeInputs": {
@@ -1942,32 +1942,32 @@
       },
       "metrics": {
         "revenueGrowthPct": 5.5,
-        "forwardPE": 15.55,
-        "peg": 1.02,
+        "forwardPE": 15.86,
+        "peg": 1.04,
         "epsGrowth3yPct": 11.83,
-        "evSales": 1.88,
+        "evSales": 1.92,
         "grossMarginPct": 24.875,
         "operatingMarginPct": 9.972,
         "netMarginPct": 6.799,
         "fcfMarginPct": 13.419,
-        "chg3mPct": 33.13,
-        "chg6mPct": 41.95,
-        "chg1yPct": 39.98,
-        "relStrength1yPct": 37.64,
-        "priceAsOf": "2026-12-11"
+        "chg3mPct": 36.9,
+        "chg6mPct": 42.41,
+        "chg1yPct": 41.97,
+        "relStrength1yPct": 34.44,
+        "priceAsOf": "2026-12-18"
       }
     },
     {
       "company": "Manhattan Associates Inc.",
       "ticker": "MANH",
       "sector": "Technology – Computer Software: Prepackaged Software",
-      "price": 244.01,
-      "priceDate": "2026-12-11",
-      "marketCap": "$14.2B",
-      "forwardPE": 40.66,
+      "price": 241.75,
+      "priceDate": "2026-12-18",
+      "marketCap": "$14.0B",
+      "forwardPE": 40.26,
       "peg": "n/a",
       "revenueGrowth": "+8.4% YoY (TTM; latest quarter +11.0%)",
-      "score": 82,
+      "score": 81,
       "paperRank": 15,
       "alsoIn": [],
       "checklist": [
@@ -1981,13 +1981,13 @@
           "key": "r1",
           "label": "Price above its 10-month average",
           "met": true,
-          "detail": "+27.4% vs 10-month average (month-end closes)"
+          "detail": "+26.4% vs 10-month average (month-end closes)"
         },
         {
           "key": "r2",
           "label": "12-month volatility below the 80th percentile",
           "met": true,
-          "detail": "annualised volatility 54% (cut-off 62%)"
+          "detail": "annualised volatility 54% (cut-off 63%)"
         },
         {
           "key": "r3",
@@ -2017,7 +2017,7 @@
         },
         {
           "label": "vs 10-mo avg",
-          "value": "+27%"
+          "value": "+26%"
         },
         {
           "label": "FCF / assets",
@@ -2025,17 +2025,17 @@
         }
       ],
       "drivers": [
-        "Score 82/100 → #11 of 144 passers (863 stocks screened)",
+        "Score 81/100 → #10 of 147 passers (870 stocks screened)",
         "Ranked by the average of 12-1 momentum (percentile) and cash quality (percentile).",
         "Cash quality 82th percentile: cash op. profit/assets 51.4%, FCF/assets 50.0%, accruals -23.4%, EPS up YoY in 3 of 8 quarters",
-        "Fundamentals through the quarter ending 2026-09-30 (SEC filings public by 2026-12-11)"
+        "Fundamentals through the quarter ending 2026-09-30 (SEC filings public by 2026-12-18)"
       ],
       "risks": [
         "Volatile: 54% annualised",
         "Paper test: rules were chosen on 2012–26 data; a live record is needed before trusting them"
       ],
       "analystRating": "Buy (12 analysts)",
-      "priceTarget": 284.36,
+      "priceTarget": 284.45,
       "sourceUrl": [
         "https://data.sec.gov/api/xbrl/companyfacts/CIK0001056696.json",
         "https://stockanalysis.com/stocks/manh/statistics/"
@@ -2053,16 +2053,16 @@
         "eps_up8": 3.0,
         "ni_pos8": 8.0,
         "mom12_1": 0.4359,
-        "vol12": 0.539,
-        "sma10": 0.2743,
-        "pct150": 0.2463,
-        "pct200": 0.3467
+        "vol12": 0.5401,
+        "sma10": 0.264,
+        "pct150": 0.2131,
+        "pct200": 0.3171
       },
       "rank": 3,
       "grades": {
         "growth": "D-",
         "value": "F",
-        "momentum": "C",
+        "momentum": "D",
         "profitability": "C+"
       },
       "gradeInputs": {
@@ -2073,32 +2073,32 @@
       },
       "metrics": {
         "revenueGrowthPct": 8.4,
-        "forwardPE": 40.66,
+        "forwardPE": 40.26,
         "peg": null,
         "epsGrowth3yPct": 10.7,
-        "evSales": 12.12,
+        "evSales": 12.01,
         "grossMarginPct": 55.927,
         "operatingMarginPct": 24.852,
         "netMarginPct": 18.411,
         "fcfMarginPct": 32.821,
-        "chg3mPct": 20.9,
-        "chg6mPct": 73.93,
-        "chg1yPct": 40.89,
-        "relStrength1yPct": 38.55,
-        "priceAsOf": "2026-12-11"
+        "chg3mPct": 14.32,
+        "chg6mPct": 82.76,
+        "chg1yPct": 36.5,
+        "relStrength1yPct": 28.97,
+        "priceAsOf": "2026-12-18"
       }
     },
     {
       "company": "Abercrombie & Fitch Company",
       "ticker": "ANF",
       "sector": "Consumer Discretionary – Clothing/Shoe/Accessory Stores",
-      "price": 178.66,
-      "priceDate": "2026-12-11",
+      "price": 178.99,
+      "priceDate": "2026-12-18",
       "marketCap": "$7.5B",
-      "forwardPE": 13.78,
+      "forwardPE": 13.8,
       "peg": "n/a",
       "revenueGrowth": "+5.9% YoY (TTM; latest quarter +11.2%)",
-      "score": 82,
+      "score": 81,
       "paperRank": 16,
       "alsoIn": [],
       "checklist": [
@@ -2112,13 +2112,13 @@
           "key": "r1",
           "label": "Price above its 10-month average",
           "met": true,
-          "detail": "+42.9% vs 10-month average (month-end closes)"
+          "detail": "+43.1% vs 10-month average (month-end closes)"
         },
         {
           "key": "r2",
           "label": "12-month volatility below the 80th percentile",
           "met": true,
-          "detail": "annualised volatility 62% (cut-off 62%)"
+          "detail": "annualised volatility 62% (cut-off 63%)"
         },
         {
           "key": "r3",
@@ -2156,17 +2156,17 @@
         }
       ],
       "drivers": [
-        "Score 82/100 → #12 of 144 passers (863 stocks screened)",
+        "Score 81/100 → #12 of 147 passers (870 stocks screened)",
         "Ranked by the average of 12-1 momentum (percentile) and cash quality (percentile).",
         "Cash quality 79th percentile: cash op. profit/assets 24.2%, FCF/assets 17.3%, accruals -8.2%, EPS up YoY in 5 of 8 quarters",
-        "Fundamentals through the quarter ending 2026-10-31 (SEC filings public by 2026-12-11)"
+        "Fundamentals through the quarter ending 2026-10-31 (SEC filings public by 2026-12-18)"
       ],
       "risks": [
         "Volatile: 62% annualised",
         "Paper test: rules were chosen on 2012–26 data; a live record is needed before trusting them"
       ],
       "analystRating": "Buy (15 analysts)",
-      "priceTarget": 189.64,
+      "priceTarget": 190.36,
       "sourceUrl": [
         "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018840.json",
         "https://stockanalysis.com/stocks/anf/statistics/"
@@ -2184,16 +2184,16 @@
         "eps_up8": 5.0,
         "ni_pos8": 8.0,
         "mom12_1": 0.4787,
-        "vol12": 0.6155,
-        "sma10": 0.4287,
-        "pct150": 0.4564,
-        "pct200": 0.5619
+        "vol12": 0.6153,
+        "sma10": 0.431,
+        "pct150": 0.4175,
+        "pct200": 0.5365
       },
       "rank": 4,
       "grades": {
         "growth": "C",
         "value": "A",
-        "momentum": "A-",
+        "momentum": "B",
         "profitability": "D-"
       },
       "gradeInputs": {
@@ -2204,33 +2204,165 @@
       },
       "metrics": {
         "revenueGrowthPct": 5.9,
-        "forwardPE": 13.78,
+        "forwardPE": 13.8,
         "peg": null,
-        "epsGrowth3yPct": 15.3,
+        "epsGrowth3yPct": 15.19,
         "evSales": 1.46,
         "grossMarginPct": 64.297,
         "operatingMarginPct": 14.93,
         "netMarginPct": 10.707,
         "fcfMarginPct": 11.52,
-        "chg3mPct": 23.02,
-        "chg6mPct": 97.15,
-        "chg1yPct": 62.23,
-        "relStrength1yPct": 59.89,
-        "priceAsOf": "2026-12-11"
+        "chg3mPct": 31.84,
+        "chg6mPct": 105.17,
+        "chg1yPct": 50.82,
+        "relStrength1yPct": 43.29,
+        "priceAsOf": "2026-12-18"
+      }
+    },
+    {
+      "company": "Eton Pharmaceuticals Inc.",
+      "ticker": "ETON",
+      "sector": "Health Care – Biotechnology: Pharmaceutical Preparations",
+      "price": 74.02,
+      "priceDate": "2026-12-18",
+      "marketCap": "$2.1B",
+      "forwardPE": 29.43,
+      "peg": "n/a",
+      "revenueGrowth": "+100.6% YoY (TTM; latest quarter +157.9%)",
+      "score": 80,
+      "paperRank": 17,
+      "alsoIn": [],
+      "checklist": [
+        {
+          "key": "r0",
+          "label": "Cash quality in the top 40%",
+          "met": true,
+          "detail": "cash-quality percentile 61"
+        },
+        {
+          "key": "r1",
+          "label": "Price above its 10-month average",
+          "met": true,
+          "detail": "+59.1% vs 10-month average (month-end closes)"
+        },
+        {
+          "key": "r2",
+          "label": "12-month volatility below the 80th percentile",
+          "met": true,
+          "detail": "annualised volatility 63% (cut-off 63%)"
+        },
+        {
+          "key": "r3",
+          "label": "Cash-based operating profit above zero",
+          "met": true,
+          "detail": "operating cash flow / assets 29.3%"
+        },
+        {
+          "key": "r4",
+          "label": "Not a commodity producer",
+          "met": true,
+          "detail": "Biotechnology: Pharmaceutical Preparations"
+        }
+      ],
+      "keyFigures": [
+        {
+          "label": "Cash quality",
+          "value": "61th pct"
+        },
+        {
+          "label": "12-1 momentum",
+          "value": "+285%"
+        },
+        {
+          "label": "Volatility (12m)",
+          "value": "63%"
+        },
+        {
+          "label": "vs 10-mo avg",
+          "value": "+59%"
+        },
+        {
+          "label": "FCF / assets",
+          "value": "29%"
+        }
+      ],
+      "drivers": [
+        "Score 80/100 → #14 of 147 passers (870 stocks screened)",
+        "Ranked by the average of 12-1 momentum (percentile) and cash quality (percentile).",
+        "Cash quality 61th percentile: cash op. profit/assets 29.3%, FCF/assets 29.2%, accruals +8.8%, EPS up YoY in 6 of 8 quarters",
+        "Fundamentals through the quarter ending 2026-09-30 (SEC filings public by 2026-12-18)"
+      ],
+      "risks": [
+        "Up 285% over the 12 months to last month: momentum names can reverse hard (Jul–Nov 2026 quality/momentum lists fell 15–33%)",
+        "Volatile: 63% annualised",
+        "Paper test: rules were chosen on 2012–26 data; a live record is needed before trusting them"
+      ],
+      "analystRating": "Strong Buy (4 analysts)",
+      "priceTarget": 80.75,
+      "sourceUrl": [
+        "https://data.sec.gov/api/xbrl/companyfacts/CIK0001710340.json",
+        "https://stockanalysis.com/stocks/eton/statistics/"
+      ],
+      "paperMetrics": {
+        "rev_g": 1.0061,
+        "rev_gq": 1.5791,
+        "gm_chg": 0.1779,
+        "sue": 2.8073,
+        "cbop": 0.293,
+        "oprd": 0.3866,
+        "fcf_a": 0.292,
+        "accruals": 0.088,
+        "sh_g12": 0.0755,
+        "eps_up8": 6.0,
+        "ni_pos8": 4.0,
+        "mom12_1": 2.8516,
+        "vol12": 0.6287,
+        "sma10": 0.5914,
+        "pct150": 0.4785,
+        "pct200": 0.6946
+      },
+      "rank": 5,
+      "metrics": {
+        "revenueGrowthPct": 100.6,
+        "forwardPE": 29.43,
+        "peg": null,
+        "epsGrowth3yPct": 132.18,
+        "evSales": 14.91,
+        "grossMarginPct": 71.203,
+        "operatingMarginPct": 31.303,
+        "netMarginPct": 35.349,
+        "fcfMarginPct": 27.093,
+        "chg3mPct": 33.37,
+        "chg6mPct": 127.89,
+        "chg1yPct": 362.05,
+        "relStrength1yPct": 354.52,
+        "priceAsOf": "2026-12-18"
+      },
+      "grades": {
+        "growth": "A+",
+        "value": "F",
+        "momentum": "A",
+        "profitability": "B+"
+      },
+      "gradeInputs": {
+        "growth": "2/2",
+        "value": "2/3",
+        "momentum": "3/3",
+        "profitability": "4/4"
       }
     },
     {
       "company": "Match Group Inc.",
       "ticker": "MTCH",
       "sector": "Technology – Computer Software: Programming Data Processing",
-      "price": 43.48,
-      "priceDate": "2026-12-11",
-      "marketCap": "$9.9B",
-      "forwardPE": 15.12,
-      "peg": 0.92,
+      "price": 42.43,
+      "priceDate": "2026-12-18",
+      "marketCap": "$9.7B",
+      "forwardPE": 14.76,
+      "peg": 0.9,
       "revenueGrowth": "+0.5% YoY (TTM; latest quarter -2.5%)",
-      "score": 80,
-      "paperRank": 17,
+      "score": 79,
+      "paperRank": 18,
       "alsoIn": [],
       "checklist": [
         {
@@ -2243,13 +2375,13 @@
           "key": "r1",
           "label": "Price above its 10-month average",
           "met": true,
-          "detail": "+12.3% vs 10-month average (month-end closes)"
+          "detail": "+9.9% vs 10-month average (month-end closes)"
         },
         {
           "key": "r2",
           "label": "12-month volatility below the 80th percentile",
           "met": true,
-          "detail": "annualised volatility 24% (cut-off 62%)"
+          "detail": "annualised volatility 24% (cut-off 63%)"
         },
         {
           "key": "r3",
@@ -2279,7 +2411,7 @@
         },
         {
           "label": "vs 10-mo avg",
-          "value": "+12%"
+          "value": "+10%"
         },
         {
           "label": "FCF / assets",
@@ -2287,10 +2419,10 @@
         }
       ],
       "drivers": [
-        "Score 80/100 → #15 of 144 passers (863 stocks screened)",
+        "Score 79/100 → #16 of 147 passers (870 stocks screened)",
         "Ranked by the average of 12-1 momentum (percentile) and cash quality (percentile).",
         "Cash quality 86th percentile: cash op. profit/assets 27.7%, FCF/assets 26.1%, accruals -11.2%, EPS up YoY in 6 of 8 quarters",
-        "Fundamentals through the quarter ending 2026-09-30 (SEC filings public by 2026-12-11)"
+        "Fundamentals through the quarter ending 2026-09-30 (SEC filings public by 2026-12-18)"
       ],
       "risks": [
         "Latest quarter revenue -2.5% YoY",
@@ -2315,15 +2447,15 @@
         "eps_up8": 6.0,
         "ni_pos8": 8.0,
         "mom12_1": 0.334,
-        "vol12": 0.2392,
-        "sma10": 0.1227,
-        "pct150": 0.1033,
-        "pct200": 0.1523
+        "vol12": 0.2401,
+        "sma10": 0.0985,
+        "pct150": 0.0706,
+        "pct200": 0.1161
       },
-      "rank": 5,
+      "rank": 6,
       "grades": {
         "growth": "F",
-        "value": "B",
+        "value": "B+",
         "momentum": "F",
         "profitability": "A-"
       },
@@ -2335,33 +2467,33 @@
       },
       "metrics": {
         "revenueGrowthPct": 0.5,
-        "forwardPE": 15.12,
-        "peg": 0.92,
+        "forwardPE": 14.76,
+        "peg": 0.9,
         "epsGrowth3yPct": 11.9,
-        "evSales": 3.68,
+        "evSales": 3.61,
         "grossMarginPct": 75.869,
         "operatingMarginPct": 31.059,
         "netMarginPct": 20.692,
         "fcfMarginPct": 32.694,
-        "chg3mPct": 2.57,
-        "chg6mPct": 25.77,
-        "chg1yPct": 31.04,
-        "relStrength1yPct": 28.7,
-        "priceAsOf": "2026-12-11"
+        "chg3mPct": -1.78,
+        "chg6mPct": 19.69,
+        "chg1yPct": 30.11,
+        "relStrength1yPct": 22.58,
+        "priceAsOf": "2026-12-18"
       }
     },
     {
       "company": "Interparfums Inc.",
       "ticker": "IPAR",
       "sector": "Consumer Discretionary – Package Goods/Cosmetics",
-      "price": 137.31,
-      "priceDate": "2026-12-11",
-      "marketCap": "$4.4B",
-      "forwardPE": 27.29,
+      "price": 130.95,
+      "priceDate": "2026-12-18",
+      "marketCap": "$4.2B",
+      "forwardPE": 26.02,
       "peg": "n/a",
       "revenueGrowth": "+2.6% YoY (TTM; latest quarter -0.0%)",
       "score": 78,
-      "paperRank": 18,
+      "paperRank": 19,
       "alsoIn": [],
       "checklist": [
         {
@@ -2374,13 +2506,13 @@
           "key": "r1",
           "label": "Price above its 10-month average",
           "met": true,
-          "detail": "+21.8% vs 10-month average (month-end closes)"
+          "detail": "+17.4% vs 10-month average (month-end closes)"
         },
         {
           "key": "r2",
           "label": "12-month volatility below the 80th percentile",
           "met": true,
-          "detail": "annualised volatility 34% (cut-off 62%)"
+          "detail": "annualised volatility 35% (cut-off 63%)"
         },
         {
           "key": "r3",
@@ -2406,11 +2538,11 @@
         },
         {
           "label": "Volatility (12m)",
-          "value": "34%"
+          "value": "35%"
         },
         {
           "label": "vs 10-mo avg",
-          "value": "+22%"
+          "value": "+17%"
         },
         {
           "label": "FCF / assets",
@@ -2418,10 +2550,10 @@
         }
       ],
       "drivers": [
-        "Score 78/100 → #17 of 144 passers (863 stocks screened)",
+        "Score 78/100 → #18 of 147 passers (870 stocks screened)",
         "Ranked by the average of 12-1 momentum (percentile) and cash quality (percentile).",
         "Cash quality 65th percentile: cash op. profit/assets 15.8%, FCF/assets 15.5%, accruals -5.0%, EPS up YoY in 6 of 8 quarters",
-        "Fundamentals through the quarter ending 2026-09-30 (SEC filings public by 2026-12-11)"
+        "Fundamentals through the quarter ending 2026-09-30 (SEC filings public by 2026-12-18)"
       ],
       "risks": [
         "Latest quarter revenue -0.0% YoY",
@@ -2446,16 +2578,16 @@
         "eps_up8": 6.0,
         "ni_pos8": 8.0,
         "mom12_1": 0.6799,
-        "vol12": 0.3364,
-        "sma10": 0.2179,
-        "pct150": 0.1942,
-        "pct200": 0.2595
+        "vol12": 0.3465,
+        "sma10": 0.1741,
+        "pct150": 0.1307,
+        "pct200": 0.1978
       },
-      "rank": 6,
+      "rank": 7,
       "grades": {
         "growth": "F",
-        "value": "D+",
-        "momentum": "B",
+        "value": "C",
+        "momentum": "C-",
         "profitability": "D+"
       },
       "gradeInputs": {
@@ -2466,33 +2598,33 @@
       },
       "metrics": {
         "revenueGrowthPct": 2.6,
-        "forwardPE": 27.29,
+        "forwardPE": 26.02,
         "peg": null,
         "epsGrowth3yPct": 3.97,
-        "evSales": 2.91,
+        "evSales": 2.77,
         "grossMarginPct": 58.79,
         "operatingMarginPct": 16.826,
         "netMarginPct": 11.331,
         "fcfMarginPct": 16.21,
-        "chg3mPct": 22.59,
-        "chg6mPct": 37.1,
-        "chg1yPct": 65.81,
-        "relStrength1yPct": 63.47,
-        "priceAsOf": "2026-12-11"
+        "chg3mPct": 16.39,
+        "chg6mPct": 32.15,
+        "chg1yPct": 56.36,
+        "relStrength1yPct": 48.83,
+        "priceAsOf": "2026-12-18"
       }
     },
     {
       "company": "Guardian Pharmacy Services Inc.",
       "ticker": "GRDN",
       "sector": "Consumer Staples – Retail-Drug Stores and Proprietary Stores",
-      "price": 52.67,
-      "priceDate": "2026-12-11",
+      "price": 52.23,
+      "priceDate": "2026-12-18",
       "marketCap": "$3.3B",
-      "forwardPE": 35.87,
-      "peg": 1.9,
+      "forwardPE": 35.57,
+      "peg": 1.88,
       "revenueGrowth": "+4.9% YoY (TTM; latest quarter -1.7%)",
-      "score": 78,
-      "paperRank": 19,
+      "score": 77,
+      "paperRank": 20,
       "alsoIn": [],
       "checklist": [
         {
@@ -2505,13 +2637,13 @@
           "key": "r1",
           "label": "Price above its 10-month average",
           "met": true,
-          "detail": "+26.0% vs 10-month average (month-end closes)"
+          "detail": "+25.1% vs 10-month average (month-end closes)"
         },
         {
           "key": "r2",
           "label": "12-month volatility below the 80th percentile",
           "met": true,
-          "detail": "annualised volatility 33% (cut-off 62%)"
+          "detail": "annualised volatility 33% (cut-off 63%)"
         },
         {
           "key": "r3",
@@ -2541,7 +2673,7 @@
         },
         {
           "label": "vs 10-mo avg",
-          "value": "+26%"
+          "value": "+25%"
         },
         {
           "label": "FCF / assets",
@@ -2549,17 +2681,17 @@
         }
       ],
       "drivers": [
-        "Score 78/100 → #19 of 144 passers (863 stocks screened)",
+        "Score 77/100 → #20 of 147 passers (870 stocks screened)",
         "Ranked by the average of 12-1 momentum (percentile) and cash quality (percentile).",
         "Cash quality 62th percentile: cash op. profit/assets 25.9%, FCF/assets 25.9%, accruals -8.9%, EPS up YoY in 1 of 8 quarters",
-        "Fundamentals through the quarter ending 2026-09-30 (SEC filings public by 2026-12-11)"
+        "Fundamentals through the quarter ending 2026-09-30 (SEC filings public by 2026-12-18)"
       ],
       "risks": [
         "Latest quarter revenue -1.7% YoY",
         "Paper test: rules were chosen on 2012–26 data; a live record is needed before trusting them"
       ],
       "analystRating": "Strong Buy (7 analysts)",
-      "priceTarget": 53.43,
+      "priceTarget": 53.86,
       "sourceUrl": [
         "https://data.sec.gov/api/xbrl/companyfacts/CIK0001802255.json",
         "https://stockanalysis.com/stocks/grdn/statistics/"
@@ -2577,12 +2709,12 @@
         "eps_up8": 1.0,
         "ni_pos8": 8.0,
         "mom12_1": 0.7245,
-        "vol12": 0.3255,
-        "sma10": 0.26,
-        "pct150": 0.2531,
-        "pct200": 0.2981
+        "vol12": 0.3267,
+        "sma10": 0.2508,
+        "pct150": 0.2271,
+        "pct200": 0.2733
       },
-      "rank": 7,
+      "rank": 8,
       "grades": {
         "growth": "C-",
         "value": "D",
@@ -2597,33 +2729,33 @@
       },
       "metrics": {
         "revenueGrowthPct": 4.9,
-        "forwardPE": 35.87,
-        "peg": 1.9,
+        "forwardPE": 35.57,
+        "peg": 1.88,
         "epsGrowth3yPct": 16.07,
-        "evSales": 2.24,
+        "evSales": 2.22,
         "grossMarginPct": 22.448,
         "operatingMarginPct": 6.472,
         "netMarginPct": 5.132,
         "fcfMarginPct": 6.6,
-        "chg3mPct": 20.69,
-        "chg6mPct": 22.26,
-        "chg1yPct": 68.98,
-        "relStrength1yPct": 66.64,
-        "priceAsOf": "2026-12-11"
+        "chg3mPct": 16.09,
+        "chg6mPct": 23.15,
+        "chg1yPct": 67.67,
+        "relStrength1yPct": 60.14,
+        "priceAsOf": "2026-12-18"
       }
     },
     {
       "company": "Cheniere Energy Inc.",
       "ticker": "LNG",
       "sector": "Utilities – Oil/Gas Transmission",
-      "price": 309.21,
-      "priceDate": "2026-12-11",
-      "marketCap": "$63.1B",
-      "forwardPE": 12.73,
+      "price": 306.63,
+      "priceDate": "2026-12-18",
+      "marketCap": "$62.6B",
+      "forwardPE": 12.63,
       "peg": "n/a",
       "revenueGrowth": "+22.5% YoY (TTM; latest quarter +39.0%)",
       "score": 77,
-      "paperRank": 20,
+      "paperRank": 21,
       "alsoIn": [],
       "checklist": [
         {
@@ -2636,13 +2768,13 @@
           "key": "r1",
           "label": "Price above its 10-month average",
           "met": true,
-          "detail": "+10.9% vs 10-month average (month-end closes)"
+          "detail": "+10.1% vs 10-month average (month-end closes)"
         },
         {
           "key": "r2",
           "label": "12-month volatility below the 80th percentile",
           "met": true,
-          "detail": "annualised volatility 41% (cut-off 62%)"
+          "detail": "annualised volatility 42% (cut-off 63%)"
         },
         {
           "key": "r3",
@@ -2668,11 +2800,11 @@
         },
         {
           "label": "Volatility (12m)",
-          "value": "41%"
+          "value": "42%"
         },
         {
           "label": "vs 10-mo avg",
-          "value": "+11%"
+          "value": "+10%"
         },
         {
           "label": "FCF / assets",
@@ -2680,16 +2812,16 @@
         }
       ],
       "drivers": [
-        "Score 77/100 → #20 of 144 passers (863 stocks screened)",
+        "Score 77/100 → #21 of 147 passers (870 stocks screened)",
         "Ranked by the average of 12-1 momentum (percentile) and cash quality (percentile).",
         "Cash quality 65th percentile: cash op. profit/assets 15.3%, FCF/assets 8.1%, accruals -8.8%, EPS up YoY in 5 of 8 quarters",
-        "Fundamentals through the quarter ending 2026-09-30 (SEC filings public by 2026-12-11)"
+        "Fundamentals through the quarter ending 2026-09-30 (SEC filings public by 2026-12-18)"
       ],
       "risks": [
         "Paper test: rules were chosen on 2012–26 data; a live record is needed before trusting them"
       ],
       "analystRating": "Buy (22 analysts)",
-      "priceTarget": 342.8,
+      "priceTarget": 344.65,
       "sourceUrl": [
         "https://data.sec.gov/api/xbrl/companyfacts/CIK0000003570.json",
         "https://stockanalysis.com/stocks/lng/statistics/"
@@ -2707,16 +2839,16 @@
         "eps_up8": 5.0,
         "ni_pos8": 7.0,
         "mom12_1": 0.6158,
-        "vol12": 0.415,
-        "sma10": 0.1088,
-        "pct150": 0.1424,
-        "pct200": 0.1505
+        "vol12": 0.4162,
+        "sma10": 0.1006,
+        "pct150": 0.1237,
+        "pct200": 0.1344
       },
-      "rank": 8,
+      "rank": 9,
       "grades": {
         "growth": "B",
         "value": "B",
-        "momentum": "D",
+        "momentum": "C",
         "profitability": "C-"
       },
       "gradeInputs": {
@@ -2727,33 +2859,33 @@
       },
       "metrics": {
         "revenueGrowthPct": 22.5,
-        "forwardPE": 12.73,
+        "forwardPE": 12.63,
         "peg": null,
-        "epsGrowth3yPct": 29.4,
-        "evSales": 3.93,
+        "epsGrowth3yPct": 28.53,
+        "evSales": 3.91,
         "grossMarginPct": 34.893,
         "operatingMarginPct": 28.542,
         "netMarginPct": 13.4,
         "fcfMarginPct": 16.703,
-        "chg3mPct": 11.09,
-        "chg6mPct": 28.76,
-        "chg1yPct": 61.38,
-        "relStrength1yPct": 59.04,
-        "priceAsOf": "2026-12-11"
+        "chg3mPct": 14.27,
+        "chg6mPct": 35.06,
+        "chg1yPct": 61.51,
+        "relStrength1yPct": 53.98,
+        "priceAsOf": "2026-12-18"
       }
     },
     {
       "company": "Travere Therapeutics Inc.",
       "ticker": "TVTX",
       "sector": "Health Care – Biotechnology: Pharmaceutical Preparations",
-      "price": 55.47,
-      "priceDate": "2026-12-11",
-      "marketCap": "$5.3B",
-      "forwardPE": 11.79,
+      "price": 59.23,
+      "priceDate": "2026-12-18",
+      "marketCap": "$5.7B",
+      "forwardPE": 12.58,
       "peg": "n/a",
       "revenueGrowth": "+49.4% YoY (TTM; latest quarter +36.2%)",
       "score": 77,
-      "paperRank": 21,
+      "paperRank": 22,
       "alsoIn": [],
       "checklist": [
         {
@@ -2766,13 +2898,13 @@
           "key": "r1",
           "label": "Price above its 10-month average",
           "met": true,
-          "detail": "+6.9% vs 10-month average (month-end closes)"
+          "detail": "+13.4% vs 10-month average (month-end closes)"
         },
         {
           "key": "r2",
           "label": "12-month volatility below the 80th percentile",
           "met": true,
-          "detail": "annualised volatility 60% (cut-off 62%)"
+          "detail": "annualised volatility 59% (cut-off 63%)"
         },
         {
           "key": "r3",
@@ -2798,11 +2930,11 @@
         },
         {
           "label": "Volatility (12m)",
-          "value": "60%"
+          "value": "59%"
         },
         {
           "label": "vs 10-mo avg",
-          "value": "+7%"
+          "value": "+13%"
         },
         {
           "label": "FCF / assets",
@@ -2810,17 +2942,17 @@
         }
       ],
       "drivers": [
-        "Score 77/100 → #21 of 144 passers (863 stocks screened)",
+        "Score 77/100 → #22 of 147 passers (870 stocks screened)",
         "Ranked by the average of 12-1 momentum (percentile) and cash quality (percentile).",
         "Cash quality 71th percentile: cash op. profit/assets 25.5%, FCF/assets 25.5%, accruals -43.0%, EPS up YoY in 6 of 8 quarters",
-        "Fundamentals through the quarter ending 2026-09-30 (SEC filings public by 2026-12-11)"
+        "Fundamentals through the quarter ending 2026-09-30 (SEC filings public by 2026-12-18)"
       ],
       "risks": [
-        "Volatile: 60% annualised",
+        "Volatile: 59% annualised",
         "Paper test: rules were chosen on 2012–26 data; a live record is needed before trusting them"
       ],
       "analystRating": "Strong Buy (15 analysts)",
-      "priceTarget": 73.43,
+      "priceTarget": 73.64,
       "sourceUrl": [
         "https://data.sec.gov/api/xbrl/companyfacts/CIK0001438533.json",
         "https://stockanalysis.com/stocks/tvtx/statistics/"
@@ -2838,15 +2970,15 @@
         "eps_up8": 6.0,
         "ni_pos8": 2.0,
         "mom12_1": 0.4658,
-        "vol12": 0.595,
-        "sma10": 0.0693,
-        "pct150": 0.0029,
-        "pct200": 0.1116
+        "vol12": 0.5922,
+        "sma10": 0.1336,
+        "pct150": 0.0608,
+        "pct200": 0.169
       },
-      "rank": 9,
+      "rank": 10,
       "grades": {
-        "growth": "A+",
-        "value": "C",
+        "growth": "A",
+        "value": "C-",
         "momentum": "F",
         "profitability": "F"
       },
@@ -2858,160 +2990,30 @@
       },
       "metrics": {
         "revenueGrowthPct": 49.4,
-        "forwardPE": 11.79,
+        "forwardPE": 12.58,
         "peg": null,
         "epsGrowth3yPct": 104.81,
-        "evSales": 8.4,
+        "evSales": 8.95,
         "grossMarginPct": 61.066,
         "operatingMarginPct": -3.13,
         "netMarginPct": -18.664,
         "fcfMarginPct": 27.182,
-        "chg3mPct": -16.17,
-        "chg6mPct": 13.41,
-        "chg1yPct": 58.44,
-        "relStrength1yPct": 56.1,
-        "priceAsOf": "2026-12-11"
-      }
-    },
-    {
-      "company": "Masco Corporation",
-      "ticker": "MAS",
-      "sector": "Industrials – Industrial Specialties",
-      "price": 83.09,
-      "priceDate": "2026-12-11",
-      "marketCap": "$16.0B",
-      "forwardPE": 18.13,
-      "peg": 1.92,
-      "revenueGrowth": "+0.9% YoY (TTM; latest quarter +2.6%)",
-      "score": 77,
-      "paperRank": 22,
-      "alsoIn": [],
-      "checklist": [
-        {
-          "key": "r0",
-          "label": "Cash quality in the top 40%",
-          "met": true,
-          "detail": "cash-quality percentile 77"
-        },
-        {
-          "key": "r1",
-          "label": "Price above its 10-month average",
-          "met": true,
-          "detail": "+12.2% vs 10-month average (month-end closes)"
-        },
-        {
-          "key": "r2",
-          "label": "12-month volatility below the 80th percentile",
-          "met": true,
-          "detail": "annualised volatility 40% (cut-off 62%)"
-        },
-        {
-          "key": "r3",
-          "label": "Cash-based operating profit above zero",
-          "met": true,
-          "detail": "operating cash flow / assets 22.7%"
-        },
-        {
-          "key": "r4",
-          "label": "Not a commodity producer",
-          "met": true,
-          "detail": "Industrial Specialties"
-        }
-      ],
-      "keyFigures": [
-        {
-          "label": "Cash quality",
-          "value": "77th pct"
-        },
-        {
-          "label": "12-1 momentum",
-          "value": "+38%"
-        },
-        {
-          "label": "Volatility (12m)",
-          "value": "40%"
-        },
-        {
-          "label": "vs 10-mo avg",
-          "value": "+12%"
-        },
-        {
-          "label": "FCF / assets",
-          "value": "20%"
-        }
-      ],
-      "drivers": [
-        "Score 77/100 → #23 of 144 passers (863 stocks screened)",
-        "Ranked by the average of 12-1 momentum (percentile) and cash quality (percentile).",
-        "Cash quality 77th percentile: cash op. profit/assets 22.7%, FCF/assets 19.6%, accruals -5.3%, EPS up YoY in 5 of 8 quarters",
-        "Fundamentals through the quarter ending 2026-09-30 (SEC filings public by 2026-12-11)"
-      ],
-      "risks": [
-        "Paper test: rules were chosen on 2012–26 data; a live record is needed before trusting them"
-      ],
-      "analystRating": "Hold (22 analysts)",
-      "priceTarget": 83.0,
-      "sourceUrl": [
-        "https://data.sec.gov/api/xbrl/companyfacts/CIK0000062996.json",
-        "https://stockanalysis.com/stocks/mas/statistics/"
-      ],
-      "paperMetrics": {
-        "rev_g": 0.0095,
-        "rev_gq": 0.0256,
-        "gm_chg": 0.0191,
-        "sue": 1.8043,
-        "cbop": 0.2265,
-        "oprd": 0.2575,
-        "fcf_a": 0.1959,
-        "accruals": -0.0526,
-        "sh_g12": -0.0719,
-        "eps_up8": 5.0,
-        "ni_pos8": 8.0,
-        "mom12_1": 0.3849,
-        "vol12": 0.4039,
-        "sma10": 0.1219,
-        "pct150": 0.1099,
-        "pct200": 0.1498
-      },
-      "rank": 10,
-      "grades": {
-        "growth": "F",
-        "value": "C",
-        "momentum": "F",
-        "profitability": "D"
-      },
-      "gradeInputs": {
-        "growth": "2/2",
-        "value": "3/3",
-        "momentum": "3/3",
-        "profitability": "4/4"
-      },
-      "metrics": {
-        "revenueGrowthPct": 0.9,
-        "forwardPE": 18.13,
-        "peg": 1.92,
-        "epsGrowth3yPct": 9.57,
-        "evSales": 2.46,
-        "grossMarginPct": 36.607,
-        "operatingMarginPct": 16.941,
-        "netMarginPct": 12.076,
-        "fcfMarginPct": 13.602,
-        "chg3mPct": 21.26,
-        "chg6mPct": 12.66,
-        "chg1yPct": 28.44,
-        "relStrength1yPct": 26.1,
-        "priceAsOf": "2026-12-11"
+        "chg3mPct": -5.62,
+        "chg6mPct": 7.4,
+        "chg1yPct": 71.73,
+        "relStrength1yPct": 64.2,
+        "priceAsOf": "2026-12-18"
       }
     },
     {
       "company": "Gilead Sciences Inc.",
       "ticker": "GILD",
       "sector": "Health Care – Biotechnology: Biological Products (No Diagnostic Substances)",
-      "price": 166.23,
-      "priceDate": "2026-12-11",
-      "marketCap": "$206.2B",
-      "forwardPE": 19.99,
-      "peg": 2.75,
+      "price": 156.56,
+      "priceDate": "2026-12-18",
+      "marketCap": "$194.2B",
+      "forwardPE": 18.89,
+      "peg": 2.6,
       "revenueGrowth": "+6.5% YoY (TTM; latest quarter +6.8%)",
       "score": 77,
       "paperRank": 23,
@@ -3027,13 +3029,13 @@
           "key": "r1",
           "label": "Price above its 10-month average",
           "met": true,
-          "detail": "+13.7% vs 10-month average (month-end closes)"
+          "detail": "+8.3% vs 10-month average (month-end closes)"
         },
         {
           "key": "r2",
           "label": "12-month volatility below the 80th percentile",
           "met": true,
-          "detail": "annualised volatility 27% (cut-off 62%)"
+          "detail": "annualised volatility 29% (cut-off 63%)"
         },
         {
           "key": "r3",
@@ -3059,11 +3061,11 @@
         },
         {
           "label": "Volatility (12m)",
-          "value": "27%"
+          "value": "29%"
         },
         {
           "label": "vs 10-mo avg",
-          "value": "+14%"
+          "value": "+8%"
         },
         {
           "label": "FCF / assets",
@@ -3071,16 +3073,16 @@
         }
       ],
       "drivers": [
-        "Score 77/100 → #24 of 144 passers (863 stocks screened)",
+        "Score 77/100 → #24 of 147 passers (870 stocks screened)",
         "Ranked by the average of 12-1 momentum (percentile) and cash quality (percentile).",
         "Cash quality 71th percentile: cash op. profit/assets 26.3%, FCF/assets 25.1%, accruals -33.4%, EPS up YoY in 6 of 8 quarters",
-        "Fundamentals through the quarter ending 2026-09-30 (SEC filings public by 2026-12-11)"
+        "Fundamentals through the quarter ending 2026-09-30 (SEC filings public by 2026-12-18)"
       ],
       "risks": [
         "Paper test: rules were chosen on 2012–26 data; a live record is needed before trusting them"
       ],
       "analystRating": "Buy (29 analysts)",
-      "priceTarget": 177.27,
+      "priceTarget": 178.23,
       "sourceUrl": [
         "https://data.sec.gov/api/xbrl/companyfacts/CIK0000882095.json",
         "https://stockanalysis.com/stocks/gild/statistics/"
@@ -3098,16 +3100,16 @@
         "eps_up8": 6.0,
         "ni_pos8": 7.0,
         "mom12_1": 0.4519,
-        "vol12": 0.2729,
-        "sma10": 0.1375,
-        "pct150": 0.1468,
-        "pct200": 0.1627
+        "vol12": 0.2931,
+        "sma10": 0.0834,
+        "pct150": 0.0793,
+        "pct200": 0.0985
       },
       "rank": 11,
       "grades": {
         "growth": "D-",
         "value": "D-",
-        "momentum": "D-",
+        "momentum": "F",
         "profitability": "B"
       },
       "gradeInputs": {
@@ -3118,34 +3120,36 @@
       },
       "metrics": {
         "revenueGrowthPct": 6.5,
-        "forwardPE": 19.99,
-        "peg": 2.75,
-        "epsGrowth3yPct": 9.77,
-        "evSales": 7.24,
+        "forwardPE": 18.89,
+        "peg": 2.6,
+        "epsGrowth3yPct": 9.8,
+        "evSales": 6.86,
         "grossMarginPct": 79.947,
         "operatingMarginPct": 38.228,
         "netMarginPct": -12.463,
         "fcfMarginPct": 44.469,
-        "chg3mPct": 15.66,
-        "chg6mPct": 32.06,
-        "chg1yPct": 34.92,
-        "relStrength1yPct": 32.58,
-        "priceAsOf": "2026-12-11"
+        "chg3mPct": 4.3,
+        "chg6mPct": 26.5,
+        "chg1yPct": 28.89,
+        "relStrength1yPct": 21.36,
+        "priceAsOf": "2026-12-18"
       }
     },
     {
       "company": "GigaCloud Technology Inc",
       "ticker": "GCT",
       "sector": "Consumer Discretionary – Catalog/Specialty Distribution",
-      "price": 71.2,
-      "priceDate": "2026-12-11",
+      "price": 67.12,
+      "priceDate": "2026-12-18",
       "marketCap": "$2.4B",
-      "forwardPE": 12.07,
+      "forwardPE": 11.38,
       "peg": "n/a",
       "revenueGrowth": "+27.4% YoY (TTM; latest quarter +27.3%)",
       "score": 77,
       "paperRank": 24,
-      "alsoIn": [],
+      "alsoIn": [
+        "Experiment"
+      ],
       "checklist": [
         {
           "key": "r0",
@@ -3157,13 +3161,13 @@
           "key": "r1",
           "label": "Price above its 10-month average",
           "met": true,
-          "detail": "+42.9% vs 10-month average (month-end closes)"
+          "detail": "+35.8% vs 10-month average (month-end closes)"
         },
         {
           "key": "r2",
           "label": "12-month volatility below the 80th percentile",
           "met": true,
-          "detail": "annualised volatility 50% (cut-off 62%)"
+          "detail": "annualised volatility 50% (cut-off 63%)"
         },
         {
           "key": "r3",
@@ -3193,7 +3197,7 @@
         },
         {
           "label": "vs 10-mo avg",
-          "value": "+43%"
+          "value": "+36%"
         },
         {
           "label": "FCF / assets",
@@ -3201,10 +3205,10 @@
         }
       ],
       "drivers": [
-        "Score 77/100 → #25 of 144 passers (863 stocks screened)",
+        "Score 77/100 → #25 of 147 passers (870 stocks screened)",
         "Ranked by the average of 12-1 momentum (percentile) and cash quality (percentile).",
         "Cash quality 61th percentile: cash op. profit/assets 12.2%, FCF/assets 11.3%, accruals +1.8%, EPS up YoY in 7 of 8 quarters",
-        "Fundamentals through the quarter ending 2026-09-30 (SEC filings public by 2026-12-11)"
+        "Fundamentals through the quarter ending 2026-09-30 (SEC filings public by 2026-12-18)"
       ],
       "risks": [
         "Volatile: 50% annualised",
@@ -3229,16 +3233,16 @@
         "eps_up8": 7.0,
         "ni_pos8": 8.0,
         "mom12_1": 0.7146,
-        "vol12": 0.5002,
-        "sma10": 0.4286,
-        "pct150": 0.4566,
-        "pct200": 0.4922
+        "vol12": 0.5042,
+        "sma10": 0.3579,
+        "pct150": 0.3458,
+        "pct200": 0.3893
       },
       "rank": 12,
       "grades": {
         "growth": "B",
         "value": "A+",
-        "momentum": "A+",
+        "momentum": "B+",
         "profitability": "F"
       },
       "gradeInputs": {
@@ -3249,31 +3253,31 @@
       },
       "metrics": {
         "revenueGrowthPct": 27.4,
-        "forwardPE": 12.07,
+        "forwardPE": 11.38,
         "peg": null,
         "epsGrowth3yPct": 17.67,
-        "evSales": 1.67,
+        "evSales": 1.57,
         "grossMarginPct": 24.374,
         "operatingMarginPct": 12.178,
         "netMarginPct": 10.887,
         "fcfMarginPct": 8.758,
-        "chg3mPct": 37.27,
-        "chg6mPct": 112.86,
-        "chg1yPct": 86.44,
-        "relStrength1yPct": 84.1,
-        "priceAsOf": "2026-12-11"
+        "chg3mPct": 26.99,
+        "chg6mPct": 97.54,
+        "chg1yPct": 67.19,
+        "relStrength1yPct": 59.66,
+        "priceAsOf": "2026-12-18"
       }
     },
     {
-      "company": "BeOne Medicines Ltd.",
-      "ticker": "ONC",
-      "sector": "Health Care – Biotechnology: Pharmaceutical Preparations",
-      "price": 445.8,
-      "priceDate": "2026-12-11",
-      "marketCap": "$662.0B",
-      "forwardPE": 43.75,
-      "peg": "n/a",
-      "revenueGrowth": "+32.9% YoY (TTM; latest quarter +33.8%)",
+      "company": "Masco Corporation",
+      "ticker": "MAS",
+      "sector": "Industrials – Industrial Specialties",
+      "price": 77.47,
+      "priceDate": "2026-12-18",
+      "marketCap": "$14.9B",
+      "forwardPE": 16.91,
+      "peg": 1.79,
+      "revenueGrowth": "+0.9% YoY (TTM; latest quarter +2.6%)",
       "score": 77,
       "paperRank": 25,
       "alsoIn": [],
@@ -3282,122 +3286,122 @@
           "key": "r0",
           "label": "Cash quality in the top 40%",
           "met": true,
-          "detail": "cash-quality percentile 73"
+          "detail": "cash-quality percentile 77"
         },
         {
           "key": "r1",
           "label": "Price above its 10-month average",
           "met": true,
-          "detail": "+29.1% vs 10-month average (month-end closes)"
+          "detail": "+5.4% vs 10-month average (month-end closes)"
         },
         {
           "key": "r2",
           "label": "12-month volatility below the 80th percentile",
           "met": true,
-          "detail": "annualised volatility 27% (cut-off 62%)"
+          "detail": "annualised volatility 42% (cut-off 63%)"
         },
         {
           "key": "r3",
           "label": "Cash-based operating profit above zero",
           "met": true,
-          "detail": "operating cash flow / assets 18.2%"
+          "detail": "operating cash flow / assets 22.7%"
         },
         {
           "key": "r4",
           "label": "Not a commodity producer",
           "met": true,
-          "detail": "Biotechnology: Pharmaceutical Preparations"
+          "detail": "Industrial Specialties"
         }
       ],
       "keyFigures": [
         {
           "label": "Cash quality",
-          "value": "73th pct"
+          "value": "77th pct"
         },
         {
           "label": "12-1 momentum",
-          "value": "+42%"
+          "value": "+38%"
         },
         {
           "label": "Volatility (12m)",
-          "value": "27%"
+          "value": "42%"
         },
         {
           "label": "vs 10-mo avg",
-          "value": "+29%"
+          "value": "+5%"
         },
         {
           "label": "FCF / assets",
-          "value": "17%"
+          "value": "20%"
         }
       ],
       "drivers": [
-        "Score 77/100 → #26 of 144 passers (863 stocks screened)",
+        "Score 77/100 → #26 of 147 passers (870 stocks screened)",
         "Ranked by the average of 12-1 momentum (percentile) and cash quality (percentile).",
-        "Cash quality 73th percentile: cash op. profit/assets 18.2%, FCF/assets 16.6%, accruals -7.7%, EPS up YoY in 8 of 8 quarters",
-        "Fundamentals through the quarter ending 2026-09-30 (SEC filings public by 2026-12-11)"
+        "Cash quality 77th percentile: cash op. profit/assets 22.7%, FCF/assets 19.6%, accruals -5.3%, EPS up YoY in 5 of 8 quarters",
+        "Fundamentals through the quarter ending 2026-09-30 (SEC filings public by 2026-12-18)"
       ],
       "risks": [
         "Paper test: rules were chosen on 2012–26 data; a live record is needed before trusting them"
       ],
-      "analystRating": "Strong Buy (28 analysts)",
-      "priceTarget": 478.33,
+      "analystRating": "Hold (22 analysts)",
+      "priceTarget": 83.0,
       "sourceUrl": [
-        "https://data.sec.gov/api/xbrl/companyfacts/CIK0001651308.json",
-        "https://stockanalysis.com/stocks/onc/statistics/"
+        "https://data.sec.gov/api/xbrl/companyfacts/CIK0000062996.json",
+        "https://stockanalysis.com/stocks/mas/statistics/"
       ],
       "paperMetrics": {
-        "rev_g": 0.3286,
-        "rev_gq": 0.3381,
-        "gm_chg": 0.032,
-        "sue": 6.492,
-        "cbop": 0.1816,
-        "oprd": 0.4122,
-        "fcf_a": 0.1655,
-        "accruals": -0.0771,
-        "sh_g12": 0.0322,
-        "eps_up8": 8.0,
-        "ni_pos8": 7.0,
-        "mom12_1": 0.4162,
-        "vol12": 0.2722,
-        "sma10": 0.291,
-        "pct150": 0.2863,
-        "pct200": 0.3312
+        "rev_g": 0.0095,
+        "rev_gq": 0.0256,
+        "gm_chg": 0.0191,
+        "sue": 1.8043,
+        "cbop": 0.2265,
+        "oprd": 0.2575,
+        "fcf_a": 0.1959,
+        "accruals": -0.0526,
+        "sh_g12": -0.0719,
+        "eps_up8": 5.0,
+        "ni_pos8": 8.0,
+        "mom12_1": 0.3849,
+        "vol12": 0.4208,
+        "sma10": 0.0541,
+        "pct150": 0.0301,
+        "pct200": 0.0683
       },
       "rank": 13,
       "grades": {
-        "growth": "A",
-        "value": "F",
-        "momentum": "C",
-        "profitability": "B"
+        "growth": "F",
+        "value": "C+",
+        "momentum": "F",
+        "profitability": "D"
       },
       "gradeInputs": {
         "growth": "2/2",
-        "value": "2/3",
+        "value": "3/3",
         "momentum": "3/3",
         "profitability": "4/4"
       },
       "metrics": {
-        "revenueGrowthPct": 32.9,
-        "forwardPE": 43.75,
-        "peg": null,
-        "epsGrowth3yPct": 90.73,
-        "evSales": 7.17,
-        "grossMarginPct": 89.808,
-        "operatingMarginPct": 19.595,
-        "netMarginPct": 15.822,
-        "fcfMarginPct": 23.013,
-        "chg3mPct": 28.65,
-        "chg6mPct": 71.28,
-        "chg1yPct": 38.95,
-        "relStrength1yPct": 36.61,
-        "priceAsOf": "2026-12-11"
+        "revenueGrowthPct": 0.9,
+        "forwardPE": 16.91,
+        "peg": 1.79,
+        "epsGrowth3yPct": 9.57,
+        "evSales": 2.32,
+        "grossMarginPct": 36.607,
+        "operatingMarginPct": 16.941,
+        "netMarginPct": 12.076,
+        "fcfMarginPct": 13.602,
+        "chg3mPct": 13.83,
+        "chg6mPct": 4.15,
+        "chg1yPct": 18.98,
+        "relStrength1yPct": 11.45,
+        "priceAsOf": "2026-12-18"
       }
     }
   ],
   "grading": {
-    "asOf": "2026-12-13",
-    "spy1yPct": 2.34,
+    "asOf": "2026-12-19",
+    "spy1yPct": 7.53,
     "pool": "25 stocks (this list's picks + bench)",
     "scale": "Percentile rank within the pool: A+ top 3%, A 90-97, A- 83-90, B+ 77-83, B 70-77, B- 63-70, C+ 57-63, C 50-57, C- 43-50, D+ 37-43, D 30-37, D- 23-30, F bottom 23%.",
     "inputs": {

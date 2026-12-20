@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "lastUpdated": "2026-12-12",
-  "priceDate": "2026-12-11",
+  "lastUpdated": "2026-12-19",
+  "priceDate": "2026-12-18",
   "title": "Insider Buys",
-  "method": "Insider cluster buys from SEC Form 4 filings. Every Form 4 filed on EDGAR from 2026-11-12 to 2026-12-12 for US-listed issuers over $300M (8,066 filings) was read, keeping open-market purchases (transaction code P). A company qualifies when 3+ different insiders bought within the last 30 days, together spending more than $250K. Ranked by number of insiders buying, then dollars; up to 12 picks, the rest are backups.",
+  "method": "Insider cluster buys from SEC Form 4 filings. Every Form 4 filed on EDGAR from 2026-11-19 to 2026-12-19 for US-listed issuers over $300M (10,194 filings) was read, keeping open-market purchases (transaction code P). A company qualifies when 3+ different insiders bought within the last 30 days, together spending more than $250K. Ranked by number of insiders buying, then dollars; up to 12 picks, the rest are backups.",
   "rubric": [
     {
       "component": "Insiders",
@@ -21,19 +21,20 @@
       "how": "Market cap above $300M on Nasdaq's screener"
     }
   ],
-  "dataNotes": "Form 4 XML from SEC EDGAR (daily form indexes; only issuers in the $300M+ universe are fetched). Duplicate rows from joint filings and amendments are counted once. 272 companies had insider purchases; 29 met the insider/dollar test; 0 excluded as bitcoin miners or crypto-treasury companies; 1 left out because filed prices don't match the US share price (local-currency or other share class: GAM (avg filed price 22.00 vs US close 53.86)). Prices are Nasdaq closes. Form 4s are due within 2 business days of the trade.",
+  "dataNotes": "Form 4 XML from SEC EDGAR (daily form indexes; only issuers in the $300M+ universe are fetched). Duplicate rows from joint filings and amendments are counted once. 326 companies had insider purchases; 28 met the insider/dollar test; 0 excluded as bitcoin miners or crypto-treasury companies; 2 left out because filed prices don't match the US share price (local-currency or other share class: TSM (avg filed price 62.97 vs US close 355.06), GAM (avg filed price 21.91 vs US close 54.69)). Prices are Nasdaq closes. Form 4s are due within 2 business days of the trade.",
   "universe": {
-    "listed": 7324,
-    "screened": 3308,
-    "filings": 8066,
-    "companiesWithBuys": 272,
-    "clusters": 29,
-    "qualified": 29
+    "listed": 7121,
+    "screened": 3316,
+    "filings": 10194,
+    "companiesWithBuys": 326,
+    "clusters": 28,
+    "qualified": 28
   },
   "excluded": {
     "minersOrCryptoTreasury": [],
     "priceMismatch": [
-      "GAM (avg filed price 22.00 vs US close 53.86)"
+      "TSM (avg filed price 62.97 vs US close 355.06)",
+      "GAM (avg filed price 21.91 vs US close 54.69)"
     ],
     "minersUniverse": [
       "ABTC",
@@ -53,22 +54,20 @@
   "disclaimer": "Insider buying is a signal, not a guarantee. For research only, not financial advice.",
   "picks": [
     {
-      "company": "Suncrete Inc.",
-      "ticker": "RMIX",
-      "sector": "Industrials – Building Materials",
-      "price": 6.2,
-      "priceDate": "2026-12-11",
-      "marketCap": "$467M",
-      "forwardPE": 186.19,
-      "peg": "n/a",
+      "company": "Matador Resources Company",
+      "ticker": "MTDR",
+      "sector": "Energy – Oil & Gas Production",
+      "price": 43.35,
+      "priceDate": "2026-12-18",
+      "marketCap": "$5.4B",
+      "forwardPE": 4.44,
+      "peg": 0.34,
       "revenueGrowth": "n/a",
-      "alsoIn": [
-        "Insider Buys"
-      ],
+      "alsoIn": [],
       "insiderCount": 8,
-      "totalBought": 2078746.97,
-      "firstBuy": "2026-11-17",
-      "lastBuy": "2026-12-01",
+      "totalBought": 1701056.55,
+      "firstBuy": "2026-11-20",
+      "lastBuy": "2026-12-15",
       "keyFigures": [
         {
           "label": "Insiders buying",
@@ -76,218 +75,258 @@
         },
         {
           "label": "Total bought",
-          "value": "$2.1M"
+          "value": "$1.7M"
         },
         {
           "label": "Avg price paid",
-          "value": "$6.34"
+          "value": "$45.59"
         },
         {
           "label": "Buy dates",
-          "value": "2026-11-17 → 2026-12-01"
+          "value": "2026-11-20 → 2026-12-15"
         }
       ],
       "checklist": [
         {
           "key": "i0",
-          "label": "Rees-Jones David",
+          "label": "Foran Joseph Wm",
           "met": true,
-          "detail": "Director: $1.4M (216,470 sh) on 2026-11-17, 2026-11-18, 2026-11-19"
+          "detail": "Director, Chairman and CEO: $1.3M (28,270 sh) on 2026-11-20, 2026-11-23, 2026-12-01, 2026-12-09, 2026-12-10, 2026-12-11, 2026-12-14, 2026-12-15"
         },
         {
           "key": "i1",
-          "label": "Fleming Ned N Iii",
+          "label": "Ward Susan M",
           "met": true,
-          "detail": "Director, 10% owner: $298K (50,000 sh) on 2026-11-17, 2026-11-20, 2026-12-01"
+          "detail": "Director: $240K (5,000 sh) on 2026-12-09"
         },
         {
           "key": "i2",
-          "label": "Heyer Andrew R",
+          "label": "Appel Shelley F",
           "met": true,
-          "detail": "Director: $183K (25,000 sh) on 2026-11-18, 2026-11-19"
+          "detail": "Director: $44K (1,021 sh) on 2026-12-14, 2026-12-15"
         },
         {
           "key": "i3",
-          "label": "Edgar Randall W.",
+          "label": "Elsener William Thomas",
           "met": true,
-          "detail": "Director, Chief Executive Officer, 10% owner: $100K (15,732 sh) on 2026-11-19"
+          "detail": "EVP, Reservoir Engineering: $39K (900 sh) on 2026-12-11"
         },
         {
           "key": "i4",
-          "label": "Matteson Mark R",
+          "label": "Stetson Glenn W",
           "met": true,
-          "detail": "Director: $55K (10,000 sh) on 2026-11-17"
+          "detail": "EVP and COO: $32K (750 sh) on 2026-12-11"
         },
         {
           "key": "i5",
-          "label": "Jones Mark Alan",
+          "label": "Erman Bryan A",
           "met": true,
-          "detail": "Chief Operating Officer: $50K (8,400 sh) on 2026-11-17"
+          "detail": "President: $24K (495 sh) on 2026-12-09"
         },
         {
           "key": "i6",
-          "label": "Johnston Bretton A.",
+          "label": "Colodney Benjamin T",
           "met": true,
-          "detail": "Director: $12K (2,000 sh) on 2026-11-17"
+          "detail": "SVP & Chief Accounting Officer: $19K (450 sh) on 2026-12-11"
         },
         {
           "key": "i7",
-          "label": "Wentroth Thomas G.",
+          "label": "Ehrman Monika U",
           "met": true,
-          "detail": "Chief Financial Officer: $1K (165 sh) on 2026-11-17"
+          "detail": "Director: $18K (425 sh) on 2026-12-14"
         }
       ],
       "risks": [
-        "Stock down 45% in a year: insiders may be buying a falling knife"
+        "No data-driven red flags; insiders can still be wrong"
       ],
-      "analystRating": "Strong Buy (6 analysts)",
-      "priceTarget": 14.5,
+      "analystRating": "Buy (23 analysts)",
+      "priceTarget": 66.05,
       "transactions": [
         {
-          "insider": "Fleming Ned N III",
-          "date": "2026-12-01",
-          "shares": 5000.0,
-          "price": 6.19,
-          "value": 30950.000000000004,
-          "accession": "0001193125-26-487249"
-        },
-        {
-          "insider": "Fleming Ned N III",
-          "date": "2026-11-20",
-          "shares": 5000.0,
-          "price": 5.75,
-          "value": 28750.0,
-          "accession": "0001193125-26-476191"
-        },
-        {
-          "insider": "HEYER ANDREW R",
-          "date": "2026-11-19",
-          "shares": 10000.0,
-          "price": 7.0,
-          "value": 70000.0,
-          "accession": "0001193125-26-469031"
-        },
-        {
-          "insider": "Rees-Jones David",
-          "date": "2026-11-19",
-          "shares": 100000.0,
-          "price": 6.49,
-          "value": 649000.0,
-          "accession": "0001193125-26-472825"
-        },
-        {
-          "insider": "Edgar Randall W.",
-          "date": "2026-11-19",
-          "shares": 15732.0,
-          "price": 6.36,
-          "value": 100055.52,
-          "accession": "0001193125-26-472865"
-        },
-        {
-          "insider": "Rees-Jones David",
-          "date": "2026-11-18",
-          "shares": 16470.0,
-          "price": 6.75,
-          "value": 111172.5,
-          "accession": "0001193125-26-467461"
-        },
-        {
-          "insider": "HEYER ANDREW R",
-          "date": "2026-11-18",
-          "shares": 15000.0,
-          "price": 7.52,
-          "value": 112800.0,
-          "accession": "0001193125-26-469031"
-        },
-        {
-          "insider": "Wentroth Thomas G.",
-          "date": "2026-11-17",
-          "shares": 165.0,
-          "price": 6.03,
-          "value": 994.95,
-          "accession": "0001193125-26-465839"
-        },
-        {
-          "insider": "Fleming Ned N III",
-          "date": "2026-11-17",
-          "shares": 40000.0,
-          "price": 5.95,
-          "value": 238000.0,
-          "accession": "0001193125-26-465843"
-        },
-        {
-          "insider": "Jones Mark Alan",
-          "date": "2026-11-17",
-          "shares": 8400.0,
-          "price": 5.96,
-          "value": 50064.0,
-          "accession": "0001193125-26-467421"
-        },
-        {
-          "insider": "Matteson Mark R",
-          "date": "2026-11-17",
-          "shares": 10000.0,
-          "price": 5.51,
-          "value": 55100.0,
-          "accession": "0001193125-26-467423"
-        },
-        {
-          "insider": "Rees-Jones David",
-          "date": "2026-11-17",
-          "shares": 100000.0,
-          "price": 6.2,
-          "value": 620000.0,
-          "accession": "0001193125-26-467461"
-        },
-        {
-          "insider": "Johnston Bretton A.",
-          "date": "2026-11-17",
+          "insider": "Foran Joseph Wm",
+          "date": "2026-12-15",
           "shares": 2000.0,
-          "price": 5.93,
-          "value": 11860.0,
-          "accession": "0001193125-26-467469"
+          "price": 42.0,
+          "value": 84000.0,
+          "accession": "0001540655-26-000047"
+        },
+        {
+          "insider": "Appel Shelley F",
+          "date": "2026-12-15",
+          "shares": 50.0,
+          "price": 42.65,
+          "value": 2132.5,
+          "accession": "0001981193-26-000009"
+        },
+        {
+          "insider": "Foran Joseph Wm",
+          "date": "2026-12-14",
+          "shares": 2500.0,
+          "price": 42.59,
+          "value": 106475.00000000001,
+          "accession": "0001540655-26-000047"
+        },
+        {
+          "insider": "Ehrman Monika U",
+          "date": "2026-12-14",
+          "shares": 425.0,
+          "price": 42.93,
+          "value": 18245.25,
+          "accession": "0001786877-26-000009"
+        },
+        {
+          "insider": "Appel Shelley F",
+          "date": "2026-12-14",
+          "shares": 883.0,
+          "price": 43.0,
+          "value": 37969.0,
+          "accession": "0001981193-26-000009"
+        },
+        {
+          "insider": "Appel Shelley F",
+          "date": "2026-12-14",
+          "shares": 88.0,
+          "price": 43.2,
+          "value": 3801.6000000000004,
+          "accession": "0001981193-26-000009"
+        },
+        {
+          "insider": "Foran Joseph Wm",
+          "date": "2026-12-11",
+          "shares": 12000.0,
+          "price": 43.62,
+          "value": 523439.99999999994,
+          "accession": "0001540655-26-000045"
+        },
+        {
+          "insider": "Elsener William Thomas",
+          "date": "2026-12-11",
+          "shares": 900.0,
+          "price": 43.8,
+          "value": 39420.0,
+          "accession": "0001934692-26-000010"
+        },
+        {
+          "insider": "Stetson Glenn W",
+          "date": "2026-12-11",
+          "shares": 750.0,
+          "price": 43.22,
+          "value": 32415.0,
+          "accession": "0002020289-26-000011"
+        },
+        {
+          "insider": "Colodney Benjamin T",
+          "date": "2026-12-11",
+          "shares": 250.0,
+          "price": 42.99,
+          "value": 10747.5,
+          "accession": "0002074755-26-000010"
+        },
+        {
+          "insider": "Colodney Benjamin T",
+          "date": "2026-12-11",
+          "shares": 200.0,
+          "price": 42.77,
+          "value": 8554.0,
+          "accession": "0002074755-26-000010"
+        },
+        {
+          "insider": "Foran Joseph Wm",
+          "date": "2026-12-10",
+          "shares": 2500.0,
+          "price": 47.28,
+          "value": 118200.0,
+          "accession": "0001540655-26-000045"
+        },
+        {
+          "insider": "Foran Joseph Wm",
+          "date": "2026-12-09",
+          "shares": 2000.0,
+          "price": 47.74,
+          "value": 95480.0,
+          "accession": "0001540655-26-000043"
+        },
+        {
+          "insider": "Ward Susan M",
+          "date": "2026-12-09",
+          "shares": 5000.0,
+          "price": 47.9,
+          "value": 239500.0,
+          "accession": "0001623187-26-000005"
+        },
+        {
+          "insider": "Erman Bryan A",
+          "date": "2026-12-09",
+          "shares": 495.0,
+          "price": 47.92,
+          "value": 23720.4,
+          "accession": "0002015754-26-000005"
+        },
+        {
+          "insider": "Foran Joseph Wm",
+          "date": "2026-12-01",
+          "shares": 2270.0,
+          "price": 50.69,
+          "value": 115066.29999999999,
+          "accession": "0001540655-26-000040"
+        },
+        {
+          "insider": "Foran Joseph Wm",
+          "date": "2026-11-23",
+          "shares": 3000.0,
+          "price": 47.83,
+          "value": 143490.0,
+          "accession": "0001540655-26-000038"
+        },
+        {
+          "insider": "Foran Joseph Wm",
+          "date": "2026-11-20",
+          "shares": 2000.0,
+          "price": 49.2,
+          "value": 98400.0,
+          "accession": "0001540655-26-000036"
         }
       ],
       "sourceUrl": [
-        "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002094433&type=4&dateb=&owner=include&count=40",
-        "https://stockanalysis.com/stocks/rmix/statistics/"
+        "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001520006&type=4&dateb=&owner=include&count=40",
+        "https://stockanalysis.com/stocks/mtdr/statistics/"
       ],
-      "grades": {
-        "growth": "n/a",
-        "value": "F",
-        "momentum": "F",
-        "profitability": "D-"
-      },
-      "gradeInputs": {
-        "growth": "0/2",
-        "value": "2/3",
-        "momentum": "3/3",
-        "profitability": "4/4"
-      },
       "metrics": {
         "revenueGrowthPct": null,
-        "forwardPE": 186.19,
-        "peg": null,
-        "epsGrowth3yPct": null,
-        "evSales": 1.9,
-        "grossMarginPct": 29.848,
-        "operatingMarginPct": -1.719,
-        "netMarginPct": -11.563,
-        "fcfMarginPct": -4.99,
-        "chg3mPct": -53.59,
-        "chg6mPct": -69.31,
-        "chg1yPct": -45.23,
-        "relStrength1yPct": -47.57,
-        "priceAsOf": "2026-12-11"
+        "forwardPE": 4.44,
+        "peg": 0.34,
+        "epsGrowth3yPct": 13.83,
+        "evSales": 2.42,
+        "grossMarginPct": 82.096,
+        "operatingMarginPct": 28.291,
+        "netMarginPct": 16.673,
+        "fcfMarginPct": -15.59,
+        "chg3mPct": -23.69,
+        "chg6mPct": -12.53,
+        "chg1yPct": 5.96,
+        "relStrength1yPct": -1.57,
+        "priceAsOf": "2026-12-18"
+      },
+      "grades": {
+        "growth": "D",
+        "value": "A-",
+        "momentum": "B-",
+        "profitability": "C"
+      },
+      "gradeInputs": {
+        "growth": "1/2",
+        "value": "3/3",
+        "momentum": "3/3",
+        "profitability": "4/4"
       }
     },
     {
       "company": "Global Net Lease Inc.",
       "ticker": "GNL",
       "sector": "Real Estate – Real Estate Investment Trusts",
-      "price": 5.99,
-      "priceDate": "2026-12-11",
-      "marketCap": "$1.3B",
+      "price": 6.09,
+      "priceDate": "2026-12-18",
+      "marketCap": "$1.4B",
       "forwardPE": "n/a",
       "peg": "n/a",
       "revenueGrowth": "n/a",
@@ -369,7 +408,7 @@
       "risks": [
         "No data-driven red flags; insiders can still be wrong"
       ],
-      "analystRating": "Buy (8 analysts)",
+      "analystRating": "Buy (9 analysts)",
       "priceTarget": 9.13,
       "transactions": [
         {
@@ -444,8 +483,8 @@
       "grades": {
         "growth": "n/a",
         "value": "F",
-        "momentum": "C+",
-        "profitability": "B+"
+        "momentum": "D",
+        "profitability": "B"
       },
       "gradeInputs": {
         "growth": "0/2",
@@ -458,195 +497,26 @@
         "forwardPE": null,
         "peg": null,
         "epsGrowth3yPct": null,
-        "evSales": 8.82,
+        "evSales": 8.87,
         "grossMarginPct": 86.737,
         "operatingMarginPct": 34.799,
         "netMarginPct": -2.127,
         "fcfMarginPct": 40.65,
-        "chg3mPct": -33.81,
-        "chg6mPct": -36.28,
-        "chg1yPct": -27.39,
-        "relStrength1yPct": -29.73,
-        "priceAsOf": "2026-12-11"
-      }
-    },
-    {
-      "company": "Forgent Power Solutions Inc.",
-      "ticker": "FPS",
-      "sector": "Energy – Industrial Machinery/Components",
-      "price": 21.15,
-      "priceDate": "2026-12-11",
-      "marketCap": "$6.4B",
-      "forwardPE": 13.73,
-      "peg": 0.2,
-      "revenueGrowth": "n/a",
-      "alsoIn": [
-        "Insider Buys"
-      ],
-      "insiderCount": 6,
-      "totalBought": 1605314.71,
-      "firstBuy": "2026-11-16",
-      "lastBuy": "2026-11-20",
-      "keyFigures": [
-        {
-          "label": "Insiders buying",
-          "value": "6"
-        },
-        {
-          "label": "Total bought",
-          "value": "$1.6M"
-        },
-        {
-          "label": "Avg price paid",
-          "value": "$20.12"
-        },
-        {
-          "label": "Buy dates",
-          "value": "2026-11-16 → 2026-11-20"
-        }
-      ],
-      "checklist": [
-        {
-          "key": "i0",
-          "label": "Spierkel Gregory M",
-          "met": true,
-          "detail": "Director: $462K (25,000 sh) on 2026-11-20"
-        },
-        {
-          "key": "i1",
-          "label": "Niederpruem Gary John",
-          "met": true,
-          "detail": "Director, Chief Executive Officer: $334K (16,000 sh) on 2026-11-16"
-        },
-        {
-          "key": "i2",
-          "label": "Ard Amy E",
-          "met": true,
-          "detail": "Chief Financial Officer: $300K (14,617 sh) on 2026-11-16"
-        },
-        {
-          "key": "i3",
-          "label": "Hottinger Tyson",
-          "met": true,
-          "detail": "Chief Legal Officer: $245K (11,800 sh) on 2026-11-16"
-        },
-        {
-          "key": "i4",
-          "label": "Bhatia Neel",
-          "met": true,
-          "detail": "Director: $199K (9,366 sh) on 2026-11-16"
-        },
-        {
-          "key": "i5",
-          "label": "Lund Inez",
-          "met": true,
-          "detail": "Chief Accounting Officer: $65K (3,000 sh) on 2026-11-17"
-        }
-      ],
-      "risks": [
-        "No data-driven red flags; insiders can still be wrong"
-      ],
-      "analystRating": "Strong Buy (13 analysts)",
-      "priceTarget": 38.77,
-      "transactions": [
-        {
-          "insider": "SPIERKEL GREGORY M",
-          "date": "2026-11-20",
-          "shares": 25000.0,
-          "price": 18.48,
-          "value": 462000.0,
-          "accession": "0002080126-26-000048"
-        },
-        {
-          "insider": "Lund Inez",
-          "date": "2026-11-17",
-          "shares": 3000.0,
-          "price": 21.66,
-          "value": 64980.0,
-          "accession": "0000950142-26-003126"
-        },
-        {
-          "insider": "Ard Amy E",
-          "date": "2026-11-16",
-          "shares": 14617.0,
-          "price": 20.5238,
-          "value": 299996.38460000005,
-          "accession": "0000950142-26-003067"
-        },
-        {
-          "insider": "Niederpruem Gary John",
-          "date": "2026-11-16",
-          "shares": 15163.0,
-          "price": 20.8525,
-          "value": 316186.45749999996,
-          "accession": "0000950142-26-003068"
-        },
-        {
-          "insider": "Niederpruem Gary John",
-          "date": "2026-11-16",
-          "shares": 837.0,
-          "price": 21.5944,
-          "value": 18074.5128,
-          "accession": "0000950142-26-003068"
-        },
-        {
-          "insider": "Bhatia Neel",
-          "date": "2026-11-16",
-          "shares": 9366.0,
-          "price": 21.26,
-          "value": 199121.16,
-          "accession": "0000950142-26-003069"
-        },
-        {
-          "insider": "Hottinger Tyson",
-          "date": "2026-11-16",
-          "shares": 11800.0,
-          "price": 20.759,
-          "value": 244956.2,
-          "accession": "0000950142-26-003077"
-        }
-      ],
-      "sourceUrl": [
-        "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002080126&type=4&dateb=&owner=include&count=40",
-        "https://stockanalysis.com/stocks/fps/statistics/"
-      ],
-      "grades": {
-        "growth": "A",
-        "value": "D+",
-        "momentum": "C-",
-        "profitability": "C"
-      },
-      "gradeInputs": {
-        "growth": "1/2",
-        "value": "3/3",
-        "momentum": "2/3",
-        "profitability": "4/4"
-      },
-      "metrics": {
-        "revenueGrowthPct": null,
-        "forwardPE": 13.73,
-        "peg": 0.2,
-        "epsGrowth3yPct": 60.71,
-        "evSales": 4.3,
-        "grossMarginPct": 34.44,
-        "operatingMarginPct": 14.171,
-        "netMarginPct": 7.433,
-        "fcfMarginPct": 7.524,
-        "chg3mPct": -33.53,
-        "chg6mPct": -63.67,
-        "chg1yPct": null,
-        "relStrength1yPct": null,
-        "priceAsOf": "2026-12-11"
+        "chg3mPct": -30.56,
+        "chg6mPct": -33.95,
+        "chg1yPct": -27.76,
+        "relStrength1yPct": -35.29,
+        "priceAsOf": "2026-12-18"
       }
     },
     {
       "company": "Green Plains Inc.",
       "ticker": "GPRE",
       "sector": "Industrials – Major Chemicals",
-      "price": 12.08,
-      "priceDate": "2026-12-11",
-      "marketCap": "$853M",
-      "forwardPE": 4.76,
+      "price": 12.66,
+      "priceDate": "2026-12-18",
+      "marketCap": "$894M",
+      "forwardPE": 4.99,
       "peg": "n/a",
       "revenueGrowth": "n/a",
       "alsoIn": [
@@ -773,8 +643,8 @@
       ],
       "grades": {
         "growth": "n/a",
-        "value": "A-",
-        "momentum": "A",
+        "value": "A",
+        "momentum": "B+",
         "profitability": "D+"
       },
       "gradeInputs": {
@@ -785,346 +655,36 @@
       },
       "metrics": {
         "revenueGrowthPct": null,
-        "forwardPE": 4.76,
+        "forwardPE": 4.99,
         "peg": null,
         "epsGrowth3yPct": null,
-        "evSales": 0.68,
+        "evSales": 0.7,
         "grossMarginPct": 19.672,
         "operatingMarginPct": 9.633,
         "netMarginPct": 10.868,
         "fcfMarginPct": 4.42,
-        "chg3mPct": -18.93,
-        "chg6mPct": -18.98,
-        "chg1yPct": 23.77,
-        "relStrength1yPct": 21.43,
-        "priceAsOf": "2026-12-11"
+        "chg3mPct": -16.44,
+        "chg6mPct": -14.57,
+        "chg1yPct": 29.71,
+        "relStrength1yPct": 22.18,
+        "priceAsOf": "2026-12-18"
       }
     },
     {
-      "company": "ADI Global Distribution Inc.",
-      "ticker": "ADIG",
-      "sector": "Industrials – Wholesale Distributors",
-      "price": 8.66,
-      "priceDate": "2026-12-11",
-      "marketCap": "$658M",
-      "forwardPE": 15.8,
-      "peg": "n/a",
-      "revenueGrowth": "n/a",
-      "alsoIn": [
-        "Insider Buys"
-      ],
-      "insiderCount": 6,
-      "totalBought": 325602.92,
-      "firstBuy": "2026-11-13",
-      "lastBuy": "2026-11-16",
-      "keyFigures": [
-        {
-          "label": "Insiders buying",
-          "value": "6"
-        },
-        {
-          "label": "Total bought",
-          "value": "$326K"
-        },
-        {
-          "label": "Avg price paid",
-          "value": "$7.47"
-        },
-        {
-          "label": "Buy dates",
-          "value": "2026-11-13 → 2026-11-16"
-        }
-      ],
-      "checklist": [
-        {
-          "key": "i0",
-          "label": "Aarnes Robert B",
-          "met": true,
-          "detail": "Director, President and CEO: $100K (10,073 sh) on 2026-11-13"
-        },
-        {
-          "key": "i1",
-          "label": "Carlet Michael",
-          "met": true,
-          "detail": "Executive VP, CFO: $100K (10,288 sh) on 2026-11-13"
-        },
-        {
-          "key": "i2",
-          "label": "Copeland Alicia Crispin",
-          "met": true,
-          "detail": "Executive VP and COO: $51K (5,000 sh) on 2026-11-13"
-        },
-        {
-          "key": "i3",
-          "label": "Lane Jeannine J",
-          "met": true,
-          "detail": "Exec. VP, GC, Corp. Sec. & CCO: $50K (5,241 sh) on 2026-11-16"
-        },
-        {
-          "key": "i4",
-          "label": "Cardazzi Marco",
-          "met": true,
-          "detail": "Executive VP and CMO: $25K (2,508 sh) on 2026-11-13"
-        },
-        {
-          "key": "i5",
-          "label": "Kaufmann Michael C",
-          "met": true,
-          "detail": "Director: $0K (10,500 sh) on 2026-11-16"
-        }
-      ],
-      "risks": [
-        "No data-driven red flags; insiders can still be wrong"
-      ],
-      "analystRating": "Buy (5 analysts)",
-      "priceTarget": 16.2,
-      "transactions": [
-        {
-          "insider": "Kaufmann Michael C",
-          "date": "2026-11-16",
-          "shares": 10500.0,
-          "price": 0.0,
-          "value": 0.0,
-          "accession": "0001471294-26-000001"
-        },
-        {
-          "insider": "Lane Jeannine J",
-          "date": "2026-11-16",
-          "shares": 5241.0,
-          "price": 9.55,
-          "value": 50051.55,
-          "accession": "0001753285-26-000006"
-        },
-        {
-          "insider": "Aarnes Robert B",
-          "date": "2026-11-13",
-          "shares": 10073.0,
-          "price": 9.93,
-          "value": 100024.89,
-          "accession": "0001754267-26-000006"
-        },
-        {
-          "insider": "Carlet Michael",
-          "date": "2026-11-13",
-          "shares": 10288.0,
-          "price": 9.71,
-          "value": 99896.48000000001,
-          "accession": "0001873242-26-000009"
-        },
-        {
-          "insider": "Cardazzi Marco",
-          "date": "2026-11-13",
-          "shares": 2508.0,
-          "price": 10.0,
-          "value": 25080.0,
-          "accession": "0002144017-26-000003"
-        },
-        {
-          "insider": "Copeland Alicia Crispin",
-          "date": "2026-11-13",
-          "shares": 5000.0,
-          "price": 10.11,
-          "value": 50550.0,
-          "accession": "0002144083-26-000003"
-        }
-      ],
-      "sourceUrl": [
-        "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002105139&type=4&dateb=&owner=include&count=40",
-        "https://stockanalysis.com/stocks/adig/statistics/"
-      ],
-      "grades": {
-        "growth": "n/a",
-        "value": "C+",
-        "momentum": "F",
-        "profitability": "D-"
-      },
-      "gradeInputs": {
-        "growth": "0/2",
-        "value": "2/3",
-        "momentum": "1/3",
-        "profitability": "4/4"
-      },
-      "metrics": {
-        "revenueGrowthPct": null,
-        "forwardPE": 15.8,
-        "peg": null,
-        "epsGrowth3yPct": null,
-        "evSales": 0.34,
-        "grossMarginPct": 21.221,
-        "operatingMarginPct": 2.349,
-        "netMarginPct": -12.829,
-        "fcfMarginPct": 0.562,
-        "chg3mPct": -57.82,
-        "chg6mPct": null,
-        "chg1yPct": null,
-        "relStrength1yPct": null,
-        "priceAsOf": "2026-12-11"
-      }
-    },
-    {
-      "company": "ITG Inc.",
-      "ticker": "ITG",
-      "sector": "Industrials – Water Sewer Pipeline Comm & Power Line Construction",
-      "price": 6.41,
-      "priceDate": "2026-12-11",
-      "marketCap": "$796M",
-      "forwardPE": 5.93,
-      "peg": 0.13,
-      "revenueGrowth": "n/a",
-      "alsoIn": [
-        "Insider Buys"
-      ],
-      "insiderCount": 5,
-      "totalBought": 1181659.7,
-      "firstBuy": "2026-11-13",
-      "lastBuy": "2026-11-13",
-      "keyFigures": [
-        {
-          "label": "Insiders buying",
-          "value": "5"
-        },
-        {
-          "label": "Total bought",
-          "value": "$1.2M"
-        },
-        {
-          "label": "Avg price paid",
-          "value": "$5.63"
-        },
-        {
-          "label": "Buy dates",
-          "value": "2026-11-13"
-        }
-      ],
-      "checklist": [
-        {
-          "key": "i0",
-          "label": "Giacalone Peter",
-          "met": true,
-          "detail": "Director: $509K (90,000 sh) on 2026-11-13"
-        },
-        {
-          "key": "i1",
-          "label": "Brooks Michael George",
-          "met": true,
-          "detail": "Director: $506K (90,000 sh) on 2026-11-13"
-        },
-        {
-          "key": "i2",
-          "label": "Parrott Andrew",
-          "met": true,
-          "detail": "Director, Chief Executive Officer: $98K (17,500 sh) on 2026-11-13"
-        },
-        {
-          "key": "i3",
-          "label": "Laperch William G",
-          "met": true,
-          "detail": "Director: $50K (8,810 sh) on 2026-11-13"
-        },
-        {
-          "key": "i4",
-          "label": "Braun Iii Francis A",
-          "met": true,
-          "detail": "Director: $19K (3,500 sh) on 2026-11-13"
-        }
-      ],
-      "risks": [
-        "No data-driven red flags; insiders can still be wrong"
-      ],
-      "analystRating": "Strong Buy (9 analysts)",
-      "priceTarget": 10.22,
-      "transactions": [
-        {
-          "insider": "LAPERCH WILLIAM G",
-          "date": "2026-11-13",
-          "shares": 8809.807,
-          "price": 5.68,
-          "value": 50039.703760000004,
-          "accession": "0001193125-26-465620"
-        },
-        {
-          "insider": "Giacalone Peter",
-          "date": "2026-11-13",
-          "shares": 90000.0,
-          "price": 5.65,
-          "value": 508500.00000000006,
-          "accession": "0001193125-26-465642"
-        },
-        {
-          "insider": "Braun III Francis A",
-          "date": "2026-11-13",
-          "shares": 3500.0,
-          "price": 5.42,
-          "value": 18970.0,
-          "accession": "0001193125-26-465663"
-        },
-        {
-          "insider": "Parrott Andrew",
-          "date": "2026-11-13",
-          "shares": 17500.0,
-          "price": 5.62,
-          "value": 98350.0,
-          "accession": "0001193125-26-465675"
-        },
-        {
-          "insider": "Brooks Michael George",
-          "date": "2026-11-13",
-          "shares": 90000.0,
-          "price": 5.62,
-          "value": 505800.0,
-          "accession": "0001193125-26-465683"
-        }
-      ],
-      "sourceUrl": [
-        "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002110117&type=4&dateb=&owner=include&count=40",
-        "https://stockanalysis.com/stocks/itg/statistics/"
-      ],
-      "grades": {
-        "growth": "n/a",
-        "value": "B+",
-        "momentum": "F",
-        "profitability": "F"
-      },
-      "gradeInputs": {
-        "growth": "0/2",
-        "value": "3/3",
-        "momentum": "1/3",
-        "profitability": "4/4"
-      },
-      "metrics": {
-        "revenueGrowthPct": null,
-        "forwardPE": 5.93,
-        "peg": 0.13,
-        "epsGrowth3yPct": null,
-        "evSales": 0.93,
-        "grossMarginPct": 17.713,
-        "operatingMarginPct": 5.321,
-        "netMarginPct": -1.657,
-        "fcfMarginPct": -8.98,
-        "chg3mPct": -53.25,
-        "chg6mPct": null,
-        "chg1yPct": null,
-        "relStrength1yPct": null,
-        "priceAsOf": "2026-12-11"
-      }
-    },
-    {
-      "company": "Once Upon a Farm PBC",
-      "ticker": "OFRM",
-      "sector": "Consumer Staples – Packaged Foods",
-      "price": 11.43,
-      "priceDate": "2026-12-11",
-      "marketCap": "$483M",
+      "company": "TMC the metals company Inc.",
+      "ticker": "TMC",
+      "sector": "Basic Materials – Metal Mining",
+      "price": 2.18,
+      "priceDate": "2026-12-18",
+      "marketCap": "$962M",
       "forwardPE": "n/a",
       "peg": "n/a",
       "revenueGrowth": "n/a",
-      "alsoIn": [
-        "Insider Buys"
-      ],
+      "alsoIn": [],
       "insiderCount": 5,
-      "totalBought": 815515.88,
-      "firstBuy": "2026-11-16",
-      "lastBuy": "2026-11-19",
+      "totalBought": 2857899.0,
+      "firstBuy": "2026-11-24",
+      "lastBuy": "2026-12-16",
       "keyFigures": [
         {
           "label": "Insiders buying",
@@ -1132,159 +692,145 @@
         },
         {
           "label": "Total bought",
-          "value": "$816K"
+          "value": "$2.9M"
         },
         {
           "label": "Avg price paid",
-          "value": "$11.20"
+          "value": "$1.82"
         },
         {
           "label": "Buy dates",
-          "value": "2026-11-16 → 2026-11-19"
+          "value": "2026-11-24 → 2026-12-16"
         }
       ],
       "checklist": [
         {
           "key": "i0",
-          "label": "Peiros Larry",
+          "label": "Hess Michael Bernard",
           "met": true,
-          "detail": "Director: $301K (27,624 sh) on 2026-11-16"
+          "detail": "Director: $1.9M (1,000,000 sh) on 2026-12-16"
         },
         {
           "key": "i1",
-          "label": "Morris Scott James",
+          "label": "Karkar Andrei",
           "met": true,
-          "detail": "Director: $242K (20,500 sh) on 2026-11-17, 2026-11-18"
+          "detail": "Director, 10% owner: $805K (500,000 sh) on 2026-11-24"
         },
         {
           "key": "i2",
-          "label": "Garner Jennifer Anne",
+          "label": "Mallon Liam M",
           "met": true,
-          "detail": "Director: $118K (10,000 sh) on 2026-11-18, 2026-11-19"
+          "detail": "Director: $115K (50,000 sh) on 2026-12-04"
         },
         {
           "key": "i3",
-          "label": "Foraker John M.",
+          "label": "Barron Gerard",
           "met": true,
-          "detail": "See Remarks: $104K (10,000 sh) on 2026-11-16"
+          "detail": "Director, Chairman & CEO: $33K (20,000 sh) on 2026-11-25"
         },
         {
           "key": "i4",
-          "label": "Robb Walter E Iv",
+          "label": "Khama Sheila",
           "met": true,
-          "detail": "Director: $50K (4,664 sh) on 2026-11-16"
+          "detail": "Director: $9K (3,700 sh) on 2026-12-03"
         }
       ],
       "risks": [
-        "Buyers are directors or large holders only, no executive officers"
+        "Stock down 68% in a year: insiders may be buying a falling knife"
       ],
-      "analystRating": "Buy (9 analysts)",
-      "priceTarget": 13.0,
+      "analystRating": "Buy (5 analysts)",
+      "priceTarget": 8.75,
       "transactions": [
         {
-          "insider": "Garner Jennifer Anne",
-          "date": "2026-11-19",
-          "shares": 2000.0,
-          "price": 12.2136,
-          "value": 24427.2,
-          "accession": "0000905148-26-005096"
+          "insider": "Hess Michael Bernard",
+          "date": "2026-12-16",
+          "shares": 1000000.0,
+          "price": 1.8947,
+          "value": 1894700.0,
+          "accession": "0001628280-26-079828"
         },
         {
-          "insider": "Garner Jennifer Anne",
-          "date": "2026-11-18",
-          "shares": 8000.0,
-          "price": 11.698,
-          "value": 93584.0,
-          "accession": "0000905148-26-005096"
+          "insider": "Mallon Liam M",
+          "date": "2026-12-04",
+          "shares": 50000.0,
+          "price": 2.3095,
+          "value": 115475.0,
+          "accession": "0001104659-26-135238"
         },
         {
-          "insider": "Morris Scott James",
-          "date": "2026-11-18",
-          "shares": 12000.0,
-          "price": 11.81,
-          "value": 141720.0,
-          "accession": "0001623963-26-000005"
+          "insider": "Khama Sheila",
+          "date": "2026-12-03",
+          "shares": 3700.0,
+          "price": 2.52,
+          "value": 9324.0,
+          "accession": "0001628280-26-078171"
         },
         {
-          "insider": "Morris Scott James",
-          "date": "2026-11-17",
-          "shares": 8500.0,
-          "price": 11.81,
-          "value": 100385.0,
-          "accession": "0001623963-26-000003"
+          "insider": "Barron Gerard",
+          "date": "2026-11-25",
+          "shares": 20000.0,
+          "price": 1.67,
+          "value": 33400.0,
+          "accession": "0001104659-26-132347"
         },
         {
-          "insider": "PEIROS LARRY",
-          "date": "2026-11-16",
-          "shares": 27624.0,
-          "price": 10.9,
-          "value": 301101.60000000003,
-          "accession": "0001184042-26-000003"
-        },
-        {
-          "insider": "ROBB WALTER E IV",
-          "date": "2026-11-16",
-          "shares": 4664.0,
-          "price": 10.72,
-          "value": 49998.08,
-          "accession": "0001202538-26-000002"
-        },
-        {
-          "insider": "Foraker John M.",
-          "date": "2026-11-16",
-          "shares": 10000.0,
-          "price": 10.43,
-          "value": 104300.0,
-          "accession": "0001545600-26-000006"
+          "insider": "Karkar Andrei",
+          "date": "2026-11-24",
+          "shares": 500000.0,
+          "price": 1.61,
+          "value": 805000.0,
+          "accession": "0001104659-26-131894"
         }
       ],
       "sourceUrl": [
-        "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001696556&type=4&dateb=&owner=include&count=40",
-        "https://stockanalysis.com/stocks/ofrm/statistics/"
+        "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001798562&type=4&dateb=&owner=include&count=40",
+        "https://stockanalysis.com/stocks/tmc/statistics/"
       ],
-      "grades": {
-        "growth": "n/a",
-        "value": "B-",
-        "momentum": "C+",
-        "profitability": "D"
-      },
-      "gradeInputs": {
-        "growth": "0/2",
-        "value": "1/3",
-        "momentum": "2/3",
-        "profitability": "4/4"
-      },
       "metrics": {
         "revenueGrowthPct": null,
         "forwardPE": null,
         "peg": null,
         "epsGrowth3yPct": null,
-        "evSales": 1.21,
-        "grossMarginPct": 39.535,
-        "operatingMarginPct": -6.725,
-        "netMarginPct": -0.663,
-        "fcfMarginPct": -5.28,
-        "chg3mPct": -29.36,
-        "chg6mPct": -38.75,
-        "chg1yPct": null,
-        "relStrength1yPct": null,
-        "priceAsOf": "2026-12-11"
+        "evSales": null,
+        "grossMarginPct": null,
+        "operatingMarginPct": null,
+        "netMarginPct": null,
+        "fcfMarginPct": null,
+        "chg3mPct": -42.33,
+        "chg6mPct": -57.5,
+        "chg1yPct": -68.5,
+        "relStrength1yPct": -76.03,
+        "priceAsOf": "2026-12-18"
+      },
+      "grades": {
+        "growth": "n/a",
+        "value": "n/a",
+        "momentum": "F",
+        "profitability": "n/a"
+      },
+      "gradeInputs": {
+        "growth": "0/2",
+        "value": "0/3",
+        "momentum": "3/3",
+        "profitability": "0/4"
       }
     },
     {
       "company": "Solaris Energy Infrastructure Inc.",
       "ticker": "SEI",
       "sector": "Consumer Discretionary – Oil and Gas Field Machinery",
-      "price": 61.09,
-      "priceDate": "2026-12-11",
-      "marketCap": "$4.9B",
-      "forwardPE": 17.98,
+      "price": 70.74,
+      "priceDate": "2026-12-18",
+      "marketCap": "$5.7B",
+      "forwardPE": 20.81,
       "peg": "n/a",
       "revenueGrowth": "n/a",
-      "alsoIn": [],
+      "alsoIn": [
+        "Insider Buys"
+      ],
       "insiderCount": 5,
-      "totalBought": 771974.15,
-      "firstBuy": "2026-11-12",
+      "totalBought": 726650.25,
+      "firstBuy": "2026-11-19",
       "lastBuy": "2026-11-25",
       "keyFigures": [
         {
@@ -1293,15 +839,15 @@
         },
         {
           "label": "Total bought",
-          "value": "$772K"
+          "value": "$727K"
         },
         {
           "label": "Avg price paid",
-          "value": "$54.29"
+          "value": "$53.83"
         },
         {
           "label": "Buy dates",
-          "value": "2026-11-12 → 2026-11-25"
+          "value": "2026-11-19 → 2026-11-25"
         }
       ],
       "checklist": [
@@ -1327,7 +873,7 @@
           "key": "i3",
           "label": "Teague Aj",
           "met": true,
-          "detail": "Director: $108K (1,820 sh) on 2026-11-12, 2026-11-13, 2026-11-16, 2026-11-17, 2026-11-19, 2026-11-20, 2026-11-24, 2026-11-25"
+          "detail": "Director: $63K (1,100 sh) on 2026-11-19, 2026-11-20, 2026-11-24, 2026-11-25"
         },
         {
           "key": "i4",
@@ -1340,7 +886,7 @@
         "No data-driven red flags; insiders can still be wrong"
       ],
       "analystRating": "Strong Buy (14 analysts)",
-      "priceTarget": 107.77,
+      "priceTarget": 107.49,
       "transactions": [
         {
           "insider": "TEAGUE AJ",
@@ -1405,38 +951,6 @@
           "price": 61.9,
           "value": 10213.5,
           "accession": "0001628280-26-075235"
-        },
-        {
-          "insider": "TEAGUE AJ",
-          "date": "2026-11-17",
-          "shares": 165.0,
-          "price": 61.1,
-          "value": 10081.5,
-          "accession": "0001628280-26-075068"
-        },
-        {
-          "insider": "TEAGUE AJ",
-          "date": "2026-11-16",
-          "shares": 170.0,
-          "price": 60.0,
-          "value": 10200.0,
-          "accession": "0001628280-26-074185"
-        },
-        {
-          "insider": "TEAGUE AJ",
-          "date": "2026-11-13",
-          "shares": 230.0,
-          "price": 65.17,
-          "value": 14989.1,
-          "accession": "0001628280-26-074185"
-        },
-        {
-          "insider": "TEAGUE AJ",
-          "date": "2026-11-12",
-          "shares": 155.0,
-          "price": 64.86,
-          "value": 10053.3,
-          "accession": "0001628280-26-074185"
         }
       ],
       "sourceUrl": [
@@ -1444,10 +958,10 @@
         "https://stockanalysis.com/stocks/sei/statistics/"
       ],
       "grades": {
-        "growth": "A+",
+        "growth": "A",
         "value": "F",
-        "momentum": "A",
-        "profitability": "C-"
+        "momentum": "A-",
+        "profitability": "D+"
       },
       "gradeInputs": {
         "growth": "1/2",
@@ -1457,36 +971,36 @@
       },
       "metrics": {
         "revenueGrowthPct": null,
-        "forwardPE": 17.98,
+        "forwardPE": 20.81,
         "peg": null,
-        "epsGrowth3yPct": 70.87,
-        "evSales": 7.61,
+        "epsGrowth3yPct": 73.24,
+        "evSales": 8.44,
         "grossMarginPct": 49.789,
         "operatingMarginPct": 23.099,
         "netMarginPct": 7.995,
         "fcfMarginPct": -113.51,
-        "chg3mPct": -9.39,
-        "chg6mPct": -19.66,
-        "chg1yPct": 12.96,
-        "relStrength1yPct": 10.62,
-        "priceAsOf": "2026-12-11"
+        "chg3mPct": 1.55,
+        "chg6mPct": -14.65,
+        "chg1yPct": 64.28,
+        "relStrength1yPct": 56.75,
+        "priceAsOf": "2026-12-18"
       }
     },
     {
-      "company": "Community West Bancshares",
-      "ticker": "CWBC",
-      "sector": "Finance – Major Banks",
-      "price": 22.14,
-      "priceDate": "2026-12-11",
-      "marketCap": "$601M",
-      "forwardPE": 7.64,
+      "company": "CrossAmerica Partners LP Common Units representing limited partner interests",
+      "ticker": "CAPL",
+      "sector": "Energy – Oil Refining/Marketing",
+      "price": 16.51,
+      "priceDate": "2026-12-18",
+      "marketCap": "$630M",
+      "forwardPE": 14.74,
       "peg": "n/a",
       "revenueGrowth": "n/a",
       "alsoIn": [],
       "insiderCount": 5,
-      "totalBought": 702187.25,
-      "firstBuy": "2026-11-18",
-      "lastBuy": "2026-12-03",
+      "totalBought": 693294.15,
+      "firstBuy": "2026-12-11",
+      "lastBuy": "2026-12-16",
       "keyFigures": [
         {
           "label": "Insiders buying",
@@ -1494,29 +1008,200 @@
         },
         {
           "label": "Total bought",
-          "value": "$702K"
+          "value": "$693K"
         },
         {
           "label": "Avg price paid",
-          "value": "$24.11"
+          "value": "$15.79"
         },
         {
           "label": "Buy dates",
-          "value": "2026-11-18 → 2026-12-03"
+          "value": "2026-12-11 → 2026-12-16"
         }
       ],
       "checklist": [
         {
           "key": "i0",
-          "label": "Gill Jagroop",
+          "label": "Topper Joseph V. Jr.",
           "met": true,
-          "detail": "Director: $450K (18,500 sh) on 2026-11-18, 2026-12-02"
+          "detail": "Director, 10% owner: $480K (30,570 sh) on 2026-12-14, 2026-12-15, 2026-12-16"
         },
         {
           "key": "i1",
+          "label": "Valosky Kenneth G",
+          "met": true,
+          "detail": "Director: $97K (6,025 sh) on 2026-12-15"
+        },
+        {
+          "key": "i2",
+          "label": "Kim Mickey",
+          "met": true,
+          "detail": "Director: $95K (6,000 sh) on 2026-12-15"
+        },
+        {
+          "key": "i3",
+          "label": "Gannon Justin A.",
+          "met": true,
+          "detail": "Director: $15K (1,000 sh) on 2026-12-15"
+        },
+        {
+          "key": "i4",
+          "label": "Kelso Thomas E",
+          "met": true,
+          "detail": "Director: $5K (320 sh) on 2026-12-11"
+        }
+      ],
+      "risks": [
+        "Buyers are directors or large holders only, no executive officers"
+      ],
+      "analystRating": "n/a (0 analysts)",
+      "priceTarget": null,
+      "transactions": [
+        {
+          "insider": "Topper Joseph V. Jr.",
+          "date": "2026-12-16",
+          "shares": 2000.0,
+          "price": 15.95,
+          "value": 31900.0,
+          "accession": "0001556587-26-000004"
+        },
+        {
+          "insider": "Topper Joseph V. Jr.",
+          "date": "2026-12-15",
+          "shares": 16448.0,
+          "price": 15.71,
+          "value": 258398.08000000002,
+          "accession": "0001556587-26-000004"
+        },
+        {
+          "insider": "Gannon Justin A.",
+          "date": "2026-12-15",
+          "shares": 1000.0,
+          "price": 15.28,
+          "value": 15280.0,
+          "accession": "0001620942-26-000002"
+        },
+        {
+          "insider": "Kim Mickey",
+          "date": "2026-12-15",
+          "shares": 3000.0,
+          "price": 16.0,
+          "value": 48000.0,
+          "accession": "0001711202-26-000002"
+        },
+        {
+          "insider": "Kim Mickey",
+          "date": "2026-12-15",
+          "shares": 3000.0,
+          "price": 15.75,
+          "value": 47250.0,
+          "accession": "0001711202-26-000002"
+        },
+        {
+          "insider": "Valosky Kenneth G",
+          "date": "2026-12-15",
+          "shares": 6025.0,
+          "price": 16.166,
+          "value": 97400.15000000001,
+          "accession": "0001794950-26-000002"
+        },
+        {
+          "insider": "Topper Joseph V. Jr.",
+          "date": "2026-12-14",
+          "shares": 12122.0,
+          "price": 15.68,
+          "value": 190072.96,
+          "accession": "0001556587-26-000002"
+        },
+        {
+          "insider": "Kelso Thomas E",
+          "date": "2026-12-11",
+          "shares": 320.0,
+          "price": 15.603,
+          "value": 4992.96,
+          "accession": "0001964243-26-000002"
+        }
+      ],
+      "sourceUrl": [
+        "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001538849&type=4&dateb=&owner=include&count=40",
+        "https://stockanalysis.com/stocks/capl/statistics/"
+      ],
+      "metrics": {
+        "revenueGrowthPct": null,
+        "forwardPE": 14.74,
+        "peg": null,
+        "epsGrowth3yPct": 168.94,
+        "evSales": 0.38,
+        "grossMarginPct": 11.052,
+        "operatingMarginPct": 2.736,
+        "netMarginPct": 1.331,
+        "fcfMarginPct": 2.372,
+        "chg3mPct": -24.75,
+        "chg6mPct": -25.02,
+        "chg1yPct": -21.46,
+        "relStrength1yPct": -28.99,
+        "priceAsOf": "2026-12-18"
+      },
+      "grades": {
+        "growth": "A+",
+        "value": "C+",
+        "momentum": "D",
+        "profitability": "D-"
+      },
+      "gradeInputs": {
+        "growth": "1/2",
+        "value": "2/3",
+        "momentum": "3/3",
+        "profitability": "4/4"
+      }
+    },
+    {
+      "company": "Community West Bancshares",
+      "ticker": "CWBC",
+      "sector": "Finance – Major Banks",
+      "price": 21.79,
+      "priceDate": "2026-12-18",
+      "marketCap": "$591M",
+      "forwardPE": 7.52,
+      "peg": "n/a",
+      "revenueGrowth": "n/a",
+      "alsoIn": [
+        "Insider Buys"
+      ],
+      "insiderCount": 5,
+      "totalBought": 519469.25,
+      "firstBuy": "2026-11-19",
+      "lastBuy": "2026-12-15",
+      "keyFigures": [
+        {
+          "label": "Insiders buying",
+          "value": "5"
+        },
+        {
+          "label": "Total bought",
+          "value": "$519K"
+        },
+        {
+          "label": "Avg price paid",
+          "value": "$23.47"
+        },
+        {
+          "label": "Buy dates",
+          "value": "2026-11-19 → 2026-12-15"
+        }
+      ],
+      "checklist": [
+        {
+          "key": "i0",
           "label": "Bartlein Robert",
           "met": true,
-          "detail": "Director: $238K (10,000 sh) on 2026-11-19, 2026-12-01, 2026-12-03"
+          "detail": "Director: $349K (15,000 sh) on 2026-11-19, 2026-12-01, 2026-12-03, 2026-12-08, 2026-12-14, 2026-12-15"
+        },
+        {
+          "key": "i1",
+          "label": "Gill Jagroop",
+          "met": true,
+          "detail": "Director: $156K (6,500 sh) on 2026-12-02"
         },
         {
           "key": "i2",
@@ -1541,8 +1226,32 @@
         "No data-driven red flags; insiders can still be wrong"
       ],
       "analystRating": "Buy (6 analysts)",
-      "priceTarget": 30.1,
+      "priceTarget": 29.9,
       "transactions": [
+        {
+          "insider": "BARTLEIN ROBERT",
+          "date": "2026-12-15",
+          "shares": 1000.0,
+          "price": 21.4,
+          "value": 21400.0,
+          "accession": "0001628280-26-079388"
+        },
+        {
+          "insider": "BARTLEIN ROBERT",
+          "date": "2026-12-14",
+          "shares": 2000.0,
+          "price": 21.9,
+          "value": 43800.0,
+          "accession": "0001628280-26-078846"
+        },
+        {
+          "insider": "BARTLEIN ROBERT",
+          "date": "2026-12-08",
+          "shares": 2000.0,
+          "price": 23.035,
+          "value": 46070.0,
+          "accession": "0001628280-26-077908"
+        },
         {
           "insider": "BARTLEIN ROBERT",
           "date": "2026-12-03",
@@ -1638,14 +1347,6 @@
           "price": 24.6,
           "value": 24600.0,
           "accession": "0001628280-26-075277"
-        },
-        {
-          "insider": "GILL JAGROOP",
-          "date": "2026-11-18",
-          "shares": 12000.0,
-          "price": 24.499,
-          "value": 293988.0,
-          "accession": "0001628280-26-075017"
         }
       ],
       "sourceUrl": [
@@ -1653,10 +1354,10 @@
         "https://stockanalysis.com/stocks/cwbc/statistics/"
       ],
       "grades": {
-        "growth": "C-",
-        "value": "C-",
-        "momentum": "A-",
-        "profitability": "A"
+        "growth": "C",
+        "value": "C",
+        "momentum": "B",
+        "profitability": "A-"
       },
       "gradeInputs": {
         "growth": "1/2",
@@ -1666,175 +1367,245 @@
       },
       "metrics": {
         "revenueGrowthPct": null,
-        "forwardPE": 7.64,
+        "forwardPE": 7.52,
         "peg": null,
-        "epsGrowth3yPct": 15.77,
-        "evSales": 3.04,
+        "epsGrowth3yPct": 15.61,
+        "evSales": 2.98,
         "grossMarginPct": 100.0,
         "operatingMarginPct": 40.521,
         "netMarginPct": 18.856,
         "fcfMarginPct": 29.956,
-        "chg3mPct": -15.46,
-        "chg6mPct": -13.01,
-        "chg1yPct": -6.82,
-        "relStrength1yPct": -9.16,
-        "priceAsOf": "2026-12-11"
+        "chg3mPct": -16.35,
+        "chg6mPct": -13.5,
+        "chg1yPct": -6.52,
+        "relStrength1yPct": -14.05,
+        "priceAsOf": "2026-12-18"
       }
     },
     {
-      "company": "Eaton Corporation PLC",
-      "ticker": "ETN",
-      "sector": "Technology – Industrial Machinery/Components",
-      "price": 320.37,
-      "priceDate": "2026-12-11",
-      "marketCap": "$124.5B",
-      "forwardPE": 19.99,
-      "peg": 1.78,
+      "company": "Bankwell Financial Group Inc.",
+      "ticker": "BWFG",
+      "sector": "Finance – Major Banks",
+      "price": 63.26,
+      "priceDate": "2026-12-18",
+      "marketCap": "$492M",
+      "forwardPE": 9.6,
+      "peg": "n/a",
       "revenueGrowth": "n/a",
       "alsoIn": [],
-      "insiderCount": 4,
-      "totalBought": 820479.2,
-      "firstBuy": "2026-11-16",
-      "lastBuy": "2026-11-25",
+      "insiderCount": 5,
+      "totalBought": 275474.03,
+      "firstBuy": "2026-11-20",
+      "lastBuy": "2026-12-04",
       "keyFigures": [
         {
           "label": "Insiders buying",
-          "value": "4"
+          "value": "5"
         },
         {
           "label": "Total bought",
-          "value": "$820K"
+          "value": "$275K"
         },
         {
           "label": "Avg price paid",
-          "value": "$315.57"
+          "value": "$67.93"
         },
         {
           "label": "Buy dates",
-          "value": "2026-11-16 → 2026-11-25"
+          "value": "2026-11-20 → 2026-12-04"
         }
       ],
       "checklist": [
         {
           "key": "i0",
-          "label": "Trabacchin Andrea",
+          "label": "Seidman Lawrence B",
           "met": true,
-          "detail": "See Remarks below.: $504K (1,650 sh) on 2026-11-25"
+          "detail": "Director, 10% owner: $192K (2,833 sh) on 2026-11-20, 2026-12-04"
         },
         {
           "key": "i1",
-          "label": "Foster David B",
+          "label": "Dale Eric J",
           "met": true,
-          "detail": "See Remarks below.: $118K (350 sh) on 2026-11-16, 2026-11-20"
+          "detail": "Director: $36K (526 sh) on 2026-12-04"
         },
         {
           "key": "i2",
-          "label": "Johnson Gerald",
+          "label": "Porto Carl M",
           "met": true,
-          "detail": "Director: $102K (300 sh) on 2026-11-16"
+          "detail": "Director: $22K (324 sh) on 2026-12-04"
         },
         {
           "key": "i3",
-          "label": "Ruiz Sternadt Paulo",
+          "label": "Dunne Jeffrey R",
           "met": true,
-          "detail": "Director, See Remarks below.: $97K (300 sh) on 2026-11-20"
+          "detail": "Director: $18K (258 sh) on 2026-12-04"
+        },
+        {
+          "key": "i4",
+          "label": "Drexler Blake S",
+          "met": true,
+          "detail": "Director: $8K (114 sh) on 2026-12-04"
         }
       ],
       "risks": [
         "Buyers are directors or large holders only, no executive officers"
       ],
-      "analystRating": "Buy (28 analysts)",
-      "priceTarget": 456.85,
+      "analystRating": "Hold (3 analysts)",
+      "priceTarget": 76.0,
       "transactions": [
         {
-          "insider": "Trabacchin Andrea",
-          "date": "2026-11-25",
-          "shares": 1650.0,
-          "price": 305.61,
-          "value": 504256.5,
-          "accession": "0001104659-26-132815"
+          "insider": "SEIDMAN LAWRENCE B",
+          "date": "2026-12-04",
+          "shares": 263.0,
+          "price": 67.99,
+          "value": 17881.37,
+          "accession": "0001026081-26-000028"
         },
         {
-          "insider": "Foster David B",
+          "insider": "SEIDMAN LAWRENCE B",
+          "date": "2026-12-04",
+          "shares": 96.0,
+          "price": 68.09,
+          "value": 6536.64,
+          "accession": "0001026081-26-000028"
+        },
+        {
+          "insider": "Dunne Jeffrey R",
+          "date": "2026-12-04",
+          "shares": 258.0,
+          "price": 67.99,
+          "value": 17541.42,
+          "accession": "0001505732-26-000118"
+        },
+        {
+          "insider": "Drexler Blake S",
+          "date": "2026-12-04",
+          "shares": 114.0,
+          "price": 67.99,
+          "value": 7750.86,
+          "accession": "0001505732-26-000120"
+        },
+        {
+          "insider": "Dale Eric J",
+          "date": "2026-12-04",
+          "shares": 526.0,
+          "price": 67.99,
+          "value": 35762.74,
+          "accession": "0001505732-26-000122"
+        },
+        {
+          "insider": "Porto Carl M",
+          "date": "2026-12-04",
+          "shares": 324.0,
+          "price": 67.99,
+          "value": 22028.76,
+          "accession": "0001505732-26-000124"
+        },
+        {
+          "insider": "SEIDMAN LAWRENCE B",
           "date": "2026-11-20",
-          "shares": 150.0,
-          "price": 323.6,
-          "value": 48540.0,
-          "accession": "0001104659-26-131074"
+          "shares": 654.0,
+          "price": 67.88,
+          "value": 44393.52,
+          "accession": "0001628280-26-075380"
         },
         {
-          "insider": "RUIZ STERNADT PAULO",
+          "insider": "SEIDMAN LAWRENCE B",
           "date": "2026-11-20",
-          "shares": 300.0,
-          "price": 322.63,
-          "value": 96789.0,
-          "accession": "0001104659-26-131076"
+          "shares": 414.0,
+          "price": 67.88,
+          "value": 28102.32,
+          "accession": "0001628280-26-075380"
         },
         {
-          "insider": "Foster David B",
-          "date": "2026-11-16",
-          "shares": 200.0,
-          "price": 346.24,
-          "value": 69248.0,
-          "accession": "0001104659-26-129065"
+          "insider": "SEIDMAN LAWRENCE B",
+          "date": "2026-11-20",
+          "shares": 518.0,
+          "price": 67.88,
+          "value": 35161.84,
+          "accession": "0001628280-26-075380"
         },
         {
-          "insider": "Johnson Gerald",
-          "date": "2026-11-16",
-          "shares": 300.0,
-          "price": 338.819,
-          "value": 101645.70000000001,
-          "accession": "0001104659-26-129068"
+          "insider": "SEIDMAN LAWRENCE B",
+          "date": "2026-11-20",
+          "shares": 386.0,
+          "price": 67.88,
+          "value": 26201.679999999997,
+          "accession": "0001628280-26-075380"
+        },
+        {
+          "insider": "SEIDMAN LAWRENCE B",
+          "date": "2026-11-20",
+          "shares": 398.0,
+          "price": 67.88,
+          "value": 27016.239999999998,
+          "accession": "0001628280-26-075380"
+        },
+        {
+          "insider": "SEIDMAN LAWRENCE B",
+          "date": "2026-11-20",
+          "shares": 75.0,
+          "price": 67.88,
+          "value": 5091.0,
+          "accession": "0001628280-26-075380"
+        },
+        {
+          "insider": "SEIDMAN LAWRENCE B",
+          "date": "2026-11-20",
+          "shares": 29.0,
+          "price": 69.16,
+          "value": 2005.6399999999999,
+          "accession": "0001628280-26-075380"
         }
       ],
       "sourceUrl": [
-        "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001551182&type=4&dateb=&owner=include&count=40",
-        "https://stockanalysis.com/stocks/etn/statistics/"
+        "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001505732&type=4&dateb=&owner=include&count=40",
+        "https://stockanalysis.com/stocks/bwfg/statistics/"
       ],
+      "metrics": {
+        "revenueGrowthPct": null,
+        "forwardPE": 9.6,
+        "peg": null,
+        "epsGrowth3yPct": 15.56,
+        "evSales": 3.31,
+        "grossMarginPct": 100.0,
+        "operatingMarginPct": 49.523,
+        "netMarginPct": 35.261,
+        "fcfMarginPct": 28.504,
+        "chg3mPct": -5.24,
+        "chg6mPct": 12.6,
+        "chg1yPct": 22.98,
+        "relStrength1yPct": 15.45,
+        "priceAsOf": "2026-12-18"
+      },
       "grades": {
-        "growth": "C",
-        "value": "F",
-        "momentum": "B+",
-        "profitability": "B"
+        "growth": "D+",
+        "value": "D+",
+        "momentum": "A",
+        "profitability": "A+"
       },
       "gradeInputs": {
         "growth": "1/2",
-        "value": "3/3",
+        "value": "2/3",
         "momentum": "3/3",
         "profitability": "4/4"
-      },
-      "metrics": {
-        "revenueGrowthPct": null,
-        "forwardPE": 19.99,
-        "peg": 1.78,
-        "epsGrowth3yPct": 16.46,
-        "evSales": 4.52,
-        "grossMarginPct": 35.155,
-        "operatingMarginPct": 17.721,
-        "netMarginPct": 12.184,
-        "fcfMarginPct": 11.865,
-        "chg3mPct": -24.68,
-        "chg6mPct": -18.61,
-        "chg1yPct": -8.56,
-        "relStrength1yPct": -10.9,
-        "priceAsOf": "2026-12-11"
       }
     },
     {
-      "company": "CorMedix Inc.",
-      "ticker": "CRMD",
-      "sector": "Health Care – Biotechnology: Pharmaceutical Preparations",
-      "price": 5.31,
-      "priceDate": "2026-12-11",
-      "marketCap": "$422M",
+      "company": "Borr Drilling Limited",
+      "ticker": "BORR",
+      "sector": "Energy – Oil & Gas Production",
+      "price": 4.87,
+      "priceDate": "2026-12-18",
+      "marketCap": "$1.5B",
       "forwardPE": "n/a",
       "peg": "n/a",
       "revenueGrowth": "n/a",
       "alsoIn": [],
       "insiderCount": 4,
-      "totalBought": 588195.0,
-      "firstBuy": "2026-11-13",
-      "lastBuy": "2026-11-19",
+      "totalBought": 37804650.0,
+      "firstBuy": "2026-11-20",
+      "lastBuy": "2026-12-17",
       "keyFigures": [
         {
           "label": "Insiders buying",
@@ -1842,94 +1613,273 @@
         },
         {
           "label": "Total bought",
-          "value": "$588K"
+          "value": "$37.8M"
         },
         {
           "label": "Avg price paid",
-          "value": "$4.84"
+          "value": "$3.35"
         },
         {
           "label": "Buy dates",
-          "value": "2026-11-13 → 2026-11-19"
+          "value": "2026-11-20 → 2026-12-17"
         }
       ],
       "checklist": [
         {
           "key": "i0",
-          "label": "Todisco Joseph",
+          "label": "Troim Tor Olav",
           "met": true,
-          "detail": "Director, Chief Executive Officer: $391K (80,000 sh) on 2026-11-13"
+          "detail": "Director: $36.5M (10,500,000 sh) on 2026-11-20, 2026-11-24, 2026-11-27"
         },
         {
           "key": "i1",
-          "label": "Kaplan Myron",
+          "label": "Vaaler Magnus",
           "met": true,
-          "detail": "Director: $122K (25,000 sh) on 2026-11-16"
+          "detail": "Chief Financial Officer: $913K (550,000 sh) on 2026-12-09"
         },
         {
           "key": "i2",
-          "label": "Lefkowitz Steven W",
+          "label": "Snowling Harvey Edward",
           "met": true,
-          "detail": "Director: $52K (11,500 sh) on 2026-11-18"
+          "detail": "Chief Operating Officer: $249K (150,000 sh) on 2026-12-17"
         },
         {
           "key": "i3",
-          "label": "Blum Susan",
+          "label": "Mawjee Jehan",
           "met": true,
-          "detail": "Chief Financial Officer: $23K (5,000 sh) on 2026-11-19"
+          "detail": "Chief Accounting Officer: $166K (100,000 sh) on 2026-12-16, 2026-12-17"
         }
       ],
       "risks": [
-        "Stock down 54% in a year: insiders may be buying a falling knife"
+        "One insider (Troim Tor Olav) accounts for 96% of the dollars"
       ],
-      "analystRating": "Buy (5 analysts)",
-      "priceTarget": 13.8,
+      "analystRating": "Buy (8 analysts)",
+      "priceTarget": 4.44,
       "transactions": [
         {
-          "insider": "Blum Susan",
-          "date": "2026-11-19",
-          "shares": 5000.0,
-          "price": 4.58,
-          "value": 22900.0,
-          "accession": "0001213900-26-122769"
+          "insider": "Mawjee Jehan",
+          "date": "2026-12-17",
+          "shares": 50000.0,
+          "price": 1.66,
+          "value": 83000.0,
+          "accession": "0001628280-26-080296"
         },
         {
-          "insider": "Lefkowitz Steven W",
-          "date": "2026-11-18",
-          "shares": 11500.0,
-          "price": 4.53,
-          "value": 52095.0,
-          "accession": "0001213900-26-122587"
+          "insider": "Snowling Harvey Edward",
+          "date": "2026-12-17",
+          "shares": 150000.0,
+          "price": 1.66,
+          "value": 249000.0,
+          "accession": "0001628280-26-080305"
         },
         {
-          "insider": "Kaplan Myron",
-          "date": "2026-11-16",
-          "shares": 25000.0,
-          "price": 4.88,
-          "value": 122000.0,
-          "accession": "0001213900-26-121895"
+          "insider": "Mawjee Jehan",
+          "date": "2026-12-16",
+          "shares": 50000.0,
+          "price": 1.66,
+          "value": 83000.0,
+          "accession": "0001628280-26-080296"
         },
         {
-          "insider": "Todisco Joseph",
-          "date": "2026-11-13",
-          "shares": 80000.0,
-          "price": 4.89,
-          "value": 391200.0,
-          "accession": "0001213900-26-120120"
+          "insider": "Vaaler Magnus",
+          "date": "2026-12-09",
+          "shares": 550000.0,
+          "price": 1.66,
+          "value": 913000.0,
+          "accession": "0001628280-26-078546"
+        },
+        {
+          "insider": "Troim Tor Olav",
+          "date": "2026-11-27",
+          "shares": 500000.0,
+          "price": 4.1757,
+          "value": 2087850.0,
+          "accession": "0001628280-26-076150"
+        },
+        {
+          "insider": "Troim Tor Olav",
+          "date": "2026-11-24",
+          "shares": 1000000.0,
+          "price": 3.9373,
+          "value": 3937300.0,
+          "accession": "0001628280-26-075874"
+        },
+        {
+          "insider": "Troim Tor Olav",
+          "date": "2026-11-20",
+          "shares": 9000000.0,
+          "price": 3.3835,
+          "value": 30451500.0,
+          "accession": "0001628280-26-075382"
         }
       ],
       "sourceUrl": [
-        "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001410098&type=4&dateb=&owner=include&count=40",
-        "https://stockanalysis.com/stocks/crmd/statistics/"
+        "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001715497&type=4&dateb=&owner=include&count=40",
+        "https://stockanalysis.com/stocks/borr/statistics/"
       ],
+      "metrics": {
+        "revenueGrowthPct": null,
+        "forwardPE": null,
+        "peg": null,
+        "epsGrowth3yPct": -6.14,
+        "evSales": 3.79,
+        "grossMarginPct": 38.98,
+        "operatingMarginPct": 14.813,
+        "netMarginPct": -30.954,
+        "fcfMarginPct": -16.21,
+        "chg3mPct": 9.19,
+        "chg6mPct": 15.4,
+        "chg1yPct": 27.49,
+        "relStrength1yPct": 19.96,
+        "priceAsOf": "2026-12-18"
+      },
       "grades": {
         "growth": "F",
-        "value": "B+",
-        "momentum": "C-",
-        "profitability": "A+"
+        "value": "F",
+        "momentum": "A+",
+        "profitability": "F"
       },
       "gradeInputs": {
         "growth": "1/2",
+        "value": "1/3",
+        "momentum": "3/3",
+        "profitability": "4/4"
+      }
+    },
+    {
+      "company": "Chiron Real Estate Inc.",
+      "ticker": "XRN",
+      "sector": "Real Estate – Real Estate Investment Trusts",
+      "price": 38.54,
+      "priceDate": "2026-12-18",
+      "marketCap": "$528M",
+      "forwardPE": "n/a",
+      "peg": "n/a",
+      "revenueGrowth": "n/a",
+      "alsoIn": [],
+      "insiderCount": 4,
+      "totalBought": 1535027.41,
+      "firstBuy": "2026-12-02",
+      "lastBuy": "2026-12-14",
+      "keyFigures": [
+        {
+          "label": "Insiders buying",
+          "value": "4"
+        },
+        {
+          "label": "Total bought",
+          "value": "$1.5M"
+        },
+        {
+          "label": "Avg price paid",
+          "value": "$32.53"
+        },
+        {
+          "label": "Buy dates",
+          "value": "2026-12-02 → 2026-12-14"
+        }
+      ],
+      "checklist": [
+        {
+          "key": "i0",
+          "label": "Fitzgerald Charles",
+          "met": true,
+          "detail": "Director: $1.3M (40,125 sh) on 2026-12-02, 2026-12-03"
+        },
+        {
+          "key": "i1",
+          "label": "Hawkins Philip L",
+          "met": true,
+          "detail": "Director: $101K (3,060 sh) on 2026-12-03, 2026-12-14"
+        },
+        {
+          "key": "i2",
+          "label": "Decker Mark Okey Jr",
+          "met": true,
+          "detail": "Director, CEO and President: $97K (3,000 sh) on 2026-12-02"
+        },
+        {
+          "key": "i3",
+          "label": "Whitlock Matthew Fitzsimmons",
+          "met": true,
+          "detail": "Chief Investment Officer: $34K (1,000 sh) on 2026-12-04"
+        }
+      ],
+      "risks": [
+        "One insider (Fitzgerald Charles) accounts for 85% of the dollars"
+      ],
+      "analystRating": "Buy (9 analysts)",
+      "priceTarget": 40.14,
+      "transactions": [
+        {
+          "insider": "HAWKINS PHILIP L",
+          "date": "2026-12-14",
+          "shares": 31.0,
+          "price": 35.5762,
+          "value": 1102.8622,
+          "accession": "0001628280-26-079783"
+        },
+        {
+          "insider": "Whitlock Matthew Fitzsimmons",
+          "date": "2026-12-04",
+          "shares": 1000.0,
+          "price": 33.53,
+          "value": 33530.0,
+          "accession": "0001628280-26-077496"
+        },
+        {
+          "insider": "Fitzgerald Charles",
+          "date": "2026-12-03",
+          "shares": 9125.0,
+          "price": 32.79,
+          "value": 299208.75,
+          "accession": "0001628280-26-077486"
+        },
+        {
+          "insider": "HAWKINS PHILIP L",
+          "date": "2026-12-03",
+          "shares": 3029.0,
+          "price": 32.8171,
+          "value": 99402.99590000001,
+          "accession": "0001628280-26-077715"
+        },
+        {
+          "insider": "Decker Mark Okey Jr",
+          "date": "2026-12-02",
+          "shares": 3000.0,
+          "price": 32.1838,
+          "value": 96551.4,
+          "accession": "0001628280-26-077478"
+        },
+        {
+          "insider": "Fitzgerald Charles",
+          "date": "2026-12-02",
+          "shares": 30930.0,
+          "price": 32.4286,
+          "value": 1003016.5980000001,
+          "accession": "0001628280-26-077486"
+        },
+        {
+          "insider": "Fitzgerald Charles",
+          "date": "2026-12-02",
+          "shares": 70.0,
+          "price": 31.64,
+          "value": 2214.8,
+          "accession": "0001628280-26-077486"
+        }
+      ],
+      "sourceUrl": [
+        "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001533615&type=4&dateb=&owner=include&count=40",
+        "https://stockanalysis.com/stocks/xrn/statistics/"
+      ],
+      "grades": {
+        "growth": "n/a",
+        "value": "F",
+        "momentum": "A",
+        "profitability": "B"
+      },
+      "gradeInputs": {
+        "growth": "0/2",
         "value": "1/3",
         "momentum": "3/3",
         "profitability": "4/4"
@@ -1938,30 +1888,463 @@
         "revenueGrowthPct": null,
         "forwardPE": null,
         "peg": null,
-        "epsGrowth3yPct": -8.02,
-        "evSales": 0.52,
-        "grossMarginPct": 87.42,
-        "operatingMarginPct": 41.037,
-        "netMarginPct": 15.488,
-        "fcfMarginPct": 74.633,
-        "chg3mPct": -32.14,
-        "chg6mPct": -40.74,
-        "chg1yPct": -54.77,
-        "relStrength1yPct": -57.11,
-        "priceAsOf": "2026-12-11"
+        "epsGrowth3yPct": null,
+        "evSales": 7.44,
+        "grossMarginPct": 100.0,
+        "operatingMarginPct": 20.734,
+        "netMarginPct": 36.695,
+        "fcfMarginPct": -134.52,
+        "chg3mPct": 7.32,
+        "chg6mPct": 9.8,
+        "chg1yPct": 9.55,
+        "relStrength1yPct": 2.02,
+        "priceAsOf": "2026-12-18"
+      }
+    },
+    {
+      "company": "Webull Corporation",
+      "ticker": "BULL",
+      "sector": "Finance – Investment Bankers/Brokers/Service",
+      "price": 4.0,
+      "priceDate": "2026-12-18",
+      "marketCap": "$2.2B",
+      "forwardPE": 11.94,
+      "peg": "n/a",
+      "revenueGrowth": "n/a",
+      "alsoIn": [],
+      "insiderCount": 4,
+      "totalBought": 960475.9,
+      "firstBuy": "2026-11-23",
+      "lastBuy": "2026-12-09",
+      "keyFigures": [
+        {
+          "label": "Insiders buying",
+          "value": "4"
+        },
+        {
+          "label": "Total bought",
+          "value": "$960K"
+        },
+        {
+          "label": "Avg price paid",
+          "value": "$3.98"
+        },
+        {
+          "label": "Buy dates",
+          "value": "2026-11-23 → 2026-12-09"
+        }
+      ],
+      "checklist": [
+        {
+          "key": "i0",
+          "label": "Wang Anquan",
+          "met": true,
+          "detail": "Director, Chief Executive Officer, 10% owner: $778K (200,000 sh) on 2026-12-09"
+        },
+        {
+          "key": "i1",
+          "label": "Wang Haichen",
+          "met": true,
+          "detail": "Director, Chief Financial Officer: $90K (20,000 sh) on 2026-11-23"
+        },
+        {
+          "key": "i2",
+          "label": "Denier Anthony Michael",
+          "met": true,
+          "detail": "Director, President: $71K (16,250 sh) on 2026-11-23, 2026-11-24, 2026-11-30, 2026-12-01"
+        },
+        {
+          "key": "i3",
+          "label": "James Benjamin Worthy",
+          "met": true,
+          "detail": "Director, General Counsel: $22K (5,000 sh) on 2026-11-23"
+        }
+      ],
+      "risks": [
+        "One insider (Wang Anquan) accounts for 81% of the dollars",
+        "Stock down 52% in a year: insiders may be buying a falling knife"
+      ],
+      "analystRating": "Strong Buy (4 analysts)",
+      "priceTarget": 9.75,
+      "transactions": [
+        {
+          "insider": "Wang Anquan",
+          "date": "2026-12-09",
+          "shares": 200000.0,
+          "price": 3.8875,
+          "value": 777500.0,
+          "accession": "0002061858-26-000009"
+        },
+        {
+          "insider": "Denier Anthony Michael",
+          "date": "2026-12-01",
+          "shares": 430.0,
+          "price": 4.3023,
+          "value": 1849.9889999999998,
+          "accession": "0002093121-26-000012"
+        },
+        {
+          "insider": "Denier Anthony Michael",
+          "date": "2026-11-30",
+          "shares": 820.0,
+          "price": 4.0944,
+          "value": 3357.4080000000004,
+          "accession": "0002093121-26-000012"
+        },
+        {
+          "insider": "Denier Anthony Michael",
+          "date": "2026-11-24",
+          "shares": 5000.0,
+          "price": 4.2263,
+          "value": 21131.5,
+          "accession": "0002093121-26-000011"
+        },
+        {
+          "insider": "James Benjamin Worthy",
+          "date": "2026-11-23",
+          "shares": 5000.0,
+          "price": 4.39,
+          "value": 21950.0,
+          "accession": "0002092820-26-000004"
+        },
+        {
+          "insider": "Denier Anthony Michael",
+          "date": "2026-11-23",
+          "shares": 10000.0,
+          "price": 4.4687,
+          "value": 44687.0,
+          "accession": "0002093121-26-000010"
+        },
+        {
+          "insider": "Wang Haichen",
+          "date": "2026-11-23",
+          "shares": 20000.0,
+          "price": 4.5,
+          "value": 90000.0,
+          "accession": "0002093135-26-000006"
+        }
+      ],
+      "sourceUrl": [
+        "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001866364&type=4&dateb=&owner=include&count=40",
+        "https://stockanalysis.com/stocks/bull/statistics/"
+      ],
+      "metrics": {
+        "revenueGrowthPct": null,
+        "forwardPE": 11.94,
+        "peg": null,
+        "epsGrowth3yPct": null,
+        "evSales": null,
+        "grossMarginPct": 76.702,
+        "operatingMarginPct": 13.926,
+        "netMarginPct": 5.015,
+        "fcfMarginPct": 4.793,
+        "chg3mPct": -51.52,
+        "chg6mPct": -43.5,
+        "chg1yPct": -51.75,
+        "relStrength1yPct": -59.28,
+        "priceAsOf": "2026-12-18"
+      },
+      "grades": {
+        "growth": "n/a",
+        "value": "D",
+        "momentum": "F",
+        "profitability": "C"
+      },
+      "gradeInputs": {
+        "growth": "0/2",
+        "value": "1/3",
+        "momentum": "3/3",
+        "profitability": "4/4"
+      }
+    },
+    {
+      "company": "Suncrete Inc.",
+      "ticker": "RMIX",
+      "sector": "Industrials – Building Materials",
+      "price": 6.49,
+      "priceDate": "2026-12-18",
+      "marketCap": "$489M",
+      "forwardPE": 194.9,
+      "peg": "n/a",
+      "revenueGrowth": "n/a",
+      "alsoIn": [
+        "Insider Buys"
+      ],
+      "insiderCount": 4,
+      "totalBought": 878755.52,
+      "firstBuy": "2026-11-19",
+      "lastBuy": "2026-12-01",
+      "keyFigures": [
+        {
+          "label": "Insiders buying",
+          "value": "4"
+        },
+        {
+          "label": "Total bought",
+          "value": "$879K"
+        },
+        {
+          "label": "Avg price paid",
+          "value": "$6.47"
+        },
+        {
+          "label": "Buy dates",
+          "value": "2026-11-19 → 2026-12-01"
+        }
+      ],
+      "checklist": [
+        {
+          "key": "i0",
+          "label": "Rees-Jones David",
+          "met": true,
+          "detail": "Director: $649K (100,000 sh) on 2026-11-19"
+        },
+        {
+          "key": "i1",
+          "label": "Edgar Randall W.",
+          "met": true,
+          "detail": "Director, Chief Executive Officer, 10% owner: $100K (15,732 sh) on 2026-11-19"
+        },
+        {
+          "key": "i2",
+          "label": "Heyer Andrew R",
+          "met": true,
+          "detail": "Director: $70K (10,000 sh) on 2026-11-19"
+        },
+        {
+          "key": "i3",
+          "label": "Fleming Ned N Iii",
+          "met": true,
+          "detail": "Director, 10% owner: $60K (10,000 sh) on 2026-11-20, 2026-12-01"
+        }
+      ],
+      "risks": [
+        "Stock down 43% in a year: insiders may be buying a falling knife"
+      ],
+      "analystRating": "Strong Buy (6 analysts)",
+      "priceTarget": 14.5,
+      "transactions": [
+        {
+          "insider": "Fleming Ned N III",
+          "date": "2026-12-01",
+          "shares": 5000.0,
+          "price": 6.19,
+          "value": 30950.000000000004,
+          "accession": "0001193125-26-487249"
+        },
+        {
+          "insider": "Fleming Ned N III",
+          "date": "2026-11-20",
+          "shares": 5000.0,
+          "price": 5.75,
+          "value": 28750.0,
+          "accession": "0001193125-26-476191"
+        },
+        {
+          "insider": "HEYER ANDREW R",
+          "date": "2026-11-19",
+          "shares": 10000.0,
+          "price": 7.0,
+          "value": 70000.0,
+          "accession": "0001193125-26-469031"
+        },
+        {
+          "insider": "Rees-Jones David",
+          "date": "2026-11-19",
+          "shares": 100000.0,
+          "price": 6.49,
+          "value": 649000.0,
+          "accession": "0001193125-26-472825"
+        },
+        {
+          "insider": "Edgar Randall W.",
+          "date": "2026-11-19",
+          "shares": 15732.0,
+          "price": 6.36,
+          "value": 100055.52,
+          "accession": "0001193125-26-472865"
+        }
+      ],
+      "sourceUrl": [
+        "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002094433&type=4&dateb=&owner=include&count=40",
+        "https://stockanalysis.com/stocks/rmix/statistics/"
+      ],
+      "grades": {
+        "growth": "n/a",
+        "value": "D-",
+        "momentum": "F",
+        "profitability": "F"
+      },
+      "gradeInputs": {
+        "growth": "0/2",
+        "value": "2/3",
+        "momentum": "3/3",
+        "profitability": "4/4"
+      },
+      "metrics": {
+        "revenueGrowthPct": null,
+        "forwardPE": 194.9,
+        "peg": null,
+        "epsGrowth3yPct": null,
+        "evSales": 1.96,
+        "grossMarginPct": 29.848,
+        "operatingMarginPct": -1.719,
+        "netMarginPct": -11.563,
+        "fcfMarginPct": -4.99,
+        "chg3mPct": -50.94,
+        "chg6mPct": -73.87,
+        "chg1yPct": -42.97,
+        "relStrength1yPct": -50.5,
+        "priceAsOf": "2026-12-18"
+      }
+    }
+  ],
+  "bench": [
+    {
+      "company": "Caledonia Mining Corporation Plc",
+      "ticker": "CMCL",
+      "sector": "Basic Materials – Precious Metals",
+      "price": 18.23,
+      "priceDate": "2026-12-18",
+      "marketCap": "$352M",
+      "forwardPE": 5.3,
+      "peg": "n/a",
+      "revenueGrowth": "n/a",
+      "alsoIn": [],
+      "insiderCount": 4,
+      "totalBought": 473526.83,
+      "firstBuy": "2026-11-26",
+      "lastBuy": "2026-12-16",
+      "keyFigures": [
+        {
+          "label": "Insiders buying",
+          "value": "4"
+        },
+        {
+          "label": "Total bought",
+          "value": "$474K"
+        },
+        {
+          "label": "Avg price paid",
+          "value": "$17.73"
+        },
+        {
+          "label": "Buy dates",
+          "value": "2026-11-26 → 2026-12-16"
+        }
+      ],
+      "checklist": [
+        {
+          "key": "i0",
+          "label": "Gapare Victor",
+          "met": true,
+          "detail": "Director, 10% owner: $250K (14,494 sh) on 2026-12-16"
+        },
+        {
+          "key": "i1",
+          "label": "Ndlovu July",
+          "met": true,
+          "detail": "Director: $104K (5,500 sh) on 2026-12-10"
+        },
+        {
+          "key": "i2",
+          "label": "Wildeschutt Geralda",
+          "met": true,
+          "detail": "Director: $88K (4,988 sh) on 2026-11-26"
+        },
+        {
+          "key": "i3",
+          "label": "Chester Adam David Mark",
+          "met": true,
+          "detail": "General Counsel: $31K (1,719 sh) on 2026-12-15"
+        }
+      ],
+      "risks": [
+        "Buyers are directors or large holders only, no executive officers"
+      ],
+      "analystRating": "Buy (4 analysts)",
+      "priceTarget": 38.91,
+      "transactions": [
+        {
+          "insider": "Gapare Victor",
+          "date": "2026-12-16",
+          "shares": 14494.0,
+          "price": 17.2484,
+          "value": 249998.3096,
+          "accession": "0002118983-26-000003"
+        },
+        {
+          "insider": "Chester Adam David Mark",
+          "date": "2026-12-15",
+          "shares": 1719.0,
+          "price": 18.2,
+          "value": 31285.8,
+          "accession": "0002112450-26-000003"
+        },
+        {
+          "insider": "Ndlovu July",
+          "date": "2026-12-10",
+          "shares": 5500.0,
+          "price": 18.91,
+          "value": 104005.0,
+          "accession": "0002123122-26-000005"
+        },
+        {
+          "insider": "Wildeschutt Geralda",
+          "date": "2026-11-26",
+          "shares": 4988.0,
+          "price": 17.69,
+          "value": 88237.72,
+          "accession": "0002118951-26-000002"
+        }
+      ],
+      "sourceUrl": [
+        "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000766011&type=4&dateb=&owner=include&count=40",
+        "https://stockanalysis.com/stocks/cmcl/statistics/"
+      ],
+      "rank": 1,
+      "metrics": {
+        "revenueGrowthPct": null,
+        "forwardPE": 5.3,
+        "peg": null,
+        "epsGrowth3yPct": 0.12,
+        "evSales": 1.1,
+        "grossMarginPct": 60.608,
+        "operatingMarginPct": 44.496,
+        "netMarginPct": 19.121,
+        "fcfMarginPct": 15.775,
+        "chg3mPct": -24.39,
+        "chg6mPct": -12.61,
+        "chg1yPct": -23.91,
+        "relStrength1yPct": -31.44,
+        "priceAsOf": "2026-12-18"
+      },
+      "grades": {
+        "growth": "F",
+        "value": "A-",
+        "momentum": "C",
+        "profitability": "B+"
+      },
+      "gradeInputs": {
+        "growth": "1/2",
+        "value": "2/3",
+        "momentum": "3/3",
+        "profitability": "4/4"
       }
     },
     {
       "company": "Ecovyst Inc.",
       "ticker": "ECVT",
       "sector": "Industrials – Major Chemicals",
-      "price": 9.29,
-      "priceDate": "2026-12-11",
+      "price": 9.65,
+      "priceDate": "2026-12-18",
       "marketCap": "$1.0B",
-      "forwardPE": 13.29,
-      "peg": 0.35,
+      "forwardPE": 13.81,
+      "peg": 0.36,
       "revenueGrowth": "n/a",
-      "alsoIn": [],
+      "alsoIn": [
+        "Insider Buys"
+      ],
       "insiderCount": 4,
       "totalBought": 410893.89,
       "firstBuy": "2026-11-20",
@@ -2053,11 +2436,12 @@
         "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001708035&type=4&dateb=&owner=include&count=40",
         "https://stockanalysis.com/stocks/ecvt/statistics/"
       ],
+      "rank": 2,
       "grades": {
-        "growth": "B",
-        "value": "C",
-        "momentum": "A-",
-        "profitability": "D"
+        "growth": "A-",
+        "value": "C+",
+        "momentum": "B-",
+        "profitability": "D-"
       },
       "gradeInputs": {
         "growth": "1/2",
@@ -2067,798 +2451,36 @@
       },
       "metrics": {
         "revenueGrowthPct": null,
-        "forwardPE": 13.29,
-        "peg": 0.35,
+        "forwardPE": 13.81,
+        "peg": 0.36,
         "epsGrowth3yPct": 41.77,
-        "evSales": 1.52,
+        "evSales": 1.56,
         "grossMarginPct": 19.705,
         "operatingMarginPct": 9.696,
         "netMarginPct": 3.708,
         "fcfMarginPct": 2.754,
-        "chg3mPct": -6.35,
-        "chg6mPct": -28.21,
-        "chg1yPct": 0.11,
-        "relStrength1yPct": -2.23,
-        "priceAsOf": "2026-12-11"
-      }
-    }
-  ],
-  "bench": [
-    {
-      "company": "Neuropace Inc.",
-      "ticker": "NPCE",
-      "sector": "Health Care – Medical/Dental Instruments",
-      "price": 8.89,
-      "priceDate": "2026-12-11",
-      "marketCap": "$306M",
-      "forwardPE": "n/a",
-      "peg": "n/a",
-      "revenueGrowth": "n/a",
-      "alsoIn": [],
-      "insiderCount": 4,
-      "totalBought": 399331.59,
-      "firstBuy": "2026-11-17",
-      "lastBuy": "2026-11-24",
-      "keyFigures": [
-        {
-          "label": "Insiders buying",
-          "value": "4"
-        },
-        {
-          "label": "Total bought",
-          "value": "$399K"
-        },
-        {
-          "label": "Avg price paid",
-          "value": "$8.38"
-        },
-        {
-          "label": "Buy dates",
-          "value": "2026-11-17 → 2026-11-24"
-        }
-      ],
-      "checklist": [
-        {
-          "key": "i0",
-          "label": "Huennekens R Scott",
-          "met": true,
-          "detail": "Director: $104K (12,500 sh) on 2026-11-18"
-        },
-        {
-          "key": "i1",
-          "label": "Becker Joel",
-          "met": true,
-          "detail": "Director, CHIEF EXECUTIVE OFFICER: $99K (11,891 sh) on 2026-11-17"
-        },
-        {
-          "key": "i2",
-          "label": "Williams Patrick F.",
-          "met": true,
-          "detail": "Chief Financial Officer: $99K (11,891 sh) on 2026-11-17"
-        },
-        {
-          "key": "i3",
-          "label": "Kumar Rakhi",
-          "met": true,
-          "detail": "Director: $97K (11,361 sh) on 2026-11-24"
-        }
-      ],
-      "risks": [
-        "Stock down 47% in a year: insiders may be buying a falling knife"
-      ],
-      "analystRating": "Buy (10 analysts)",
-      "priceTarget": 12.33,
-      "transactions": [
-        {
-          "insider": "Kumar Rakhi",
-          "date": "2026-11-24",
-          "shares": 11361.0,
-          "price": 8.5581,
-          "value": 97228.5741,
-          "accession": "0001856296-26-000009"
-        },
-        {
-          "insider": "Huennekens R Scott",
-          "date": "2026-11-18",
-          "shares": 12500.0,
-          "price": 8.2929,
-          "value": 103661.25,
-          "accession": "0001628280-26-074869"
-        },
-        {
-          "insider": "Becker Joel",
-          "date": "2026-11-17",
-          "shares": 11891.0,
-          "price": 8.3503,
-          "value": 99293.41730000002,
-          "accession": "0001533175-26-000018"
-        },
-        {
-          "insider": "Williams Patrick F.",
-          "date": "2026-11-17",
-          "shares": 11891.0,
-          "price": 8.3381,
-          "value": 99148.34710000001,
-          "accession": "0001562229-26-000007"
-        }
-      ],
-      "sourceUrl": [
-        "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001528287&type=4&dateb=&owner=include&count=40",
-        "https://stockanalysis.com/stocks/npce/statistics/"
-      ],
-      "rank": 1,
-      "grades": {
-        "growth": "n/a",
-        "value": "D-",
-        "momentum": "D+",
-        "profitability": "F"
-      },
-      "gradeInputs": {
-        "growth": "0/2",
-        "value": "1/3",
-        "momentum": "3/3",
-        "profitability": "4/4"
-      },
-      "metrics": {
-        "revenueGrowthPct": null,
-        "forwardPE": null,
-        "peg": null,
-        "epsGrowth3yPct": null,
-        "evSales": 3.06,
-        "grossMarginPct": 77.843,
-        "operatingMarginPct": -9.548,
-        "netMarginPct": -17.721,
-        "fcfMarginPct": -11.63,
-        "chg3mPct": -36.68,
-        "chg6mPct": -43.88,
-        "chg1yPct": -46.06,
-        "relStrength1yPct": -48.4,
-        "priceAsOf": "2026-12-11"
-      }
-    },
-    {
-      "company": "Vistance Networks Inc.",
-      "ticker": "VISN",
-      "sector": "Technology – Radio And Television Broadcasting And Communications Equipment",
-      "price": 4.01,
-      "priceDate": "2026-12-11",
-      "marketCap": "$816M",
-      "forwardPE": 7.58,
-      "peg": "n/a",
-      "revenueGrowth": "n/a",
-      "alsoIn": [],
-      "insiderCount": 4,
-      "totalBought": 316947.5,
-      "firstBuy": "2026-11-12",
-      "lastBuy": "2026-11-24",
-      "keyFigures": [
-        {
-          "label": "Insiders buying",
-          "value": "4"
-        },
-        {
-          "label": "Total bought",
-          "value": "$317K"
-        },
-        {
-          "label": "Avg price paid",
-          "value": "$3.96"
-        },
-        {
-          "label": "Buy dates",
-          "value": "2026-11-12 → 2026-11-24"
-        }
-      ],
-      "checklist": [
-        {
-          "key": "i0",
-          "label": "Watts Claudius E. Iv",
-          "met": true,
-          "detail": "Director: $100K (25,000 sh) on 2026-11-12"
-        },
-        {
-          "key": "i1",
-          "label": "Yates Timothy T",
-          "met": true,
-          "detail": "Director: $99K (25,000 sh) on 2026-11-12"
-        },
-        {
-          "key": "i2",
-          "label": "Bowen Krista R.",
-          "met": true,
-          "detail": "SVP, GC & Chief Admin Officer: $98K (25,000 sh) on 2026-11-24"
-        },
-        {
-          "key": "i3",
-          "label": "Gilstrap Charles A",
-          "met": true,
-          "detail": "SVP, Treasury, Tax & CAO: $20K (5,000 sh) on 2026-11-12"
-        }
-      ],
-      "risks": [
-        "Stock down 80% in a year: insiders may be buying a falling knife"
-      ],
-      "analystRating": "Hold (4 analysts)",
-      "priceTarget": 5.67,
-      "transactions": [
-        {
-          "insider": "Bowen Krista R.",
-          "date": "2026-11-24",
-          "shares": 25000.0,
-          "price": 3.9378,
-          "value": 98445.0,
-          "accession": "0001193125-26-476906"
-        },
-        {
-          "insider": "Watts Claudius E. IV",
-          "date": "2026-11-12",
-          "shares": 25000.0,
-          "price": 3.9988,
-          "value": 99970.0,
-          "accession": "0001193125-26-458974"
-        },
-        {
-          "insider": "Yates Timothy T",
-          "date": "2026-11-12",
-          "shares": 25000.0,
-          "price": 3.9473,
-          "value": 98682.5,
-          "accession": "0001193125-26-460596"
-        },
-        {
-          "insider": "Gilstrap Charles A",
-          "date": "2026-11-12",
-          "shares": 5000.0,
-          "price": 3.97,
-          "value": 19850.0,
-          "accession": "0001193125-26-464908"
-        }
-      ],
-      "sourceUrl": [
-        "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001517228&type=4&dateb=&owner=include&count=40",
-        "https://stockanalysis.com/stocks/visn/statistics/"
-      ],
-      "rank": 2,
-      "grades": {
-        "growth": "F",
-        "value": "A-",
-        "momentum": "F",
-        "profitability": "C+"
-      },
-      "gradeInputs": {
-        "growth": "1/2",
-        "value": "2/3",
-        "momentum": "3/3",
-        "profitability": "4/4"
-      },
-      "metrics": {
-        "revenueGrowthPct": null,
-        "forwardPE": 7.58,
-        "peg": null,
-        "epsGrowth3yPct": -18.29,
-        "evSales": 0.09,
-        "grossMarginPct": 47.018,
-        "operatingMarginPct": 7.739,
-        "netMarginPct": 415.519,
-        "fcfMarginPct": -5.37,
-        "chg3mPct": -38.12,
-        "chg6mPct": -68.3,
-        "chg1yPct": -80.49,
-        "relStrength1yPct": -82.83,
-        "priceAsOf": "2026-12-11"
-      }
-    },
-    {
-      "company": "Babcock & Wilcox Enterprises Inc.",
-      "ticker": "BW",
-      "sector": "Industrials – Building Products",
-      "price": 3.76,
-      "priceDate": "2026-12-11",
-      "marketCap": "$547M",
-      "forwardPE": 9.17,
-      "peg": "n/a",
-      "revenueGrowth": "n/a",
-      "alsoIn": [
-        "Insider Buys"
-      ],
-      "insiderCount": 4,
-      "totalBought": 311550.0,
-      "firstBuy": "2026-11-12",
-      "lastBuy": "2026-11-16",
-      "keyFigures": [
-        {
-          "label": "Insiders buying",
-          "value": "4"
-        },
-        {
-          "label": "Total bought",
-          "value": "$312K"
-        },
-        {
-          "label": "Avg price paid",
-          "value": "$4.27"
-        },
-        {
-          "label": "Buy dates",
-          "value": "2026-11-12 → 2026-11-16"
-        }
-      ],
-      "checklist": [
-        {
-          "key": "i0",
-          "label": "Brc Group Holdings, Inc.",
-          "met": true,
-          "detail": "10% owner: $212K (50,000 sh) on 2026-11-16"
-        },
-        {
-          "key": "i1",
-          "label": "Young Kenneth M",
-          "met": true,
-          "detail": "Director, Chief Executive Officer: $44K (10,000 sh) on 2026-11-13"
-        },
-        {
-          "key": "i2",
-          "label": "Frymyer Cameron M",
-          "met": true,
-          "detail": "Chief Financial Officer: $42K (10,000 sh) on 2026-11-16"
-        },
-        {
-          "key": "i3",
-          "label": "Moeller Philip D",
-          "met": true,
-          "detail": "Director: $14K (3,000 sh) on 2026-11-12"
-        }
-      ],
-      "risks": [
-        "Stock down 40% in a year: insiders may be buying a falling knife"
-      ],
-      "analystRating": "Strong Buy (4 analysts)",
-      "priceTarget": 16.25,
-      "transactions": [
-        {
-          "insider": "BRC Group Holdings, Inc.",
-          "date": "2026-11-16",
-          "shares": 50000.0,
-          "price": 4.24,
-          "value": 212000.0,
-          "accession": "0001213900-26-121073"
-        },
-        {
-          "insider": "Frymyer Cameron M",
-          "date": "2026-11-16",
-          "shares": 10000.0,
-          "price": 4.21,
-          "value": 42100.0,
-          "accession": "0001630805-26-000093"
-        },
-        {
-          "insider": "Young Kenneth M",
-          "date": "2026-11-13",
-          "shares": 10000.0,
-          "price": 4.35,
-          "value": 43500.0,
-          "accession": "0001630805-26-000087"
-        },
-        {
-          "insider": "Moeller Philip D",
-          "date": "2026-11-12",
-          "shares": 3000.0,
-          "price": 4.65,
-          "value": 13950.000000000002,
-          "accession": "0001630805-26-000091"
-        }
-      ],
-      "sourceUrl": [
-        "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001630805&type=4&dateb=&owner=include&count=40",
-        "https://stockanalysis.com/stocks/bw/statistics/"
-      ],
-      "rank": 3,
-      "grades": {
-        "growth": "n/a",
-        "value": "B",
-        "momentum": "D-",
-        "profitability": "F"
-      },
-      "gradeInputs": {
-        "growth": "0/2",
-        "value": "2/3",
-        "momentum": "3/3",
-        "profitability": "4/4"
-      },
-      "metrics": {
-        "revenueGrowthPct": null,
-        "forwardPE": 9.17,
-        "peg": null,
-        "epsGrowth3yPct": null,
-        "evSales": 0.73,
-        "grossMarginPct": 17.874,
-        "operatingMarginPct": 3.132,
-        "netMarginPct": 4.105,
-        "fcfMarginPct": -15.83,
-        "chg3mPct": -52.64,
-        "chg6mPct": -76.29,
-        "chg1yPct": -39.55,
-        "relStrength1yPct": -41.89,
-        "priceAsOf": "2026-12-11"
-      }
-    },
-    {
-      "company": "Tronox Holdings plc",
-      "ticker": "TROX",
-      "sector": "Basic Materials – Major Chemicals",
-      "price": 1.81,
-      "priceDate": "2026-12-11",
-      "marketCap": "$289M",
-      "forwardPE": "n/a",
-      "peg": "n/a",
-      "revenueGrowth": "n/a",
-      "alsoIn": [],
-      "insiderCount": 4,
-      "totalBought": 265981.2,
-      "firstBuy": "2026-11-19",
-      "lastBuy": "2026-12-01",
-      "keyFigures": [
-        {
-          "label": "Insiders buying",
-          "value": "4"
-        },
-        {
-          "label": "Total bought",
-          "value": "$266K"
-        },
-        {
-          "label": "Avg price paid",
-          "value": "$1.73"
-        },
-        {
-          "label": "Buy dates",
-          "value": "2026-11-19 → 2026-12-01"
-        }
-      ],
-      "checklist": [
-        {
-          "key": "i0",
-          "label": "Romano John D",
-          "met": true,
-          "detail": "Director, CEO and Director: $139K (75,000 sh) on 2026-11-24"
-        },
-        {
-          "key": "i1",
-          "label": "Srivisal John",
-          "met": true,
-          "detail": "SVP, Chief Financial Officer: $49K (32,700 sh) on 2026-11-20"
-        },
-        {
-          "key": "i2",
-          "label": "Engle Jeffrey A.",
-          "met": true,
-          "detail": "SVP, Chief Commercial Officer: $39K (21,104 sh) on 2026-11-23, 2026-12-01"
-        },
-        {
-          "key": "i3",
-          "label": "Jones Stephen J",
-          "met": true,
-          "detail": "Director: $39K (25,000 sh) on 2026-11-19"
-        }
-      ],
-      "risks": [
-        "Stock down 60% in a year: insiders may be buying a falling knife"
-      ],
-      "analystRating": "Hold (8 analysts)",
-      "priceTarget": 3.76,
-      "transactions": [
-        {
-          "insider": "Engle Jeffrey A.",
-          "date": "2026-12-01",
-          "shares": 8604.0,
-          "price": 2.24,
-          "value": 19272.960000000003,
-          "accession": "0001140361-26-046420"
-        },
-        {
-          "insider": "Romano John D",
-          "date": "2026-11-24",
-          "shares": 75000.0,
-          "price": 1.8576,
-          "value": 139320.0,
-          "accession": "0001140361-26-045598"
-        },
-        {
-          "insider": "Engle Jeffrey A.",
-          "date": "2026-11-23",
-          "shares": 12500.0,
-          "price": 1.5899,
-          "value": 19873.75,
-          "accession": "0001140361-26-045601"
-        },
-        {
-          "insider": "Srivisal John",
-          "date": "2026-11-20",
-          "shares": 32700.0,
-          "price": 1.4837,
-          "value": 48516.99,
-          "accession": "0001140361-26-045172"
-        },
-        {
-          "insider": "Jones Stephen J",
-          "date": "2026-11-19",
-          "shares": 25000.0,
-          "price": 1.5599,
-          "value": 38997.5,
-          "accession": "0001140361-26-044904"
-        }
-      ],
-      "sourceUrl": [
-        "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001530804&type=4&dateb=&owner=include&count=40",
-        "https://stockanalysis.com/stocks/trox/statistics/"
-      ],
-      "rank": 4,
-      "grades": {
-        "growth": "n/a",
-        "value": "B",
-        "momentum": "F",
-        "profitability": "F"
-      },
-      "gradeInputs": {
-        "growth": "0/2",
-        "value": "1/3",
-        "momentum": "3/3",
-        "profitability": "4/4"
-      },
-      "metrics": {
-        "revenueGrowthPct": null,
-        "forwardPE": null,
-        "peg": null,
-        "epsGrowth3yPct": null,
-        "evSales": 1.13,
-        "grossMarginPct": 6.154,
-        "operatingMarginPct": -2.794,
-        "netMarginPct": -17.049,
-        "fcfMarginPct": 0.283,
-        "chg3mPct": -59.05,
-        "chg6mPct": -76.61,
-        "chg1yPct": -61.81,
-        "relStrength1yPct": -64.15,
-        "priceAsOf": "2026-12-11"
-      }
-    },
-    {
-      "company": "Pampa Energia S.A.",
-      "ticker": "PAM",
-      "sector": "Utilities – Electric Utilities: Central",
-      "price": 63.17,
-      "priceDate": "2026-12-11",
-      "marketCap": "$3.7B",
-      "forwardPE": 7.71,
-      "peg": "n/a",
-      "revenueGrowth": "n/a",
-      "alsoIn": [],
-      "insiderCount": 3,
-      "totalBought": 19193922.03,
-      "firstBuy": "2026-11-12",
-      "lastBuy": "2026-11-20",
-      "keyFigures": [
-        {
-          "label": "Insiders buying",
-          "value": "3"
-        },
-        {
-          "label": "Total bought",
-          "value": "$19.2M"
-        },
-        {
-          "label": "Avg price paid",
-          "value": "$62.61"
-        },
-        {
-          "label": "Buy dates",
-          "value": "2026-11-12 → 2026-11-20"
-        }
-      ],
-      "checklist": [
-        {
-          "key": "i0",
-          "label": "Mindlin Marcos Marcelo",
-          "met": true,
-          "detail": "Director, 10% owner: $11.9M (189,964 sh) on 2026-11-12, 2026-11-16, 2026-11-17, 2026-11-18, 2026-11-19, 2026-11-20"
-        },
-        {
-          "key": "i1",
-          "label": "Mindlin Damian Miguel",
-          "met": true,
-          "detail": "Vicepresident: $4.9M (78,250 sh) on 2026-11-12, 2026-11-13, 2026-11-16, 2026-11-17, 2026-11-18, 2026-11-19"
-        },
-        {
-          "key": "i2",
-          "label": "Mariani Gustavo",
-          "met": true,
-          "detail": "Vicepresident: $2.4M (38,352 sh) on 2026-11-13, 2026-11-16, 2026-11-17, 2026-11-18"
-        }
-      ],
-      "risks": [
-        "Stock down 30% in a year: insiders may be buying a falling knife"
-      ],
-      "analystRating": "Buy (11 analysts)",
-      "priceTarget": 118.45,
-      "transactions": [
-        {
-          "insider": "Mindlin Marcos Marcelo",
-          "date": "2026-11-20",
-          "shares": 20347.0,
-          "price": 60.8,
-          "value": 1237097.5999999999,
-          "accession": "0002022936-26-000020"
-        },
-        {
-          "insider": "Mindlin Marcos Marcelo",
-          "date": "2026-11-19",
-          "shares": 60000.0,
-          "price": 62.4,
-          "value": 3744000.0,
-          "accession": "0002022936-26-000020"
-        },
-        {
-          "insider": "Mindlin Damian Miguel",
-          "date": "2026-11-19",
-          "shares": 20000.0,
-          "price": 62.4,
-          "value": 1248000.0,
-          "accession": "0002028916-26-000017"
-        },
-        {
-          "insider": "Mindlin Marcos Marcelo",
-          "date": "2026-11-18",
-          "shares": 37605.0,
-          "price": 62.11,
-          "value": 2335646.55,
-          "accession": "0002022936-26-000020"
-        },
-        {
-          "insider": "Mindlin Damian Miguel",
-          "date": "2026-11-18",
-          "shares": 12464.0,
-          "price": 62.11,
-          "value": 774139.04,
-          "accession": "0002028916-26-000017"
-        },
-        {
-          "insider": "Mariani Gustavo",
-          "date": "2026-11-18",
-          "shares": 12743.0,
-          "price": 62.11,
-          "value": 791467.73,
-          "accession": "0002028917-26-000006"
-        },
-        {
-          "insider": "Mindlin Marcos Marcelo",
-          "date": "2026-11-17",
-          "shares": 32991.0,
-          "price": 62.41,
-          "value": 2058968.3099999998,
-          "accession": "0002022936-26-000019"
-        },
-        {
-          "insider": "Mindlin Damian Miguel",
-          "date": "2026-11-17",
-          "shares": 12844.0,
-          "price": 62.41,
-          "value": 801594.0399999999,
-          "accession": "0002028916-26-000016"
-        },
-        {
-          "insider": "Mariani Gustavo",
-          "date": "2026-11-17",
-          "shares": 12832.0,
-          "price": 62.41,
-          "value": 800845.12,
-          "accession": "0002028917-26-000005"
-        },
-        {
-          "insider": "Mindlin Marcos Marcelo",
-          "date": "2026-11-16",
-          "shares": 30557.0,
-          "price": 63.92,
-          "value": 1953203.44,
-          "accession": "0002022936-26-000019"
-        },
-        {
-          "insider": "Mindlin Damian Miguel",
-          "date": "2026-11-16",
-          "shares": 10242.0,
-          "price": 63.917,
-          "value": 654637.914,
-          "accession": "0002028916-26-000016"
-        },
-        {
-          "insider": "Mariani Gustavo",
-          "date": "2026-11-16",
-          "shares": 10128.0,
-          "price": 63.917,
-          "value": 647351.376,
-          "accession": "0002028917-26-000005"
-        },
-        {
-          "insider": "Mindlin Damian Miguel",
-          "date": "2026-11-13",
-          "shares": 2700.0,
-          "price": 63.917,
-          "value": 172575.9,
-          "accession": "0002028916-26-000015"
-        },
-        {
-          "insider": "Mariani Gustavo",
-          "date": "2026-11-13",
-          "shares": 2649.0,
-          "price": 63.917,
-          "value": 169316.133,
-          "accession": "0002028917-26-000004"
-        },
-        {
-          "insider": "Mindlin Marcos Marcelo",
-          "date": "2026-11-12",
-          "shares": 8464.0,
-          "price": 63.92,
-          "value": 541018.88,
-          "accession": "0002022936-26-000018"
-        },
-        {
-          "insider": "Mindlin Damian Miguel",
-          "date": "2026-11-12",
-          "shares": 20000.0,
-          "price": 63.203,
-          "value": 1264060.0,
-          "accession": "0002028916-26-000015"
-        }
-      ],
-      "sourceUrl": [
-        "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001469395&type=4&dateb=&owner=include&count=40",
-        "https://stockanalysis.com/stocks/pam/statistics/"
-      ],
-      "rank": 5,
-      "grades": {
-        "growth": "B-",
-        "value": "D+",
-        "momentum": "B",
-        "profitability": "C"
-      },
-      "gradeInputs": {
-        "growth": "1/2",
-        "value": "2/3",
-        "momentum": "3/3",
-        "profitability": "4/4"
-      },
-      "metrics": {
-        "revenueGrowthPct": null,
-        "forwardPE": 7.71,
-        "peg": null,
-        "epsGrowth3yPct": 37.74,
-        "evSales": 2.04,
-        "grossMarginPct": 32.555,
-        "operatingMarginPct": 18.029,
-        "netMarginPct": 25.841,
-        "fcfMarginPct": -32.99,
-        "chg3mPct": -27.0,
-        "chg6mPct": -28.48,
-        "chg1yPct": -29.73,
-        "relStrength1yPct": -32.07,
-        "priceAsOf": "2026-12-11"
+        "chg3mPct": -7.57,
+        "chg6mPct": -24.73,
+        "chg1yPct": 1.15,
+        "relStrength1yPct": -6.38,
+        "priceAsOf": "2026-12-18"
       }
     },
     {
       "company": "Galaxy Digital Inc.",
       "ticker": "GLXY",
       "sector": "Finance – Investment Bankers/Brokers/Service",
-      "price": 9.15,
-      "priceDate": "2026-12-11",
-      "marketCap": "$3.5B",
+      "price": 10.88,
+      "priceDate": "2026-12-18",
+      "marketCap": "$4.2B",
       "forwardPE": "n/a",
       "peg": "n/a",
       "revenueGrowth": "n/a",
       "alsoIn": [],
       "insiderCount": 3,
-      "totalBought": 6259764.99,
-      "firstBuy": "2026-11-16",
-      "lastBuy": "2026-11-25",
+      "totalBought": 12146792.6,
+      "firstBuy": "2026-11-19",
+      "lastBuy": "2026-12-08",
       "keyFigures": [
         {
           "label": "Insiders buying",
@@ -2866,15 +2488,15 @@
         },
         {
           "label": "Total bought",
-          "value": "$6.3M"
+          "value": "$12.1M"
         },
         {
           "label": "Avg price paid",
-          "value": "$11.60"
+          "value": "$10.68"
         },
         {
           "label": "Buy dates",
-          "value": "2026-11-16 → 2026-11-25"
+          "value": "2026-11-19 → 2026-12-08"
         }
       ],
       "checklist": [
@@ -2882,7 +2504,7 @@
           "key": "i0",
           "label": "Novogratz Michael",
           "met": true,
-          "detail": "Director, Chief Executive Officer, 10% owner: $5.8M (501,913 sh) on 2026-11-20, 2026-11-25"
+          "detail": "Director, Chief Executive Officer, 10% owner: $11.8M (1,110,000 sh) on 2026-11-20, 2026-11-25, 2026-12-07, 2026-12-08"
         },
         {
           "key": "i1",
@@ -2894,16 +2516,32 @@
           "key": "i2",
           "label": "Deason Douglas R",
           "met": true,
-          "detail": "Director: $166K (12,500 sh) on 2026-11-16, 2026-11-18, 2026-11-19"
+          "detail": "Director: $32K (2,500 sh) on 2026-11-19"
         }
       ],
       "risks": [
-        "One insider (Novogratz Michael) accounts for 93% of the dollars",
-        "Stock down 69% in a year: insiders may be buying a falling knife"
+        "One insider (Novogratz Michael) accounts for 98% of the dollars",
+        "Stock down 52% in a year: insiders may be buying a falling knife"
       ],
       "analystRating": "Strong Buy (16 analysts)",
       "priceTarget": 33.94,
       "transactions": [
+        {
+          "insider": "Novogratz Michael",
+          "date": "2026-12-08",
+          "shares": 406087.0,
+          "price": 9.892,
+          "value": 4017012.604,
+          "accession": "0001380615-26-000025"
+        },
+        {
+          "insider": "Novogratz Michael",
+          "date": "2026-12-07",
+          "shares": 202000.0,
+          "price": 9.92,
+          "value": 2003840.0,
+          "accession": "0001380615-26-000022"
+        },
         {
           "insider": "Novogratz Michael",
           "date": "2026-11-25",
@@ -2943,34 +2581,18 @@
           "price": 13.0,
           "value": 32500.0,
           "accession": "0001079500-26-000015"
-        },
-        {
-          "insider": "DEASON DOUGLAS R",
-          "date": "2026-11-18",
-          "shares": 5000.0,
-          "price": 13.375,
-          "value": 66875.0,
-          "accession": "0001079500-26-000015"
-        },
-        {
-          "insider": "DEASON DOUGLAS R",
-          "date": "2026-11-16",
-          "shares": 5000.0,
-          "price": 13.39,
-          "value": 66950.0,
-          "accession": "0001079500-26-000013"
         }
       ],
       "sourceUrl": [
         "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001859392&type=4&dateb=&owner=include&count=40",
         "https://stockanalysis.com/stocks/glxy/statistics/"
       ],
-      "rank": 6,
+      "rank": 3,
       "grades": {
         "growth": "n/a",
-        "value": "A",
+        "value": "A+",
         "momentum": "F",
-        "profitability": "B"
+        "profitability": "B-"
       },
       "gradeInputs": {
         "growth": "0/2",
@@ -2983,26 +2605,152 @@
         "forwardPE": null,
         "peg": null,
         "epsGrowth3yPct": null,
-        "evSales": 0.22,
+        "evSales": 0.24,
         "grossMarginPct": 100.0,
         "operatingMarginPct": 96.131,
         "netMarginPct": -1.217,
         "fcfMarginPct": -5.66,
-        "chg3mPct": -62.5,
-        "chg6mPct": -72.5,
-        "chg1yPct": -69.36,
-        "relStrength1yPct": -71.7,
-        "priceAsOf": "2026-12-11"
+        "chg3mPct": -55.93,
+        "chg6mPct": -68.19,
+        "chg1yPct": -51.67,
+        "relStrength1yPct": -59.2,
+        "priceAsOf": "2026-12-18"
+      }
+    },
+    {
+      "company": "Cleveland-Cliffs Inc.",
+      "ticker": "CLF",
+      "sector": "Basic Materials – Metal Mining",
+      "price": 11.91,
+      "priceDate": "2026-12-18",
+      "marketCap": "$6.8B",
+      "forwardPE": 4.94,
+      "peg": "n/a",
+      "revenueGrowth": "n/a",
+      "alsoIn": [],
+      "insiderCount": 3,
+      "totalBought": 2827376.0,
+      "firstBuy": "2026-12-10",
+      "lastBuy": "2026-12-15",
+      "keyFigures": [
+        {
+          "label": "Insiders buying",
+          "value": "3"
+        },
+        {
+          "label": "Total bought",
+          "value": "$2.8M"
+        },
+        {
+          "label": "Avg price paid",
+          "value": "$10.92"
+        },
+        {
+          "label": "Buy dates",
+          "value": "2026-12-10 → 2026-12-15"
+        }
+      ],
+      "checklist": [
+        {
+          "key": "i0",
+          "label": "Goncalves Celso L Jr",
+          "met": true,
+          "detail": "Director, President and CFO: $1.6M (150,000 sh) on 2026-12-10, 2026-12-15"
+        },
+        {
+          "key": "i1",
+          "label": "Goncalves Lourenco",
+          "met": true,
+          "detail": "Director, Chairman and CEO: $1.1M (100,000 sh) on 2026-12-10"
+        },
+        {
+          "key": "i2",
+          "label": "Koci Keith",
+          "met": true,
+          "detail": "EVP & President, CC Services: $100K (8,900 sh) on 2026-12-10"
+        }
+      ],
+      "risks": [
+        "No data-driven red flags; insiders can still be wrong"
+      ],
+      "analystRating": "Buy (13 analysts)",
+      "priceTarget": 14.8,
+      "transactions": [
+        {
+          "insider": "Goncalves Celso L Jr",
+          "date": "2026-12-15",
+          "shares": 50000.0,
+          "price": 10.2175,
+          "value": 510874.99999999994,
+          "accession": "0000764065-26-000127"
+        },
+        {
+          "insider": "Goncalves Celso L Jr",
+          "date": "2026-12-10",
+          "shares": 100000.0,
+          "price": 11.0404,
+          "value": 1104040.0,
+          "accession": "0000764065-26-000121"
+        },
+        {
+          "insider": "GONCALVES LOURENCO",
+          "date": "2026-12-10",
+          "shares": 100000.0,
+          "price": 11.1287,
+          "value": 1112870.0,
+          "accession": "0000764065-26-000123"
+        },
+        {
+          "insider": "Koci Keith",
+          "date": "2026-12-10",
+          "shares": 8900.0,
+          "price": 11.19,
+          "value": 99591.0,
+          "accession": "0000764065-26-000125"
+        }
+      ],
+      "sourceUrl": [
+        "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000764065&type=4&dateb=&owner=include&count=40",
+        "https://stockanalysis.com/stocks/clf/statistics/"
+      ],
+      "rank": 4,
+      "metrics": {
+        "revenueGrowthPct": null,
+        "forwardPE": 4.94,
+        "peg": null,
+        "epsGrowth3yPct": null,
+        "evSales": 0.72,
+        "grossMarginPct": 1.539,
+        "operatingMarginPct": -0.169,
+        "netMarginPct": -2.356,
+        "fcfMarginPct": -2.42,
+        "chg3mPct": -4.72,
+        "chg6mPct": -3.01,
+        "chg1yPct": -8.24,
+        "relStrength1yPct": -15.77,
+        "priceAsOf": "2026-12-18"
+      },
+      "grades": {
+        "growth": "n/a",
+        "value": "A",
+        "momentum": "A-",
+        "profitability": "F"
+      },
+      "gradeInputs": {
+        "growth": "0/2",
+        "value": "2/3",
+        "momentum": "3/3",
+        "profitability": "4/4"
       }
     },
     {
       "company": "Mach Natural Resources LP Common Units representing Limited Partner Interests",
       "ticker": "MNR",
       "sector": "Energy – Oil & Gas Production",
-      "price": 7.42,
-      "priceDate": "2026-12-11",
-      "marketCap": "$1.3B",
-      "forwardPE": 6.39,
+      "price": 7.17,
+      "priceDate": "2026-12-18",
+      "marketCap": "$1.2B",
+      "forwardPE": 6.23,
       "peg": "n/a",
       "revenueGrowth": "n/a",
       "alsoIn": [],
@@ -3051,10 +2799,10 @@
       "risks": [
         "Buyers are directors or large holders only, no executive officers",
         "One insider (WARD TOM L.) accounts for 90% of the dollars",
-        "Stock down 39% in a year: insiders may be buying a falling knife"
+        "Stock down 38% in a year: insiders may be buying a falling knife"
       ],
       "analystRating": "Buy (9 analysts)",
-      "priceTarget": 15.13,
+      "priceTarget": 15.0,
       "transactions": [
         {
           "insider": "Burn Christopher",
@@ -3101,185 +2849,51 @@
         "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001980088&type=4&dateb=&owner=include&count=40",
         "https://stockanalysis.com/stocks/mnr/statistics/"
       ],
-      "rank": 7,
+      "rank": 5,
       "grades": {
-        "growth": "F",
-        "value": "C+",
-        "momentum": "C",
-        "profitability": "B+"
+        "growth": "n/a",
+        "value": "B",
+        "momentum": "D-",
+        "profitability": "C+"
       },
       "gradeInputs": {
-        "growth": "1/2",
+        "growth": "0/2",
         "value": "2/3",
         "momentum": "3/3",
         "profitability": "4/4"
       },
       "metrics": {
         "revenueGrowthPct": null,
-        "forwardPE": 6.39,
+        "forwardPE": 6.23,
         "peg": null,
-        "epsGrowth3yPct": -1.11,
-        "evSales": 1.69,
+        "epsGrowth3yPct": null,
+        "evSales": 1.66,
         "grossMarginPct": 54.437,
         "operatingMarginPct": 17.595,
         "netMarginPct": 10.29,
         "fcfMarginPct": 16.085,
-        "chg3mPct": -40.97,
-        "chg6mPct": -43.36,
-        "chg1yPct": -37.75,
-        "relStrength1yPct": -40.09,
-        "priceAsOf": "2026-12-11"
-      }
-    },
-    {
-      "company": "Chiron Real Estate Inc.",
-      "ticker": "XRN",
-      "sector": "Real Estate – Real Estate Investment Trusts",
-      "price": 35.09,
-      "priceDate": "2026-12-11",
-      "marketCap": "$480M",
-      "forwardPE": "n/a",
-      "peg": "n/a",
-      "revenueGrowth": "n/a",
-      "alsoIn": [],
-      "insiderCount": 3,
-      "totalBought": 1434521.55,
-      "firstBuy": "2026-12-02",
-      "lastBuy": "2026-12-04",
-      "keyFigures": [
-        {
-          "label": "Insiders buying",
-          "value": "3"
-        },
-        {
-          "label": "Total bought",
-          "value": "$1.4M"
-        },
-        {
-          "label": "Avg price paid",
-          "value": "$32.51"
-        },
-        {
-          "label": "Buy dates",
-          "value": "2026-12-02 → 2026-12-04"
-        }
-      ],
-      "checklist": [
-        {
-          "key": "i0",
-          "label": "Fitzgerald Charles",
-          "met": true,
-          "detail": "Director: $1.3M (40,125 sh) on 2026-12-02, 2026-12-03"
-        },
-        {
-          "key": "i1",
-          "label": "Decker Mark Okey Jr",
-          "met": true,
-          "detail": "Director, CEO and President: $97K (3,000 sh) on 2026-12-02"
-        },
-        {
-          "key": "i2",
-          "label": "Whitlock Matthew Fitzsimmons",
-          "met": true,
-          "detail": "Chief Investment Officer: $34K (1,000 sh) on 2026-12-04"
-        }
-      ],
-      "risks": [
-        "One insider (Fitzgerald Charles) accounts for 91% of the dollars"
-      ],
-      "analystRating": "Buy (10 analysts)",
-      "priceTarget": 40.25,
-      "transactions": [
-        {
-          "insider": "Whitlock Matthew Fitzsimmons",
-          "date": "2026-12-04",
-          "shares": 1000.0,
-          "price": 33.53,
-          "value": 33530.0,
-          "accession": "0001628280-26-077496"
-        },
-        {
-          "insider": "Fitzgerald Charles",
-          "date": "2026-12-03",
-          "shares": 9125.0,
-          "price": 32.79,
-          "value": 299208.75,
-          "accession": "0001628280-26-077486"
-        },
-        {
-          "insider": "Decker Mark Okey Jr",
-          "date": "2026-12-02",
-          "shares": 3000.0,
-          "price": 32.1838,
-          "value": 96551.4,
-          "accession": "0001628280-26-077478"
-        },
-        {
-          "insider": "Fitzgerald Charles",
-          "date": "2026-12-02",
-          "shares": 30930.0,
-          "price": 32.4286,
-          "value": 1003016.5980000001,
-          "accession": "0001628280-26-077486"
-        },
-        {
-          "insider": "Fitzgerald Charles",
-          "date": "2026-12-02",
-          "shares": 70.0,
-          "price": 31.64,
-          "value": 2214.8,
-          "accession": "0001628280-26-077486"
-        }
-      ],
-      "sourceUrl": [
-        "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001533615&type=4&dateb=&owner=include&count=40",
-        "https://stockanalysis.com/stocks/xrn/statistics/"
-      ],
-      "rank": 8,
-      "grades": {
-        "growth": "n/a",
-        "value": "F",
-        "momentum": "A+",
-        "profitability": "B-"
-      },
-      "gradeInputs": {
-        "growth": "0/2",
-        "value": "1/3",
-        "momentum": "3/3",
-        "profitability": "4/4"
-      },
-      "metrics": {
-        "revenueGrowthPct": null,
-        "forwardPE": null,
-        "peg": null,
-        "epsGrowth3yPct": null,
-        "evSales": 7.14,
-        "grossMarginPct": 100.0,
-        "operatingMarginPct": 20.734,
-        "netMarginPct": 36.695,
-        "fcfMarginPct": -134.52,
-        "chg3mPct": -2.5,
-        "chg6mPct": -5.65,
-        "chg1yPct": 0.49,
-        "relStrength1yPct": -1.85,
-        "priceAsOf": "2026-12-11"
+        "chg3mPct": -35.58,
+        "chg6mPct": -42.41,
+        "chg1yPct": -37.65,
+        "relStrength1yPct": -45.18,
+        "priceAsOf": "2026-12-18"
       }
     },
     {
       "company": "IES Holdings Inc.",
       "ticker": "IESC",
       "sector": "Industrials – Engineering & Construction",
-      "price": 175.86,
-      "priceDate": "2026-12-11",
-      "marketCap": "$7.0B",
-      "forwardPE": 13.06,
-      "peg": 0.69,
+      "price": 184.0,
+      "priceDate": "2026-12-18",
+      "marketCap": "$7.3B",
+      "forwardPE": 13.66,
+      "peg": 0.73,
       "revenueGrowth": "n/a",
       "alsoIn": [],
       "insiderCount": 3,
-      "totalBought": 1179625.2,
+      "totalBought": 2093050.2,
       "firstBuy": "2026-11-24",
-      "lastBuy": "2026-11-30",
+      "lastBuy": "2026-12-16",
       "keyFigures": [
         {
           "label": "Insiders buying",
@@ -3287,29 +2901,29 @@
         },
         {
           "label": "Total bought",
-          "value": "$1.2M"
+          "value": "$2.1M"
         },
         {
           "label": "Avg price paid",
-          "value": "$174.84"
+          "value": "$178.18"
         },
         {
           "label": "Buy dates",
-          "value": "2026-11-24 → 2026-11-30"
+          "value": "2026-11-24 → 2026-12-16"
         }
       ],
       "checklist": [
         {
           "key": "i0",
-          "label": "Gendell David B.",
+          "label": "Fouts John Louis",
           "met": true,
-          "detail": "Director: $653K (4,000 sh) on 2026-11-24"
+          "detail": "Director: $1.4M (7,500 sh) on 2026-11-30, 2026-12-07, 2026-12-16"
         },
         {
           "key": "i1",
-          "label": "Fouts John Louis",
+          "label": "Gendell David B.",
           "met": true,
-          "detail": "Director: $485K (2,500 sh) on 2026-11-30"
+          "detail": "Director: $653K (4,000 sh) on 2026-11-24"
         },
         {
           "key": "i2",
@@ -3324,6 +2938,22 @@
       "analystRating": "Buy (2 analysts)",
       "priceTarget": 316.0,
       "transactions": [
+        {
+          "insider": "Fouts John Louis",
+          "date": "2026-12-16",
+          "shares": 2500.0,
+          "price": 177.98,
+          "value": 444950.0,
+          "accession": "0002039454-26-000009"
+        },
+        {
+          "insider": "Fouts John Louis",
+          "date": "2026-12-07",
+          "shares": 2500.0,
+          "price": 187.39,
+          "value": 468474.99999999994,
+          "accession": "0002039454-26-000007"
+        },
         {
           "insider": "Fouts John Louis",
           "date": "2026-11-30",
@@ -3361,12 +2991,12 @@
         "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001048268&type=4&dateb=&owner=include&count=40",
         "https://stockanalysis.com/stocks/iesc/statistics/"
       ],
-      "rank": 9,
+      "rank": 6,
       "grades": {
         "growth": "n/a",
-        "value": "C",
-        "momentum": "C",
-        "profitability": "C"
+        "value": "C-",
+        "momentum": "D-",
+        "profitability": "C-"
       },
       "gradeInputs": {
         "growth": "0/2",
@@ -3376,36 +3006,36 @@
       },
       "metrics": {
         "revenueGrowthPct": null,
-        "forwardPE": 13.06,
-        "peg": 0.69,
+        "forwardPE": 13.66,
+        "peg": 0.73,
         "epsGrowth3yPct": null,
-        "evSales": 1.49,
+        "evSales": 1.57,
         "grossMarginPct": 26.56,
         "operatingMarginPct": 13.511,
         "netMarginPct": 11.983,
         "fcfMarginPct": 4.498,
-        "chg3mPct": -49.13,
-        "chg6mPct": -51.91,
-        "chg1yPct": -26.38,
-        "relStrength1yPct": -28.72,
-        "priceAsOf": "2026-12-11"
+        "chg3mPct": -42.89,
+        "chg6mPct": -48.34,
+        "chg1yPct": -8.85,
+        "relStrength1yPct": -16.38,
+        "priceAsOf": "2026-12-18"
       }
     },
     {
-      "company": "Blue Owl Technology Finance Corp.",
-      "ticker": "OTF",
-      "sector": "n/a",
-      "price": 8.42,
-      "priceDate": "2026-12-11",
-      "marketCap": "$3.8B",
-      "forwardPE": 6.31,
-      "peg": 12.17,
+      "company": "Bunge Limited",
+      "ticker": "BG",
+      "sector": "Consumer Staples – Packaged Foods",
+      "price": 87.03,
+      "priceDate": "2026-12-18",
+      "marketCap": "$16.7B",
+      "forwardPE": 8.16,
+      "peg": "n/a",
       "revenueGrowth": "n/a",
       "alsoIn": [],
       "insiderCount": 3,
-      "totalBought": 709943.0,
-      "firstBuy": "2026-11-13",
-      "lastBuy": "2026-11-25",
+      "totalBought": 2053273.5,
+      "firstBuy": "2026-11-19",
+      "lastBuy": "2026-12-14",
       "keyFigures": [
         {
           "label": "Insiders buying",
@@ -3413,15 +3043,275 @@
         },
         {
           "label": "Total bought",
-          "value": "$710K"
+          "value": "$2.1M"
         },
         {
           "label": "Avg price paid",
-          "value": "$9.21"
+          "value": "$91.26"
         },
         {
           "label": "Buy dates",
-          "value": "2026-11-13 → 2026-11-25"
+          "value": "2026-11-19 → 2026-12-14"
+        }
+      ],
+      "checklist": [
+        {
+          "key": "i0",
+          "label": "Mahoney Christopher",
+          "met": true,
+          "detail": "Director: $1.6M (17,500 sh) on 2026-11-19, 2026-11-20, 2026-11-25"
+        },
+        {
+          "key": "i1",
+          "label": "Zenuk Mark N",
+          "met": true,
+          "detail": "Director: $230K (2,500 sh) on 2026-11-24"
+        },
+        {
+          "key": "i2",
+          "label": "Isman Adrian",
+          "met": true,
+          "detail": "Director: $220K (2,500 sh) on 2026-12-09, 2026-12-14"
+        }
+      ],
+      "risks": [
+        "Buyers are directors or large holders only, no executive officers"
+      ],
+      "analystRating": "Buy (9 analysts)",
+      "priceTarget": 137.56,
+      "transactions": [
+        {
+          "insider": "Isman Adrian",
+          "date": "2026-12-14",
+          "shares": 800.0,
+          "price": 87.75,
+          "value": 70200.0,
+          "accession": "0001628280-26-079705"
+        },
+        {
+          "insider": "Isman Adrian",
+          "date": "2026-12-09",
+          "shares": 1700.0,
+          "price": 88.01,
+          "value": 149617.0,
+          "accession": "0001628280-26-078612"
+        },
+        {
+          "insider": "Mahoney Christopher",
+          "date": "2026-11-25",
+          "shares": 5000.0,
+          "price": 88.37,
+          "value": 441850.0,
+          "accession": "0001628280-26-076221"
+        },
+        {
+          "insider": "Zenuk Mark N",
+          "date": "2026-11-24",
+          "shares": 2500.0,
+          "price": 91.9826,
+          "value": 229956.5,
+          "accession": "0001628280-26-076025"
+        },
+        {
+          "insider": "Mahoney Christopher",
+          "date": "2026-11-20",
+          "shares": 5000.0,
+          "price": 92.29,
+          "value": 461450.00000000006,
+          "accession": "0001628280-26-075421"
+        },
+        {
+          "insider": "Mahoney Christopher",
+          "date": "2026-11-19",
+          "shares": 7500.0,
+          "price": 93.36,
+          "value": 700200.0,
+          "accession": "0001628280-26-075421"
+        }
+      ],
+      "sourceUrl": [
+        "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001996862&type=4&dateb=&owner=include&count=40",
+        "https://stockanalysis.com/stocks/bg/statistics/"
+      ],
+      "rank": 7,
+      "metrics": {
+        "revenueGrowthPct": null,
+        "forwardPE": 8.16,
+        "peg": null,
+        "epsGrowth3yPct": 15.65,
+        "evSales": 0.37,
+        "grossMarginPct": 5.206,
+        "operatingMarginPct": 2.678,
+        "netMarginPct": 1.24,
+        "fcfMarginPct": -2.84,
+        "chg3mPct": -24.7,
+        "chg6mPct": -22.69,
+        "chg1yPct": -5.11,
+        "relStrength1yPct": -12.64,
+        "priceAsOf": "2026-12-18"
+      },
+      "grades": {
+        "growth": "C+",
+        "value": "B+",
+        "momentum": "C-",
+        "profitability": "F"
+      },
+      "gradeInputs": {
+        "growth": "1/2",
+        "value": "2/3",
+        "momentum": "3/3",
+        "profitability": "4/4"
+      }
+    },
+    {
+      "company": "Upstart Holdings Inc.",
+      "ticker": "UPST",
+      "sector": "Finance – Finance: Consumer Services",
+      "price": 17.97,
+      "priceDate": "2026-12-18",
+      "marketCap": "$1.8B",
+      "forwardPE": 6.51,
+      "peg": 0.24,
+      "revenueGrowth": "n/a",
+      "alsoIn": [],
+      "insiderCount": 3,
+      "totalBought": 1975733.0,
+      "firstBuy": "2026-11-19",
+      "lastBuy": "2026-12-10",
+      "keyFigures": [
+        {
+          "label": "Insiders buying",
+          "value": "3"
+        },
+        {
+          "label": "Total bought",
+          "value": "$2.0M"
+        },
+        {
+          "label": "Avg price paid",
+          "value": "$16.46"
+        },
+        {
+          "label": "Buy dates",
+          "value": "2026-11-19 → 2026-12-10"
+        }
+      ],
+      "checklist": [
+        {
+          "key": "i0",
+          "label": "Girouard Dave",
+          "met": true,
+          "detail": "Director, 10% owner: $951K (60,000 sh) on 2026-11-20"
+        },
+        {
+          "key": "i1",
+          "label": "Gu Paul",
+          "met": true,
+          "detail": "Director, Chief Executive Officer: $860K (50,000 sh) on 2026-11-19"
+        },
+        {
+          "key": "i2",
+          "label": "Bernard Peter J",
+          "met": true,
+          "detail": "Director: $165K (10,000 sh) on 2026-12-10"
+        }
+      ],
+      "risks": [
+        "Stock down 60% in a year: insiders may be buying a falling knife"
+      ],
+      "analystRating": "Buy (15 analysts)",
+      "priceTarget": 31.21,
+      "transactions": [
+        {
+          "insider": "Bernard Peter J",
+          "date": "2026-12-10",
+          "shares": 10000.0,
+          "price": 16.468,
+          "value": 164680.0,
+          "accession": "0002051703-26-000011"
+        },
+        {
+          "insider": "Girouard Dave",
+          "date": "2026-11-20",
+          "shares": 60000.0,
+          "price": 15.8498,
+          "value": 950988.0,
+          "accession": "0001832805-26-000011"
+        },
+        {
+          "insider": "Gu Paul",
+          "date": "2026-11-19",
+          "shares": 50000.0,
+          "price": 17.2013,
+          "value": 860065.0,
+          "accession": "0001832812-26-000016"
+        }
+      ],
+      "sourceUrl": [
+        "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001647639&type=4&dateb=&owner=include&count=40",
+        "https://stockanalysis.com/stocks/upst/statistics/"
+      ],
+      "rank": 8,
+      "metrics": {
+        "revenueGrowthPct": null,
+        "forwardPE": 6.51,
+        "peg": 0.24,
+        "epsGrowth3yPct": 30.23,
+        "evSales": 2.48,
+        "grossMarginPct": 83.259,
+        "operatingMarginPct": 7.655,
+        "netMarginPct": 4.706,
+        "fcfMarginPct": -13.51,
+        "chg3mPct": -28.12,
+        "chg6mPct": -44.59,
+        "chg1yPct": -61.79,
+        "relStrength1yPct": -69.32,
+        "priceAsOf": "2026-12-18"
+      },
+      "grades": {
+        "growth": "B",
+        "value": "B",
+        "momentum": "F",
+        "profitability": "D"
+      },
+      "gradeInputs": {
+        "growth": "1/2",
+        "value": "3/3",
+        "momentum": "3/3",
+        "profitability": "4/4"
+      }
+    },
+    {
+      "company": "Blue Owl Technology Finance Corp.",
+      "ticker": "OTF",
+      "sector": "n/a",
+      "price": 8.5,
+      "priceDate": "2026-12-18",
+      "marketCap": "$3.8B",
+      "forwardPE": 6.37,
+      "peg": 12.29,
+      "revenueGrowth": "n/a",
+      "alsoIn": [],
+      "insiderCount": 3,
+      "totalBought": 745352.5,
+      "firstBuy": "2026-11-23",
+      "lastBuy": "2026-12-03",
+      "keyFigures": [
+        {
+          "label": "Insiders buying",
+          "value": "3"
+        },
+        {
+          "label": "Total bought",
+          "value": "$745K"
+        },
+        {
+          "label": "Avg price paid",
+          "value": "$9.19"
+        },
+        {
+          "label": "Buy dates",
+          "value": "2026-11-23 → 2026-12-03"
         }
       ],
       "checklist": [
@@ -3439,17 +3329,25 @@
         },
         {
           "key": "i2",
-          "label": "Kaye Eric A.",
+          "label": "Weiler Melissa",
           "met": true,
-          "detail": "Director: $9K (1,000 sh) on 2026-11-13"
+          "detail": "Director: $45K (5,000 sh) on 2026-12-03"
         }
       ],
       "risks": [
-        "Stock down 42% in a year: insiders may be buying a falling knife"
+        "Stock down 39% in a year: insiders may be buying a falling knife"
       ],
       "analystRating": "Buy (8 analysts)",
       "priceTarget": 12.94,
       "transactions": [
+        {
+          "insider": "Weiler Melissa",
+          "date": "2026-12-03",
+          "shares": 5000.0,
+          "price": 8.9699,
+          "value": 44849.50000000001,
+          "accession": "0001193125-26-489705"
+        },
         {
           "insider": "Lamm, Jonathan",
           "date": "2026-11-25",
@@ -3473,65 +3371,59 @@
           "price": 9.1609,
           "value": 501201.9999,
           "accession": "0001193125-26-475725"
-        },
-        {
-          "insider": "Kaye Eric A.",
-          "date": "2026-11-13",
-          "shares": 1000.0,
-          "price": 9.44,
-          "value": 9440.0,
-          "accession": "0001193125-26-463546"
         }
       ],
       "sourceUrl": [
         "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001747777&type=4&dateb=&owner=include&count=40",
         "https://stockanalysis.com/stocks/otf/statistics/"
       ],
-      "rank": 10,
+      "rank": 9,
       "grades": {
         "growth": "n/a",
-        "value": "F",
-        "momentum": "B-",
-        "profitability": "A-"
+        "value": "D-",
+        "momentum": "C-",
+        "profitability": "A"
       },
       "gradeInputs": {
         "growth": "0/2",
         "value": "3/3",
         "momentum": "3/3",
-        "profitability": "4/4"
+        "profitability": "3/4"
       },
       "metrics": {
         "revenueGrowthPct": null,
-        "forwardPE": 6.31,
-        "peg": 12.17,
+        "forwardPE": 6.37,
+        "peg": 12.29,
         "epsGrowth3yPct": null,
-        "evSales": 8.14,
+        "evSales": 8.16,
         "grossMarginPct": 100.0,
         "operatingMarginPct": 75.177,
         "netMarginPct": 27.108,
-        "fcfMarginPct": -116.08,
-        "chg3mPct": -21.38,
-        "chg6mPct": -23.66,
-        "chg1yPct": -40.75,
-        "relStrength1yPct": -43.09,
-        "priceAsOf": "2026-12-11"
+        "fcfMarginPct": null,
+        "chg3mPct": -19.74,
+        "chg6mPct": -20.26,
+        "chg1yPct": -38.76,
+        "relStrength1yPct": -46.29,
+        "priceAsOf": "2026-12-18"
       }
     },
     {
-      "company": "PureCycle Technologies Inc.",
-      "ticker": "PCT",
-      "sector": "Industrials – Major Chemicals",
-      "price": 1.96,
-      "priceDate": "2026-12-11",
-      "marketCap": "$394M",
-      "forwardPE": "n/a",
-      "peg": "n/a",
+      "company": "Eaton Corporation PLC",
+      "ticker": "ETN",
+      "sector": "Technology – Industrial Machinery/Components",
+      "price": 335.34,
+      "priceDate": "2026-12-18",
+      "marketCap": "$130.3B",
+      "forwardPE": 20.9,
+      "peg": 1.86,
       "revenueGrowth": "n/a",
-      "alsoIn": [],
+      "alsoIn": [
+        "Insider Buys"
+      ],
       "insiderCount": 3,
-      "totalBought": 558846.0,
-      "firstBuy": "2026-11-13",
-      "lastBuy": "2026-11-20",
+      "totalBought": 649585.5,
+      "firstBuy": "2026-11-20",
+      "lastBuy": "2026-11-25",
       "keyFigures": [
         {
           "label": "Insiders buying",
@@ -3539,73 +3431,593 @@
         },
         {
           "label": "Total bought",
-          "value": "$559K"
+          "value": "$650K"
         },
         {
           "label": "Avg price paid",
-          "value": "$1.68"
+          "value": "$309.33"
         },
         {
           "label": "Buy dates",
-          "value": "2026-11-13 → 2026-11-20"
+          "value": "2026-11-20 → 2026-11-25"
         }
       ],
       "checklist": [
         {
           "key": "i0",
-          "label": "Olson Dustin",
+          "label": "Trabacchin Andrea",
           "met": true,
-          "detail": "Director, Chief Executive Officer: $372K (220,000 sh) on 2026-11-16"
+          "detail": "See Remarks below.: $504K (1,650 sh) on 2026-11-25"
         },
         {
           "key": "i1",
-          "label": "Musa Fernando",
+          "label": "Ruiz Sternadt Paulo",
           "met": true,
-          "detail": "Director, Executive Chairman: $98K (57,600 sh) on 2026-11-13"
+          "detail": "Director, See Remarks below.: $97K (300 sh) on 2026-11-20"
         },
         {
           "key": "i2",
-          "label": "Coombs Daniel M",
+          "label": "Foster David B",
           "met": true,
-          "detail": "Director: $89K (55,000 sh) on 2026-11-20"
+          "detail": "See Remarks below.: $49K (150 sh) on 2026-11-20"
         }
       ],
       "risks": [
-        "Stock down 79% in a year: insiders may be buying a falling knife"
+        "Buyers are directors or large holders only, no executive officers"
       ],
-      "analystRating": "Buy (5 analysts)",
-      "priceTarget": 6.4,
+      "analystRating": "Buy (28 analysts)",
+      "priceTarget": 436.46,
       "transactions": [
         {
-          "insider": "Coombs Daniel M",
+          "insider": "Trabacchin Andrea",
+          "date": "2026-11-25",
+          "shares": 1650.0,
+          "price": 305.61,
+          "value": 504256.5,
+          "accession": "0001104659-26-132815"
+        },
+        {
+          "insider": "Foster David B",
           "date": "2026-11-20",
-          "shares": 55000.0,
-          "price": 1.61,
-          "value": 88550.0,
-          "accession": "0001642974-26-000005"
+          "shares": 150.0,
+          "price": 323.6,
+          "value": 48540.0,
+          "accession": "0001104659-26-131074"
         },
         {
-          "insider": "Olson Dustin",
-          "date": "2026-11-16",
-          "shares": 220000.0,
-          "price": 1.69,
-          "value": 371800.0,
-          "accession": "0001847079-26-000013"
-        },
-        {
-          "insider": "Musa Fernando",
-          "date": "2026-11-13",
-          "shares": 57600.0,
-          "price": 1.71,
-          "value": 98496.0,
-          "accession": "0001847066-26-000009"
+          "insider": "RUIZ STERNADT PAULO",
+          "date": "2026-11-20",
+          "shares": 300.0,
+          "price": 322.63,
+          "value": 96789.0,
+          "accession": "0001104659-26-131076"
         }
       ],
       "sourceUrl": [
-        "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001830033&type=4&dateb=&owner=include&count=40",
-        "https://stockanalysis.com/stocks/pct/statistics/"
+        "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001551182&type=4&dateb=&owner=include&count=40",
+        "https://stockanalysis.com/stocks/etn/statistics/"
+      ],
+      "rank": 10,
+      "grades": {
+        "growth": "B-",
+        "value": "F",
+        "momentum": "C+",
+        "profitability": "C+"
+      },
+      "gradeInputs": {
+        "growth": "1/2",
+        "value": "3/3",
+        "momentum": "3/3",
+        "profitability": "4/4"
+      },
+      "metrics": {
+        "revenueGrowthPct": null,
+        "forwardPE": 20.9,
+        "peg": 1.86,
+        "epsGrowth3yPct": 16.3,
+        "evSales": 4.7,
+        "grossMarginPct": 35.155,
+        "operatingMarginPct": 17.721,
+        "netMarginPct": 12.184,
+        "fcfMarginPct": 11.865,
+        "chg3mPct": -21.05,
+        "chg6mPct": -20.49,
+        "chg1yPct": 6.14,
+        "relStrength1yPct": -1.39,
+        "priceAsOf": "2026-12-18"
+      }
+    },
+    {
+      "company": "Lumen Technologies Inc.",
+      "ticker": "LUMN",
+      "sector": "Telecommunications – Telecommunications Equipment",
+      "price": 5.3,
+      "priceDate": "2026-12-18",
+      "marketCap": "$5.5B",
+      "forwardPE": "n/a",
+      "peg": "n/a",
+      "revenueGrowth": "n/a",
+      "alsoIn": [],
+      "insiderCount": 3,
+      "totalBought": 406181.89,
+      "firstBuy": "2026-11-25",
+      "lastBuy": "2026-12-08",
+      "keyFigures": [
+        {
+          "label": "Insiders buying",
+          "value": "3"
+        },
+        {
+          "label": "Total bought",
+          "value": "$406K"
+        },
+        {
+          "label": "Avg price paid",
+          "value": "$3.74"
+        },
+        {
+          "label": "Buy dates",
+          "value": "2026-11-25 → 2026-12-08"
+        }
+      ],
+      "checklist": [
+        {
+          "key": "i0",
+          "label": "Johnson Kathleen E",
+          "met": true,
+          "detail": "Director, Chief Executive Officer: $201K (52,800 sh) on 2026-12-08"
+        },
+        {
+          "key": "i1",
+          "label": "Hinshaw John M",
+          "met": true,
+          "detail": "Director: $105K (30,000 sh) on 2026-11-25"
+        },
+        {
+          "key": "i2",
+          "label": "Fowler James",
+          "met": true,
+          "detail": "EVP, Chief Tech & Product Off.: $100K (25,773 sh) on 2026-12-04"
+        }
+      ],
+      "risks": [
+        "Stock down 31% in a year: insiders may be buying a falling knife"
+      ],
+      "analystRating": "Hold (10 analysts)",
+      "priceTarget": 5.92,
+      "transactions": [
+        {
+          "insider": "Johnson Kathleen E",
+          "date": "2026-12-08",
+          "shares": 52800.0,
+          "price": 3.8108,
+          "value": 201210.24,
+          "accession": "0001831269-26-000005"
+        },
+        {
+          "insider": "Fowler James",
+          "date": "2026-12-04",
+          "shares": 25773.195,
+          "price": 3.8789,
+          "value": 99971.64608549999,
+          "accession": "0000018926-26-000082"
+        },
+        {
+          "insider": "Hinshaw John M",
+          "date": "2026-11-25",
+          "shares": 30000.0,
+          "price": 3.5,
+          "value": 105000.0,
+          "accession": "0000018926-26-000080"
+        }
+      ],
+      "sourceUrl": [
+        "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000018926&type=4&dateb=&owner=include&count=40",
+        "https://stockanalysis.com/stocks/lumn/statistics/"
       ],
       "rank": 11,
+      "metrics": {
+        "revenueGrowthPct": null,
+        "forwardPE": null,
+        "peg": null,
+        "epsGrowth3yPct": null,
+        "evSales": 1.57,
+        "grossMarginPct": 48.438,
+        "operatingMarginPct": -4.188,
+        "netMarginPct": -5.829,
+        "fcfMarginPct": -8.61,
+        "chg3mPct": -17.19,
+        "chg6mPct": -35.37,
+        "chg1yPct": -32.4,
+        "relStrength1yPct": -39.93,
+        "priceAsOf": "2026-12-18"
+      },
+      "grades": {
+        "growth": "n/a",
+        "value": "B-",
+        "momentum": "D+",
+        "profitability": "F"
+      },
+      "gradeInputs": {
+        "growth": "0/2",
+        "value": "1/3",
+        "momentum": "3/3",
+        "profitability": "4/4"
+      }
+    },
+    {
+      "company": "Home Bancorp Inc.",
+      "ticker": "HBCP",
+      "sector": "Finance – Banks",
+      "price": 55.7,
+      "priceDate": "2026-12-18",
+      "marketCap": "$433M",
+      "forwardPE": 9.29,
+      "peg": "n/a",
+      "revenueGrowth": "n/a",
+      "alsoIn": [],
+      "insiderCount": 3,
+      "totalBought": 399681.25,
+      "firstBuy": "2026-11-20",
+      "lastBuy": "2026-12-15",
+      "keyFigures": [
+        {
+          "label": "Insiders buying",
+          "value": "3"
+        },
+        {
+          "label": "Total bought",
+          "value": "$400K"
+        },
+        {
+          "label": "Avg price paid",
+          "value": "$59.97"
+        },
+        {
+          "label": "Buy dates",
+          "value": "2026-11-20 → 2026-12-15"
+        }
+      ],
+      "checklist": [
+        {
+          "key": "i0",
+          "label": "Hill Darren M",
+          "met": true,
+          "detail": "Chief Risk Officer: $315K (5,165 sh) on 2026-11-20"
+        },
+        {
+          "key": "i1",
+          "label": "Rader Chris P",
+          "met": true,
+          "detail": "Director: $58K (1,000 sh) on 2026-11-23, 2026-12-15"
+        },
+        {
+          "key": "i2",
+          "label": "Guidry Darren E.",
+          "met": true,
+          "detail": "President: $27K (500 sh) on 2026-12-15"
+        }
+      ],
+      "risks": [
+        "No data-driven red flags; insiders can still be wrong"
+      ],
+      "analystRating": "Hold (4 analysts)",
+      "priceTarget": 68.0,
+      "transactions": [
+        {
+          "insider": "RADER CHRIS P",
+          "date": "2026-12-15",
+          "shares": 500.0,
+          "price": 54.06,
+          "value": 27030.0,
+          "accession": "0001436425-26-000082"
+        },
+        {
+          "insider": "GUIDRY DARREN E.",
+          "date": "2026-12-15",
+          "shares": 500.0,
+          "price": 54.0258,
+          "value": 27012.899999999998,
+          "accession": "0001436425-26-000084"
+        },
+        {
+          "insider": "RADER CHRIS P",
+          "date": "2026-11-23",
+          "shares": 500.0,
+          "price": 61.25,
+          "value": 30625.0,
+          "accession": "0001436425-26-000080"
+        },
+        {
+          "insider": "Hill Darren M",
+          "date": "2026-11-20",
+          "shares": 5165.0,
+          "price": 60.99,
+          "value": 315013.35000000003,
+          "accession": "0001436425-26-000078"
+        }
+      ],
+      "sourceUrl": [
+        "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001436425&type=4&dateb=&owner=include&count=40",
+        "https://stockanalysis.com/stocks/hbcp/statistics/"
+      ],
+      "rank": 12,
+      "metrics": {
+        "revenueGrowthPct": null,
+        "forwardPE": 9.29,
+        "peg": null,
+        "epsGrowth3yPct": 2.69,
+        "evSales": 2.02,
+        "grossMarginPct": 100.0,
+        "operatingMarginPct": 40.077,
+        "netMarginPct": 29.069,
+        "fcfMarginPct": 35.477,
+        "chg3mPct": -18.77,
+        "chg6mPct": -15.96,
+        "chg1yPct": -9.27,
+        "relStrength1yPct": -16.8,
+        "priceAsOf": "2026-12-18"
+      },
+      "grades": {
+        "growth": "F",
+        "value": "C",
+        "momentum": "C",
+        "profitability": "A"
+      },
+      "gradeInputs": {
+        "growth": "1/2",
+        "value": "2/3",
+        "momentum": "3/3",
+        "profitability": "4/4"
+      }
+    },
+    {
+      "company": "Equity Bancshares Inc.",
+      "ticker": "EQBK",
+      "sector": "Finance – Major Banks",
+      "price": 41.61,
+      "priceDate": "2026-12-18",
+      "marketCap": "$858M",
+      "forwardPE": 7.86,
+      "peg": "n/a",
+      "revenueGrowth": "n/a",
+      "alsoIn": [],
+      "insiderCount": 3,
+      "totalBought": 297176.4,
+      "firstBuy": "2026-11-25",
+      "lastBuy": "2026-12-16",
+      "keyFigures": [
+        {
+          "label": "Insiders buying",
+          "value": "3"
+        },
+        {
+          "label": "Total bought",
+          "value": "$297K"
+        },
+        {
+          "label": "Avg price paid",
+          "value": "$43.45"
+        },
+        {
+          "label": "Buy dates",
+          "value": "2026-11-25 → 2026-12-16"
+        }
+      ],
+      "checklist": [
+        {
+          "key": "i0",
+          "label": "Schlehuber Lisa Ann",
+          "met": true,
+          "detail": "Director: $200K (4,550 sh) on 2026-12-15"
+        },
+        {
+          "key": "i1",
+          "label": "Rogerson Donald Scott",
+          "met": true,
+          "detail": "Director: $62K (1,500 sh) on 2026-12-16"
+        },
+        {
+          "key": "i2",
+          "label": "Sems Richard M",
+          "met": true,
+          "detail": "Chief Executive Officer, Bank: $35K (790 sh) on 2026-11-25, 2026-12-09"
+        }
+      ],
+      "risks": [
+        "No data-driven red flags; insiders can still be wrong"
+      ],
+      "analystRating": "Buy (7 analysts)",
+      "priceTarget": 52.43,
+      "transactions": [
+        {
+          "insider": "Rogerson Donald Scott",
+          "date": "2026-12-16",
+          "shares": 1500.0,
+          "price": 41.41,
+          "value": 62114.99999999999,
+          "accession": "0002133000-26-000009"
+        },
+        {
+          "insider": "Schlehuber Lisa Ann",
+          "date": "2026-12-15",
+          "shares": 4350.0,
+          "price": 44.0,
+          "value": 191400.0,
+          "accession": "0002133572-26-000005"
+        },
+        {
+          "insider": "Schlehuber Lisa Ann",
+          "date": "2026-12-15",
+          "shares": 200.0,
+          "price": 43.98,
+          "value": 8796.0,
+          "accession": "0002133572-26-000005"
+        },
+        {
+          "insider": "Sems Richard M",
+          "date": "2026-12-09",
+          "shares": 110.0,
+          "price": 43.64,
+          "value": 4800.4,
+          "accession": "0001976329-26-000006"
+        },
+        {
+          "insider": "Sems Richard M",
+          "date": "2026-12-09",
+          "shares": 570.0,
+          "price": 43.66,
+          "value": 24886.199999999997,
+          "accession": "0001976329-26-000006"
+        },
+        {
+          "insider": "Sems Richard M",
+          "date": "2026-11-25",
+          "shares": 110.0,
+          "price": 47.08,
+          "value": 5178.8,
+          "accession": "0001976329-26-000005"
+        }
+      ],
+      "sourceUrl": [
+        "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001227500&type=4&dateb=&owner=include&count=40",
+        "https://stockanalysis.com/stocks/eqbk/statistics/"
+      ],
+      "rank": 13,
+      "metrics": {
+        "revenueGrowthPct": null,
+        "forwardPE": 7.86,
+        "peg": null,
+        "epsGrowth3yPct": 12.12,
+        "evSales": 3.36,
+        "grossMarginPct": 100.0,
+        "operatingMarginPct": 43.273,
+        "netMarginPct": 29.375,
+        "fcfMarginPct": 14.15,
+        "chg3mPct": -15.13,
+        "chg6mPct": -10.71,
+        "chg1yPct": -12.4,
+        "relStrength1yPct": -19.93,
+        "priceAsOf": "2026-12-18"
+      },
+      "grades": {
+        "growth": "D-",
+        "value": "D+",
+        "momentum": "B",
+        "profitability": "A-"
+      },
+      "gradeInputs": {
+        "growth": "1/2",
+        "value": "2/3",
+        "momentum": "3/3",
+        "profitability": "4/4"
+      }
+    },
+    {
+      "company": "Uranium Energy Corp.",
+      "ticker": "UEC",
+      "sector": "Basic Materials – Other Metals and Minerals",
+      "price": 5.7,
+      "priceDate": "2026-12-18",
+      "marketCap": "$2.8B",
+      "forwardPE": "n/a",
+      "peg": "n/a",
+      "revenueGrowth": "n/a",
+      "alsoIn": [],
+      "insiderCount": 3,
+      "totalBought": 252255.0,
+      "firstBuy": "2026-12-11",
+      "lastBuy": "2026-12-11",
+      "keyFigures": [
+        {
+          "label": "Insiders buying",
+          "value": "3"
+        },
+        {
+          "label": "Total bought",
+          "value": "$252K"
+        },
+        {
+          "label": "Avg price paid",
+          "value": "$5.10"
+        },
+        {
+          "label": "Buy dates",
+          "value": "2026-12-11"
+        }
+      ],
+      "checklist": [
+        {
+          "key": "i0",
+          "label": "Adnani Amir",
+          "met": true,
+          "detail": "Director, President and CEO: $125K (25,000 sh) on 2026-12-11"
+        },
+        {
+          "key": "i1",
+          "label": "Melbye Scott",
+          "met": true,
+          "detail": "EXECUTIVE VICE PRESIDENT: $75K (14,500 sh) on 2026-12-11"
+        },
+        {
+          "key": "i2",
+          "label": "Man Josephine",
+          "met": true,
+          "detail": "Chief Financial Officer: $52K (10,000 sh) on 2026-12-11"
+        }
+      ],
+      "risks": [
+        "Stock down 51% in a year: insiders may be buying a falling knife"
+      ],
+      "analystRating": "Buy (11 analysts)",
+      "priceTarget": 12.5,
+      "transactions": [
+        {
+          "insider": "Adnani Amir",
+          "date": "2026-12-11",
+          "shares": 25000.0,
+          "price": 5.0,
+          "value": 125000.0,
+          "accession": "0001437749-26-039456"
+        },
+        {
+          "insider": "Man Josephine",
+          "date": "2026-12-11",
+          "shares": 10000.0,
+          "price": 5.2,
+          "value": 52000.0,
+          "accession": "0001437749-26-039461"
+        },
+        {
+          "insider": "MELBYE SCOTT",
+          "date": "2026-12-11",
+          "shares": 14500.0,
+          "price": 5.19,
+          "value": 75255.0,
+          "accession": "0001437749-26-039488"
+        }
+      ],
+      "sourceUrl": [
+        "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001334933&type=4&dateb=&owner=include&count=40",
+        "https://stockanalysis.com/stocks/uec/statistics/"
+      ],
+      "rank": 14,
+      "metrics": {
+        "revenueGrowthPct": null,
+        "forwardPE": null,
+        "peg": null,
+        "epsGrowth3yPct": null,
+        "evSales": 64.24,
+        "grossMarginPct": -220.011,
+        "operatingMarginPct": -407.938,
+        "netMarginPct": -496.48,
+        "fcfMarginPct": -343.36,
+        "chg3mPct": -41.9,
+        "chg6mPct": -52.54,
+        "chg1yPct": -52.22,
+        "relStrength1yPct": -59.75,
+        "priceAsOf": "2026-12-18"
+      },
       "grades": {
         "growth": "n/a",
         "value": "F",
@@ -3617,643 +4029,13 @@
         "value": "1/3",
         "momentum": "3/3",
         "profitability": "4/4"
-      },
-      "metrics": {
-        "revenueGrowthPct": null,
-        "forwardPE": null,
-        "peg": null,
-        "epsGrowth3yPct": null,
-        "evSales": 55.36,
-        "grossMarginPct": -813.86,
-        "operatingMarginPct": -1203.698,
-        "netMarginPct": -1448.32,
-        "fcfMarginPct": -1527.69,
-        "chg3mPct": -67.44,
-        "chg6mPct": -78.27,
-        "chg1yPct": -79.24,
-        "relStrength1yPct": -81.58,
-        "priceAsOf": "2026-12-11"
-      }
-    },
-    {
-      "company": "PicS N.V. Class A",
-      "ticker": "PICS",
-      "sector": "Finance – Finance: Consumer Services",
-      "price": 5.0,
-      "priceDate": "2026-12-11",
-      "marketCap": "$648M",
-      "forwardPE": 2.41,
-      "peg": 0.04,
-      "revenueGrowth": "n/a",
-      "alsoIn": [],
-      "insiderCount": 3,
-      "totalBought": 556660.38,
-      "firstBuy": "2026-11-18",
-      "lastBuy": "2026-11-19",
-      "keyFigures": [
-        {
-          "label": "Insiders buying",
-          "value": "3"
-        },
-        {
-          "label": "Total bought",
-          "value": "$557K"
-        },
-        {
-          "label": "Avg price paid",
-          "value": "$4.84"
-        },
-        {
-          "label": "Buy dates",
-          "value": "2026-11-18 → 2026-11-19"
-        }
-      ],
-      "checklist": [
-        {
-          "key": "i0",
-          "label": "Teixeira Linares Marcio Antonio",
-          "met": true,
-          "detail": "Director: $299K (60,000 sh) on 2026-11-18"
-        },
-        {
-          "key": "i1",
-          "label": "Pruett William Rodney",
-          "met": true,
-          "detail": "Director: $233K (50,000 sh) on 2026-11-18"
-        },
-        {
-          "key": "i2",
-          "label": "Costa De Moura Mauricio",
-          "met": true,
-          "detail": "Director: $25K (4,962 sh) on 2026-11-19"
-        }
-      ],
-      "risks": [
-        "Buyers are directors or large holders only, no executive officers"
-      ],
-      "analystRating": "Strong Buy (9 analysts)",
-      "priceTarget": 13.08,
-      "transactions": [
-        {
-          "insider": "Costa de Moura Mauricio",
-          "date": "2026-11-19",
-          "shares": 4962.0,
-          "price": 4.99,
-          "value": 24760.38,
-          "accession": "0001213900-26-122452"
-        },
-        {
-          "insider": "Teixeira Linares Marcio Antonio",
-          "date": "2026-11-18",
-          "shares": 60000.0,
-          "price": 4.99,
-          "value": 299400.0,
-          "accession": "0001213900-26-122444"
-        },
-        {
-          "insider": "Pruett William Rodney",
-          "date": "2026-11-18",
-          "shares": 50000.0,
-          "price": 4.65,
-          "value": 232500.00000000003,
-          "accession": "0001213900-26-122460"
-        }
-      ],
-      "sourceUrl": [
-        "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001841644&type=4&dateb=&owner=include&count=40",
-        "https://stockanalysis.com/stocks/pics/statistics/"
-      ],
-      "rank": 12,
-      "grades": {
-        "growth": "B+",
-        "value": "A+",
-        "momentum": "D-",
-        "profitability": "B-"
-      },
-      "gradeInputs": {
-        "growth": "1/2",
-        "value": "3/3",
-        "momentum": "2/3",
-        "profitability": "4/4"
-      },
-      "metrics": {
-        "revenueGrowthPct": null,
-        "forwardPE": 2.41,
-        "peg": 0.04,
-        "epsGrowth3yPct": 54.96,
-        "evSales": 0.13,
-        "grossMarginPct": 83.974,
-        "operatingMarginPct": 41.21,
-        "netMarginPct": 9.338,
-        "fcfMarginPct": -18.29,
-        "chg3mPct": -51.03,
-        "chg6mPct": -53.79,
-        "chg1yPct": null,
-        "relStrength1yPct": null,
-        "priceAsOf": "2026-12-11"
-      }
-    },
-    {
-      "company": "Corteva Inc.",
-      "ticker": "CTVA",
-      "sector": "Consumer Staples – Farming/Seeds/Milling",
-      "price": 7.75,
-      "priceDate": "2026-12-11",
-      "marketCap": "$5.2B",
-      "forwardPE": 10.24,
-      "peg": 1.81,
-      "revenueGrowth": "n/a",
-      "alsoIn": [],
-      "insiderCount": 3,
-      "totalBought": 523185.41,
-      "firstBuy": "2026-11-13",
-      "lastBuy": "2026-11-19",
-      "keyFigures": [
-        {
-          "label": "Insiders buying",
-          "value": "3"
-        },
-        {
-          "label": "Total bought",
-          "value": "$523K"
-        },
-        {
-          "label": "Avg price paid",
-          "value": "$9.23"
-        },
-        {
-          "label": "Buy dates",
-          "value": "2026-11-13 → 2026-11-19"
-        }
-      ],
-      "checklist": [
-        {
-          "key": "i0",
-          "label": "Kissam Luther C Iv",
-          "met": true,
-          "detail": "Chief Executive Officer: $300K (32,292 sh) on 2026-11-13"
-        },
-        {
-          "key": "i1",
-          "label": "Page Gregory R",
-          "met": true,
-          "detail": "Director: $185K (20,000 sh) on 2026-11-13, 2026-11-16"
-        },
-        {
-          "key": "i2",
-          "label": "Engel Klaus A",
-          "met": true,
-          "detail": "Director: $37K (4,400 sh) on 2026-11-19"
-        }
-      ],
-      "risks": [
-        "No data-driven red flags; insiders can still be wrong"
-      ],
-      "analystRating": "Buy (18 analysts)",
-      "priceTarget": 12.72,
-      "transactions": [
-        {
-          "insider": "Engel Klaus A",
-          "date": "2026-11-19",
-          "shares": 4400.0,
-          "price": 8.5166,
-          "value": 37473.04,
-          "accession": "0001193125-26-472353"
-        },
-        {
-          "insider": "PAGE GREGORY R",
-          "date": "2026-11-16",
-          "shares": 10000.0,
-          "price": 9.25,
-          "value": 92500.0,
-          "accession": "0001193125-26-463735"
-        },
-        {
-          "insider": "KISSAM LUTHER C IV",
-          "date": "2026-11-13",
-          "shares": 32292.0,
-          "price": 9.2999,
-          "value": 300312.3708,
-          "accession": "0001193125-26-463714"
-        },
-        {
-          "insider": "PAGE GREGORY R",
-          "date": "2026-11-13",
-          "shares": 10000.0,
-          "price": 9.29,
-          "value": 92899.99999999999,
-          "accession": "0001193125-26-463735"
-        }
-      ],
-      "sourceUrl": [
-        "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001755672&type=4&dateb=&owner=include&count=40",
-        "https://stockanalysis.com/stocks/ctva/statistics/"
-      ],
-      "rank": 13,
-      "grades": {
-        "growth": "n/a",
-        "value": "D-",
-        "momentum": "D+",
-        "profitability": "D+"
-      },
-      "gradeInputs": {
-        "growth": "0/2",
-        "value": "3/3",
-        "momentum": "3/3",
-        "profitability": "4/4"
-      },
-      "metrics": {
-        "revenueGrowthPct": null,
-        "forwardPE": 10.24,
-        "peg": 1.81,
-        "epsGrowth3yPct": null,
-        "evSales": 0.85,
-        "grossMarginPct": 41.606,
-        "operatingMarginPct": 15.515,
-        "netMarginPct": 4.366,
-        "fcfMarginPct": -14.71,
-        "chg3mPct": -50.33,
-        "chg6mPct": -44.33,
-        "chg1yPct": -36.89,
-        "relStrength1yPct": -39.23,
-        "priceAsOf": "2026-12-11"
-      }
-    },
-    {
-      "company": "Contango Silver & Gold Inc.",
-      "ticker": "CTGO",
-      "sector": "Basic Materials – Precious Metals",
-      "price": 10.23,
-      "priceDate": "2026-12-11",
-      "marketCap": "$343M",
-      "forwardPE": 4.55,
-      "peg": "n/a",
-      "revenueGrowth": "n/a",
-      "alsoIn": [],
-      "insiderCount": 3,
-      "totalBought": 472626.51,
-      "firstBuy": "2026-11-17",
-      "lastBuy": "2026-11-19",
-      "keyFigures": [
-        {
-          "label": "Insiders buying",
-          "value": "3"
-        },
-        {
-          "label": "Total bought",
-          "value": "$473K"
-        },
-        {
-          "label": "Avg price paid",
-          "value": "$10.56"
-        },
-        {
-          "label": "Buy dates",
-          "value": "2026-11-17 → 2026-11-19"
-        }
-      ],
-      "checklist": [
-        {
-          "key": "i0",
-          "label": "Juneau John B",
-          "met": true,
-          "detail": "Director: $296K (28,005 sh) on 2026-11-17, 2026-11-18"
-        },
-        {
-          "key": "i1",
-          "label": "Van Nieuwenhuyse Rick",
-          "met": true,
-          "detail": "Director, CEO: $101K (9,258 sh) on 2026-11-17"
-        },
-        {
-          "key": "i2",
-          "label": "Nauman Clynton R.",
-          "met": true,
-          "detail": "Director: $75K (7,500 sh) on 2026-11-19"
-        }
-      ],
-      "risks": [
-        "Stock down 62% in a year: insiders may be buying a falling knife"
-      ],
-      "analystRating": "Buy (7 analysts)",
-      "priceTarget": 28.33,
-      "transactions": [
-        {
-          "insider": "Nauman Clynton R.",
-          "date": "2026-11-19",
-          "shares": 7500.0,
-          "price": 10.06,
-          "value": 75450.0,
-          "accession": "0001193125-26-469337"
-        },
-        {
-          "insider": "JUNEAU JOHN B",
-          "date": "2026-11-18",
-          "shares": 9705.0,
-          "price": 10.03,
-          "value": 97341.15,
-          "accession": "0001193125-26-469338"
-        },
-        {
-          "insider": "JUNEAU JOHN B",
-          "date": "2026-11-17",
-          "shares": 18300.0,
-          "price": 10.86,
-          "value": 198738.0,
-          "accession": "0001193125-26-467775"
-        },
-        {
-          "insider": "Van Nieuwenhuyse Rick",
-          "date": "2026-11-17",
-          "shares": 9258.0,
-          "price": 10.92,
-          "value": 101097.36,
-          "accession": "0001193125-26-467841"
-        }
-      ],
-      "sourceUrl": [
-        "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001502377&type=4&dateb=&owner=include&count=40",
-        "https://stockanalysis.com/stocks/ctgo/statistics/"
-      ],
-      "rank": 14,
-      "grades": {
-        "growth": "n/a",
-        "value": "A",
-        "momentum": "D",
-        "profitability": "n/a"
-      },
-      "gradeInputs": {
-        "growth": "0/2",
-        "value": "1/3",
-        "momentum": "3/3",
-        "profitability": "0/4"
-      },
-      "metrics": {
-        "revenueGrowthPct": null,
-        "forwardPE": 4.55,
-        "peg": null,
-        "epsGrowth3yPct": null,
-        "evSales": null,
-        "grossMarginPct": null,
-        "operatingMarginPct": null,
-        "netMarginPct": null,
-        "fcfMarginPct": null,
-        "chg3mPct": -44.13,
-        "chg6mPct": -35.94,
-        "chg1yPct": -62.88,
-        "relStrength1yPct": -65.22,
-        "priceAsOf": "2026-12-11"
-      }
-    },
-    {
-      "company": "ARKO Petroleum Corp.",
-      "ticker": "APC",
-      "sector": "Energy – Oil Refining/Marketing",
-      "price": 15.84,
-      "priceDate": "2026-12-11",
-      "marketCap": "$754M",
-      "forwardPE": 20.31,
-      "peg": "n/a",
-      "revenueGrowth": "n/a",
-      "alsoIn": [],
-      "insiderCount": 3,
-      "totalBought": 402040.0,
-      "firstBuy": "2026-11-18",
-      "lastBuy": "2026-11-20",
-      "keyFigures": [
-        {
-          "label": "Insiders buying",
-          "value": "3"
-        },
-        {
-          "label": "Total bought",
-          "value": "$402K"
-        },
-        {
-          "label": "Avg price paid",
-          "value": "$13.40"
-        },
-        {
-          "label": "Buy dates",
-          "value": "2026-11-18 → 2026-11-20"
-        }
-      ],
-      "checklist": [
-        {
-          "key": "i0",
-          "label": "Heyer Andrew R",
-          "met": true,
-          "detail": "Director: $279K (20,000 sh) on 2026-11-18"
-        },
-        {
-          "key": "i1",
-          "label": "Friedman Avram Z",
-          "met": true,
-          "detail": "Director: $97K (8,000 sh) on 2026-11-19"
-        },
-        {
-          "key": "i2",
-          "label": "Bricks Maury",
-          "met": true,
-          "detail": "General Counsel and Secretary: $26K (2,000 sh) on 2026-11-20"
-        }
-      ],
-      "risks": [
-        "Buyers are directors or large holders only, no executive officers"
-      ],
-      "analystRating": "Strong Buy (4 analysts)",
-      "priceTarget": 21.25,
-      "transactions": [
-        {
-          "insider": "Bricks Maury",
-          "date": "2026-11-20",
-          "shares": 2000.0,
-          "price": 12.92,
-          "value": 25840.0,
-          "accession": "0001193125-26-472324"
-        },
-        {
-          "insider": "FRIEDMAN AVRAM Z",
-          "date": "2026-11-19",
-          "shares": 8000.0,
-          "price": 12.15,
-          "value": 97200.0,
-          "accession": "0001193125-26-472323"
-        },
-        {
-          "insider": "HEYER ANDREW R",
-          "date": "2026-11-18",
-          "shares": 20000.0,
-          "price": 13.95,
-          "value": 279000.0,
-          "accession": "0001193125-26-468657"
-        }
-      ],
-      "sourceUrl": [
-        "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002080921&type=4&dateb=&owner=include&count=40",
-        "https://stockanalysis.com/stocks/apc/statistics/"
-      ],
-      "rank": 15,
-      "grades": {
-        "growth": "D-",
-        "value": "C-",
-        "momentum": "B+",
-        "profitability": "F"
-      },
-      "gradeInputs": {
-        "growth": "1/2",
-        "value": "2/3",
-        "momentum": "2/3",
-        "profitability": "4/4"
-      },
-      "metrics": {
-        "revenueGrowthPct": null,
-        "forwardPE": 20.31,
-        "peg": null,
-        "epsGrowth3yPct": 0.52,
-        "evSales": 0.24,
-        "grossMarginPct": 4.791,
-        "operatingMarginPct": 1.43,
-        "netMarginPct": 0.654,
-        "fcfMarginPct": 0.331,
-        "chg3mPct": -16.28,
-        "chg6mPct": -21.89,
-        "chg1yPct": null,
-        "relStrength1yPct": null,
-        "priceAsOf": "2026-12-11"
-      }
-    },
-    {
-      "company": "TPG RE Finance Trust Inc.",
-      "ticker": "TRTX",
-      "sector": "Real Estate – Real Estate Investment Trusts",
-      "price": 6.37,
-      "priceDate": "2026-12-11",
-      "marketCap": "$483M",
-      "forwardPE": 5.88,
-      "peg": 1.19,
-      "revenueGrowth": "n/a",
-      "alsoIn": [],
-      "insiderCount": 3,
-      "totalBought": 337324.32,
-      "firstBuy": "2026-11-12",
-      "lastBuy": "2026-11-20",
-      "keyFigures": [
-        {
-          "label": "Insiders buying",
-          "value": "3"
-        },
-        {
-          "label": "Total bought",
-          "value": "$337K"
-        },
-        {
-          "label": "Avg price paid",
-          "value": "$6.52"
-        },
-        {
-          "label": "Buy dates",
-          "value": "2026-11-12 → 2026-11-20"
-        }
-      ],
-      "checklist": [
-        {
-          "key": "i0",
-          "label": "Schuster Todd",
-          "met": true,
-          "detail": "Director: $225K (34,272 sh) on 2026-11-16"
-        },
-        {
-          "key": "i1",
-          "label": "Smith Michael Bradley",
-          "met": true,
-          "detail": "Director: $96K (15,000 sh) on 2026-11-12, 2026-11-20"
-        },
-        {
-          "key": "i2",
-          "label": "Gillmore Michael",
-          "met": true,
-          "detail": "Director: $16K (2,500 sh) on 2026-11-12"
-        }
-      ],
-      "risks": [
-        "Buyers are directors or large holders only, no executive officers"
-      ],
-      "analystRating": "Buy (6 analysts)",
-      "priceTarget": 9.38,
-      "transactions": [
-        {
-          "insider": "Smith Michael Bradley",
-          "date": "2026-11-20",
-          "shares": 10000.0,
-          "price": 6.4,
-          "value": 64000.0,
-          "accession": "0001193125-26-473330"
-        },
-        {
-          "insider": "Schuster Todd",
-          "date": "2026-11-16",
-          "shares": 34272.0,
-          "price": 6.56,
-          "value": 224824.31999999998,
-          "accession": "0001193125-26-466221"
-        },
-        {
-          "insider": "Gillmore Michael",
-          "date": "2026-11-12",
-          "shares": 2500.0,
-          "price": 6.5,
-          "value": 16250.0,
-          "accession": "0001193125-26-460638"
-        },
-        {
-          "insider": "Smith Michael Bradley",
-          "date": "2026-11-12",
-          "shares": 5000.0,
-          "price": 6.45,
-          "value": 32250.0,
-          "accession": "0001193125-26-460639"
-        }
-      ],
-      "sourceUrl": [
-        "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001630472&type=4&dateb=&owner=include&count=40",
-        "https://stockanalysis.com/stocks/trtx/statistics/"
-      ],
-      "rank": 16,
-      "grades": {
-        "growth": "D",
-        "value": "D",
-        "momentum": "B",
-        "profitability": "A"
-      },
-      "gradeInputs": {
-        "growth": "1/2",
-        "value": "3/3",
-        "momentum": "3/3",
-        "profitability": "4/4"
-      },
-      "metrics": {
-        "revenueGrowthPct": null,
-        "forwardPE": 5.88,
-        "peg": 1.19,
-        "epsGrowth3yPct": 5.84,
-        "evSales": 38.48,
-        "grossMarginPct": 73.917,
-        "operatingMarginPct": 38.45,
-        "netMarginPct": 38.112,
-        "fcfMarginPct": 71.49,
-        "chg3mPct": -14.15,
-        "chg6mPct": -25.76,
-        "chg1yPct": -30.23,
-        "relStrength1yPct": -32.57,
-        "priceAsOf": "2026-12-11"
       }
     }
   ],
   "grading": {
-    "asOf": "2026-12-13",
-    "spy1yPct": 2.34,
-    "pool": "28 stocks (this list's picks + bench)",
+    "asOf": "2026-12-19",
+    "spy1yPct": 7.53,
+    "pool": "26 stocks (this list's picks + bench)",
     "scale": "Percentile rank within the pool: A+ top 3%, A 90-97, A- 83-90, B+ 77-83, B 70-77, B- 63-70, C+ 57-63, C 50-57, C- 43-50, D+ 37-43, D 30-37, D- 23-30, F bottom 23%.",
     "inputs": {
       "growth": "TTM revenue growth (YoY) and EPS growth forecast (3-yr CAGR, StockAnalysis)",
