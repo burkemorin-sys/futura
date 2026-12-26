@@ -1,34 +1,34 @@
 {
   "schemaVersion": 1,
-  "lastUpdated": "2026-12-19",
-  "priceDate": "2026-12-18",
+  "lastUpdated": "2026-12-26",
+  "priceDate": "2026-12-24",
   "method": "Risk It is a maximum-growth screen that accepts much higher risk. We start from every US-listed stock in the StockAnalysis / S&P Global screener and keep those with a market cap over $300M, at least $10M a day of average trading volume, TTM revenue of $50M or more, coverage from 5+ analysts with a price target, and growth that is current and expected to continue (latest-quarter revenue up 15%+ YoY and consensus revenue growth of 15%+ this fiscal year and 10%+ next). Mortgage REITs, SPACs and anything already in Growth Picks are excluded. Each stock is scored 0–100: TTM revenue growth up to 40 (full marks at 150%+); acceleration (TTM growth above the prior fiscal year's) +5; momentum up to 25, measured as true relative strength — the stock's 1-year price change versus the S&P 500 (SPY), scaled as clamp((RS+50)/150×25), using 6- or 3-month relative strength for IPOs under a year old; upside to the consensus price target up to 20 (full marks at 100%+); and consensus Strong Buy 10 / Buy 7 / Hold 2. There is no valuation cap and losses are allowed. The top 12 are the picks and the next 18 form the ranked bench. Excludes bitcoin/crypto miners (including miners pivoting to AI/HPC hosting that still earn meaningful mining revenue). Also excludes crypto-treasury companies whose main strategy is holding or staking crypto (e.g. SBET, BMNR, MSTR).",
-  "dataNotes": "Prices (Dec 18, 2026 close), market cap, net income, gross margin, beta, consensus rating, analyst count and average price target come from each company's StockAnalysis.com statistics page (S&P Global Market Intelligence). TTM revenue growth, its period and prior fiscal-year growth come from the StockAnalysis revenue page; this- and next-year consensus revenue growth from the forecast page. Momentum uses 1-year price changes from Nasdaq daily closes (close on or before the same date a year earlier to the latest close, matching the grade inputs), vs SPY +7.5% (6-month -2.6%); StockAnalysis 52-week changes are used only where Nasdaq history is unavailable (0 stocks). Gross-margin trend compares the latest quarter's gross margin with the same quarter a year earlier (StockAnalysis quarterly statements), and price-target revisions count raises and cuts in the analyst actions on the StockAnalysis forecast page over the last 90 days. Both are shown for context and are not scored. Consensus EPS/revenue estimate revisions were not available from free sources. 382 stocks passed every filter and were fully scored, out of 1973 that passed the size, revenue, analyst and liquidity prefilter. 'n/a' means not available. Excludes bitcoin/crypto miners (including miners pivoting to AI/HPC hosting that still earn meaningful mining revenue).",
+  "dataNotes": "Prices (Dec 24, 2026 close), market cap, net income, gross margin, beta, consensus rating, analyst count and average price target come from each company's StockAnalysis.com statistics page (S&P Global Market Intelligence). TTM revenue growth, its period and prior fiscal-year growth come from the StockAnalysis revenue page; this- and next-year consensus revenue growth from the forecast page. Momentum uses 1-year price changes from Nasdaq daily closes (close on or before the same date a year earlier to the latest close, matching the grade inputs), vs SPY +7.2% (6-month +0.8%); StockAnalysis 52-week changes are used only where Nasdaq history is unavailable (0 stocks). Gross-margin trend compares the latest quarter's gross margin with the same quarter a year earlier (StockAnalysis quarterly statements), and price-target revisions count raises and cuts in the analyst actions on the StockAnalysis forecast page over the last 90 days. Both are shown for context and are not scored. Consensus EPS/revenue estimate revisions were not available from free sources. 379 stocks passed every filter and were fully scored, out of 1958 that passed the size, revenue, analyst and liquidity prefilter. 'n/a' means not available. Excludes bitcoin/crypto miners (including miners pivoting to AI/HPC hosting that still earn meaningful mining revenue).",
   "disclaimer": "Higher-risk, speculative ideas for research only. Many of these companies lose money, dilute shareholders and swing violently. Not financial advice.",
   "picks": [
     {
       "company": "UroGen Pharma",
       "ticker": "URGN",
       "sector": "Health Care – Biotechnology",
-      "price": 29.24,
-      "priceDate": "2026-12-18",
-      "marketCap": "$1.43B",
-      "forwardPE": 16.44,
+      "price": 29.66,
+      "priceDate": "2026-12-24",
+      "marketCap": "$1.45B",
+      "forwardPE": 16.68,
       "peg": "n/a",
       "revenueGrowth": "+159.29% YoY (TTM ending n/a; revenue $250.25M)",
-      "score": 88,
+      "score": 86,
       "riskLevel": "Very High",
       "drivers": [
         "Revenue growth +159.3% YoY (TTM) → 40/40",
         "Acceleration: TTM 159.3% vs FY2025 21.4% → 5/5",
-        "Momentum: 1-yr price +34.6% vs S&P 500 (SPY) +7.5% = relative strength +27.1% → 13/25",
-        "Upside to target +112.5% → 20/20",
+        "Momentum: 1-yr price +24.8% vs S&P 500 (SPY) +7.2% = relative strength +17.6% → 11/25",
+        "Upside to target +109.5% → 20/20",
         "Consensus Strong Buy (8) → 10/10",
         "Gross-margin trend (not scored): latest quarter 91.6% vs 88.1% a year earlier → margin expanding",
         "Analyst price-target revisions, last 90 days (not scored): 0 raised, 0 cut, 0 other (initiations, reiterations or undisclosed targets) across the latest 0 actions"
       ],
       "trend": "Latest quarter (ended September 30, 2026) revenue +224% YoY; consensus sees revenue +191% this fiscal year and +67% next.",
-      "fundamentals": "TTM revenue $250.25M, net income -$65.75M, gross margin 91.41%; market cap $1.43B, net debt $105.73M.",
+      "fundamentals": "TTM revenue $250.25M, net income -$65.75M, gross margin 91.41%; market cap $1.45B, net debt $105.73M.",
       "risks": [
         "Early commercial launch: revenue depends on one or two products; clinical, regulatory and reimbursement risk",
         "Unprofitable: TTM net income -$65.75M"
@@ -41,10 +41,10 @@
         "https://stockanalysis.com/stocks/urgn/forecast/"
       ],
       "grades": {
-        "growth": "D-",
+        "growth": "D",
         "value": "B",
-        "momentum": "C+",
-        "profitability": "C+"
+        "momentum": "B",
+        "profitability": "C"
       },
       "gradeInputs": {
         "growth": "1/2",
@@ -54,177 +54,51 @@
       },
       "metrics": {
         "revenueGrowthPct": 159.29,
-        "forwardPE": 16.44,
+        "forwardPE": 16.68,
         "peg": null,
         "epsGrowth3yPct": null,
-        "evSales": 6.15,
+        "evSales": 6.24,
         "grossMarginPct": 91.408,
         "operatingMarginPct": -12.363,
         "netMarginPct": -26.274,
         "fcfMarginPct": -52.77,
-        "chg3mPct": -32.39,
-        "chg6mPct": -12.9,
-        "chg1yPct": 34.62,
-        "relStrength1yPct": 27.09,
-        "priceAsOf": "2026-12-18"
-      }
-    },
-    {
-      "company": "Nebius Group",
-      "ticker": "NBIS",
-      "sector": "Communication Services – AI Cloud",
-      "price": 106.17,
-      "priceDate": "2026-12-18",
-      "marketCap": "$31.10B",
-      "forwardPE": "n/a",
-      "peg": "n/a",
-      "revenueGrowth": "+502.75% YoY (TTM ending n/a; revenue $2.19B)",
-      "score": 85,
-      "riskLevel": "High",
-      "drivers": [
-        "Revenue growth +502.8% YoY (TTM) → 40/40",
-        "Acceleration: TTM 502.8% vs FY2025 479.0% → 5/5",
-        "Momentum: 1-yr price +36.0% vs S&P 500 (SPY) +7.5% = relative strength +28.4% → 13/25",
-        "Upside to target +108.0% → 20/20",
-        "Consensus Buy (24) → 7/10",
-        "Gross-margin trend (not scored): latest quarter 77.6% vs 70.6% a year earlier → margin expanding",
-        "Analyst price-target revisions, last 90 days (not scored): 0 raised, 0 cut, 0 other (initiations, reiterations or undisclosed targets) across the latest 0 actions"
-      ],
-      "trend": "Latest quarter (ended September 30, 2026) revenue +571% YoY; consensus sees revenue +503% this fiscal year and +286% next.",
-      "fundamentals": "TTM revenue $2.19B, net income $122.90M, gross margin 76.00%; market cap $31.10B, net debt $8.67B.",
-      "risks": [
-        "Heavy capex and financing needs for AI infrastructure; customer concentration",
-        "Dilution: share count +11.9% YoY",
-        "Short interest 22% of float"
-      ],
-      "analystRating": "Buy (24 analysts)",
-      "priceTarget": 220.86,
-      "sourceUrl": [
-        "https://stockanalysis.com/stocks/nbis/statistics/",
-        "https://stockanalysis.com/stocks/nbis/revenue/",
-        "https://stockanalysis.com/stocks/nbis/forecast/"
-      ],
-      "grades": {
-        "growth": "B+",
-        "value": "F",
-        "momentum": "D-",
-        "profitability": "C-"
-      },
-      "gradeInputs": {
-        "growth": "1/2",
-        "value": "1/3",
-        "momentum": "3/3",
-        "profitability": "4/4"
-      },
-      "metrics": {
-        "revenueGrowthPct": 502.75,
-        "forwardPE": null,
-        "peg": null,
-        "epsGrowth3yPct": null,
-        "evSales": 18.16,
-        "grossMarginPct": 75.998,
-        "operatingMarginPct": -18.668,
-        "netMarginPct": 5.685,
-        "fcfMarginPct": -567.23,
-        "chg3mPct": -52.51,
-        "chg6mPct": -62.97,
-        "chg1yPct": 35.96,
-        "relStrength1yPct": 28.43,
-        "priceAsOf": "2026-12-18"
-      }
-    },
-    {
-      "company": "Silicon Motion Technology Corporation",
-      "ticker": "SIMO",
-      "sector": "Technology – Semiconductors",
-      "price": 162.4,
-      "priceDate": "2026-12-18",
-      "marketCap": "$5.51B",
-      "forwardPE": 7.97,
-      "peg": 0.147,
-      "revenueGrowth": "+104.40% YoY (TTM ending n/a; revenue $1.63B)",
-      "score": 85,
-      "riskLevel": "High",
-      "drivers": [
-        "Revenue growth +104.4% YoY (TTM) → 28/40",
-        "Acceleration: TTM 104.4% vs FY2025 10.2% → 5/5",
-        "Momentum: 1-yr price +87.6% vs S&P 500 (SPY) +7.5% = relative strength +80.1% → 22/25",
-        "Upside to target +122.5% → 20/20",
-        "Consensus Strong Buy (13) → 10/10",
-        "Gross-margin trend (not scored): latest quarter 53.6% vs 48.6% a year earlier → margin expanding",
-        "Analyst price-target revisions, last 90 days (not scored): 0 raised, 0 cut, 0 other (initiations, reiterations or undisclosed targets) across the latest 0 actions"
-      ],
-      "trend": "Latest quarter (ended September 30, 2026) revenue +132% YoY; consensus sees revenue +121% this fiscal year and +40% next.",
-      "fundamentals": "TTM revenue $1.63B, net income $315.97M, gross margin 50.54%; market cap $5.51B, net debt $231.10M.",
-      "risks": [
-        "No data-driven red flags; check the latest earnings call"
-      ],
-      "analystRating": "Strong Buy (13 analysts)",
-      "priceTarget": 361.27,
-      "sourceUrl": [
-        "https://stockanalysis.com/stocks/simo/statistics/",
-        "https://stockanalysis.com/stocks/simo/revenue/",
-        "https://stockanalysis.com/stocks/simo/forecast/"
-      ],
-      "grades": {
-        "growth": "D",
-        "value": "A",
-        "momentum": "C-",
-        "profitability": "B"
-      },
-      "gradeInputs": {
-        "growth": "2/2",
-        "value": "3/3",
-        "momentum": "3/3",
-        "profitability": "4/4"
-      },
-      "metrics": {
-        "revenueGrowthPct": 104.4,
-        "forwardPE": 7.97,
-        "peg": 0.147,
-        "epsGrowth3yPct": 93.16,
-        "evSales": 3.52,
-        "grossMarginPct": 50.538,
-        "operatingMarginPct": 21.301,
-        "netMarginPct": 19.363,
-        "fcfMarginPct": -24.9,
-        "chg3mPct": -40.32,
-        "chg6mPct": -49.51,
-        "chg1yPct": 87.62,
-        "relStrength1yPct": 80.09,
-        "priceAsOf": "2026-12-18"
+        "chg3mPct": -28.06,
+        "chg6mPct": -16.26,
+        "chg1yPct": 24.83,
+        "relStrength1yPct": 17.61,
+        "priceAsOf": "2026-12-24"
       }
     },
     {
       "company": "Verastem",
       "ticker": "VSTM",
       "sector": "Health Care – Biotechnology",
-      "price": 8.08,
-      "priceDate": "2026-12-18",
-      "marketCap": "$1.02B",
+      "price": 8.01,
+      "priceDate": "2026-12-24",
+      "marketCap": "$1.01B",
       "forwardPE": "n/a",
       "peg": "n/a",
       "revenueGrowth": "+649.65% YoY (TTM ending n/a; revenue $100.30M)",
-      "score": 83,
+      "score": 82,
       "riskLevel": "Very High",
       "drivers": [
         "Revenue growth +649.6% YoY (TTM) → 40/40",
         "Acceleration: TTM 649.6% vs FY2025 209.1% → 5/5",
-        "Momentum: 1-yr price +4.3% vs S&P 500 (SPY) +7.5% = relative strength -3.3% → 8/25",
-        "Upside to target +110.4% → 20/20",
-        "Consensus Strong Buy (9) → 10/10",
+        "Momentum: 1-yr price +1.8% vs S&P 500 (SPY) +7.2% = relative strength -5.4% → 7/25",
+        "Upside to target +103.4% → 20/20",
+        "Consensus Strong Buy (8) → 10/10",
         "Gross-margin trend (not scored): latest quarter 84.7% vs 85.1% a year earlier → margin flat",
         "Analyst price-target revisions, last 90 days (not scored): 0 raised, 0 cut, 0 other (initiations, reiterations or undisclosed targets) across the latest 0 actions"
       ],
-      "trend": "Latest quarter (ended September 30, 2026) revenue +114% YoY; consensus sees revenue +248% this fiscal year and +30% next.",
-      "fundamentals": "TTM revenue $100.30M, net income -$178.90M, gross margin 87.23%; market cap $1.02B, net cash $44.24M.",
+      "trend": "Latest quarter (ended September 30, 2026) revenue +114% YoY; consensus sees revenue +247% this fiscal year and +29% next.",
+      "fundamentals": "TTM revenue $100.30M, net income -$178.90M, gross margin 87.23%; market cap $1.01B, net cash $44.24M.",
       "risks": [
         "Early commercial launch: revenue depends on one or two products; clinical, regulatory and reimbursement risk",
         "Unprofitable: TTM net income -$178.90M",
         "Dilution: share count +58.0% YoY"
       ],
-      "analystRating": "Strong Buy (9 analysts)",
-      "priceTarget": 17.0,
+      "analystRating": "Strong Buy (8 analysts)",
+      "priceTarget": 16.29,
       "sourceUrl": [
         "https://stockanalysis.com/stocks/vstm/statistics/",
         "https://stockanalysis.com/stocks/vstm/revenue/",
@@ -232,8 +106,8 @@
       ],
       "grades": {
         "growth": "A-",
-        "value": "D+",
-        "momentum": "B+",
+        "value": "D-",
+        "momentum": "A-",
         "profitability": "F"
       },
       "gradeInputs": {
@@ -247,48 +121,363 @@
         "forwardPE": null,
         "peg": null,
         "epsGrowth3yPct": null,
-        "evSales": 9.71,
+        "evSales": 9.62,
         "grossMarginPct": 87.226,
         "operatingMarginPct": -193.733,
         "netMarginPct": -178.375,
         "fcfMarginPct": -159.1,
-        "chg3mPct": 8.6,
-        "chg6mPct": 96.12,
-        "chg1yPct": 4.26,
-        "relStrength1yPct": -3.27,
-        "priceAsOf": "2026-12-18"
+        "chg3mPct": 2.69,
+        "chg6mPct": 108.05,
+        "chg1yPct": 1.78,
+        "relStrength1yPct": -5.44,
+        "priceAsOf": "2026-12-24"
+      }
+    },
+    {
+      "company": "Almonty Industries",
+      "ticker": "ALM",
+      "sector": "Materials – Other Industrial Metals & Mining",
+      "price": 9.35,
+      "priceDate": "2026-12-24",
+      "marketCap": "$2.66B",
+      "forwardPE": 17.32,
+      "peg": 0.226,
+      "revenueGrowth": "+295.67% YoY (TTM ending n/a; revenue $83.82M, C$119.00M as reported)",
+      "score": 82,
+      "riskLevel": "High",
+      "drivers": [
+        "Revenue growth +295.7% YoY (TTM) → 40/40",
+        "Acceleration: TTM 295.7% vs FY2025 12.8% → 5/5",
+        "Momentum: 1-yr price -0.9% vs S&P 500 (SPY) +7.2% = relative strength -8.2% → 7/25",
+        "Upside to target +118.6% → 20/20",
+        "Consensus Strong Buy (12) → 10/10",
+        "Gross-margin trend (not scored): latest quarter 62.6% vs 17.1% a year earlier → margin expanding",
+        "Analyst price-target revisions, last 90 days (not scored): 0 raised, 0 cut, 0 other (initiations, reiterations or undisclosed targets) across the latest 0 actions"
+      ],
+      "trend": "Latest quarter (ended September 30, 2026) revenue +382% YoY; consensus sees revenue +435% this fiscal year and +322% next.",
+      "fundamentals": "TTM revenue $83.82M, net income $87.69M, gross margin 56.70%; market cap $2.66B, net cash $237.90M. Financials are reported in Canadian dollars (TTM revenue C$119.00M as reported); the dollar amounts above are StockAnalysis's US-dollar conversions.",
+      "risks": [
+        "Tungsten price and single-mine (Sangdong) ramp-up risk; geopolitical supply-chain exposure",
+        "Dilution: share count +54.4% YoY"
+      ],
+      "analystRating": "Strong Buy (12 analysts)",
+      "priceTarget": 20.44,
+      "sourceUrl": [
+        "https://stockanalysis.com/stocks/alm/statistics/",
+        "https://stockanalysis.com/stocks/alm/revenue/",
+        "https://stockanalysis.com/stocks/alm/forecast/"
+      ],
+      "grades": {
+        "growth": "B",
+        "value": "D",
+        "momentum": "C",
+        "profitability": "B+"
+      },
+      "gradeInputs": {
+        "growth": "1/2",
+        "value": "3/3",
+        "momentum": "3/3",
+        "profitability": "4/4"
+      },
+      "metrics": {
+        "revenueGrowthPct": 295.67,
+        "forwardPE": 17.32,
+        "peg": 0.226,
+        "epsGrowth3yPct": null,
+        "evSales": 28.95,
+        "grossMarginPct": 56.698,
+        "operatingMarginPct": 18.361,
+        "netMarginPct": 104.62,
+        "fcfMarginPct": -35.18,
+        "chg3mPct": -24.6,
+        "chg6mPct": -43.2,
+        "chg1yPct": -0.95,
+        "relStrength1yPct": -8.17,
+        "priceAsOf": "2026-12-24"
+      }
+    },
+    {
+      "company": "Silicon Motion Technology Corporation",
+      "ticker": "SIMO",
+      "sector": "Technology – Semiconductors",
+      "price": 154.47,
+      "priceDate": "2026-12-24",
+      "marketCap": "$5.24B",
+      "forwardPE": 7.58,
+      "peg": 0.139,
+      "revenueGrowth": "+104.40% YoY (TTM ending n/a; revenue $1.63B)",
+      "score": 82,
+      "riskLevel": "High",
+      "drivers": [
+        "Revenue growth +104.4% YoY (TTM) → 28/40",
+        "Acceleration: TTM 104.4% vs FY2025 10.2% → 5/5",
+        "Momentum: 1-yr price +73.4% vs S&P 500 (SPY) +7.2% = relative strength +66.2% → 19/25",
+        "Upside to target +133.9% → 20/20",
+        "Consensus Strong Buy (13) → 10/10",
+        "Gross-margin trend (not scored): latest quarter 53.6% vs 48.6% a year earlier → margin expanding",
+        "Analyst price-target revisions, last 90 days (not scored): 0 raised, 0 cut, 0 other (initiations, reiterations or undisclosed targets) across the latest 0 actions"
+      ],
+      "trend": "Latest quarter (ended September 30, 2026) revenue +132% YoY; consensus sees revenue +121% this fiscal year and +40% next.",
+      "fundamentals": "TTM revenue $1.63B, net income $315.97M, gross margin 50.54%; market cap $5.24B, net debt $231.10M.",
+      "risks": [
+        "No data-driven red flags; check the latest earnings call"
+      ],
+      "analystRating": "Strong Buy (13 analysts)",
+      "priceTarget": 361.27,
+      "sourceUrl": [
+        "https://stockanalysis.com/stocks/simo/statistics/",
+        "https://stockanalysis.com/stocks/simo/revenue/",
+        "https://stockanalysis.com/stocks/simo/forecast/"
+      ],
+      "grades": {
+        "growth": "D-",
+        "value": "A",
+        "momentum": "D",
+        "profitability": "B"
+      },
+      "gradeInputs": {
+        "growth": "2/2",
+        "value": "3/3",
+        "momentum": "3/3",
+        "profitability": "4/4"
+      },
+      "metrics": {
+        "revenueGrowthPct": 104.4,
+        "forwardPE": 7.58,
+        "peg": 0.139,
+        "epsGrowth3yPct": 93.16,
+        "evSales": 3.35,
+        "grossMarginPct": 50.538,
+        "operatingMarginPct": 21.301,
+        "netMarginPct": 19.363,
+        "fcfMarginPct": -24.9,
+        "chg3mPct": -43.85,
+        "chg6mPct": -51.98,
+        "chg1yPct": 73.41,
+        "relStrength1yPct": 66.19,
+        "priceAsOf": "2026-12-24"
+      }
+    },
+    {
+      "company": "AXT Inc",
+      "ticker": "AXTI",
+      "sector": "Technology – Semiconductors",
+      "price": 35.21,
+      "priceDate": "2026-12-24",
+      "marketCap": "$2.27B",
+      "forwardPE": 14.7,
+      "peg": "n/a",
+      "revenueGrowth": "+89.14% YoY (TTM ending n/a; revenue $170.96M)",
+      "score": 81,
+      "riskLevel": "High",
+      "drivers": [
+        "Revenue growth +89.1% YoY (TTM) → 24/40",
+        "Acceleration: TTM 89.1% vs FY2025 -11.1% → 5/5",
+        "Momentum: 1-yr price +134.6% vs S&P 500 (SPY) +7.2% = relative strength +127.4% → 25/25",
+        "Upside to target +135.1% → 20/20",
+        "Consensus Buy (7) → 7/10",
+        "Gross-margin trend (not scored): latest quarter 56.0% vs 22.3% a year earlier → margin expanding",
+        "Analyst price-target revisions, last 90 days (not scored): 0 raised, 0 cut, 0 other (initiations, reiterations or undisclosed targets) across the latest 0 actions"
+      ],
+      "trend": "Latest quarter (ended September 30, 2026) revenue +163% YoY; consensus sees revenue +168% this fiscal year and +111% next.",
+      "fundamentals": "TTM revenue $170.96M, net income $31.51M, gross margin 44.02%; market cap $2.27B, net cash $422.73M.",
+      "risks": [
+        "Dilution: share count +31.7% YoY",
+        "High volatility (beta 2.11)",
+        "Short interest 32% of float"
+      ],
+      "analystRating": "Buy (7 analysts)",
+      "priceTarget": 82.77,
+      "sourceUrl": [
+        "https://stockanalysis.com/stocks/axti/statistics/",
+        "https://stockanalysis.com/stocks/axti/revenue/",
+        "https://stockanalysis.com/stocks/axti/forecast/"
+      ],
+      "grades": {
+        "growth": "F",
+        "value": "C-",
+        "momentum": "C-",
+        "profitability": "B+"
+      },
+      "gradeInputs": {
+        "growth": "1/2",
+        "value": "2/3",
+        "momentum": "3/3",
+        "profitability": "4/4"
+      },
+      "metrics": {
+        "revenueGrowthPct": 89.14,
+        "forwardPE": 14.7,
+        "peg": null,
+        "epsGrowth3yPct": null,
+        "evSales": 10.78,
+        "grossMarginPct": 44.024,
+        "operatingMarginPct": 19.555,
+        "netMarginPct": 18.532,
+        "fcfMarginPct": 46.471,
+        "chg3mPct": -53.61,
+        "chg6mPct": -49.8,
+        "chg1yPct": 134.58,
+        "relStrength1yPct": 127.36,
+        "priceAsOf": "2026-12-24"
+      }
+    },
+    {
+      "company": "Nebius Group",
+      "ticker": "NBIS",
+      "sector": "Communication Services – AI Cloud",
+      "price": 95.17,
+      "priceDate": "2026-12-24",
+      "marketCap": "$27.88B",
+      "forwardPE": "n/a",
+      "peg": "n/a",
+      "revenueGrowth": "+502.75% YoY (TTM ending n/a; revenue $2.19B)",
+      "score": 80,
+      "riskLevel": "High",
+      "drivers": [
+        "Revenue growth +502.8% YoY (TTM) → 40/40",
+        "Acceleration: TTM 502.8% vs FY2025 479.0% → 5/5",
+        "Momentum: 1-yr price +4.4% vs S&P 500 (SPY) +7.2% = relative strength -2.8% → 8/25",
+        "Upside to target +129.3% → 20/20",
+        "Consensus Buy (24) → 7/10",
+        "Gross-margin trend (not scored): latest quarter 77.6% vs 70.6% a year earlier → margin expanding",
+        "Analyst price-target revisions, last 90 days (not scored): 0 raised, 0 cut, 0 other (initiations, reiterations or undisclosed targets) across the latest 0 actions"
+      ],
+      "trend": "Latest quarter (ended September 30, 2026) revenue +571% YoY; consensus sees revenue +502% this fiscal year and +288% next.",
+      "fundamentals": "TTM revenue $2.19B, net income $122.90M, gross margin 76.00%; market cap $27.88B, net debt $8.67B.",
+      "risks": [
+        "Heavy capex and financing needs for AI infrastructure; customer concentration",
+        "Dilution: share count +11.9% YoY",
+        "Short interest 22% of float"
+      ],
+      "analystRating": "Buy (24 analysts)",
+      "priceTarget": 218.27,
+      "sourceUrl": [
+        "https://stockanalysis.com/stocks/nbis/statistics/",
+        "https://stockanalysis.com/stocks/nbis/revenue/",
+        "https://stockanalysis.com/stocks/nbis/forecast/"
+      ],
+      "grades": {
+        "growth": "A-",
+        "value": "F",
+        "momentum": "F",
+        "profitability": "C-"
+      },
+      "gradeInputs": {
+        "growth": "1/2",
+        "value": "1/3",
+        "momentum": "3/3",
+        "profitability": "4/4"
+      },
+      "metrics": {
+        "revenueGrowthPct": 502.75,
+        "forwardPE": null,
+        "peg": null,
+        "epsGrowth3yPct": null,
+        "evSales": 16.69,
+        "grossMarginPct": 75.998,
+        "operatingMarginPct": -18.668,
+        "netMarginPct": 5.685,
+        "fcfMarginPct": -567.23,
+        "chg3mPct": -60.91,
+        "chg6mPct": -63.35,
+        "chg1yPct": 4.43,
+        "relStrength1yPct": -2.79,
+        "priceAsOf": "2026-12-24"
+      }
+    },
+    {
+      "company": "SK hynix Inc.",
+      "ticker": "SKHY",
+      "sector": "Technology – Semiconductors",
+      "price": 124.43,
+      "priceDate": "2026-12-24",
+      "marketCap": "$633.84B",
+      "forwardPE": 3.31,
+      "peg": "n/a",
+      "revenueGrowth": "+220.31% YoY (TTM ending n/a; revenue $198.83B, KRW 269.34T as reported)",
+      "score": 77,
+      "riskLevel": "High",
+      "drivers": [
+        "Revenue growth +220.3% YoY (TTM) → 40/40",
+        "Acceleration: TTM 220.3% vs FY2025 46.8% → 5/5",
+        "Momentum (IPO under a year): 3-month price -33.2% vs SPY -3.5% = relative strength -29.7% → 3/25",
+        "Upside to target +91.4% → 18/20",
+        "Consensus Strong Buy (15) → 10/10",
+        "Gross-margin trend (not scored): latest quarter 85.7% vs 57.4% a year earlier → margin expanding",
+        "Analyst price-target revisions, last 90 days (not scored): 0 raised, 0 cut, 0 other (initiations, reiterations or undisclosed targets) across the latest 0 actions"
+      ],
+      "trend": "Latest quarter (ended September 30, 2026) revenue +328% YoY; consensus sees revenue +276% this fiscal year and +58% next.",
+      "fundamentals": "TTM revenue $198.83B, net income $139.46B, gross margin 77.38%; market cap $633.84B, net cash $71.12B. Financials are reported in KRW (TTM revenue KRW 269.34T as reported); the dollar amounts above are StockAnalysis's US-dollar conversions.",
+      "risks": [
+        "High volatility (beta 2.39)"
+      ],
+      "analystRating": "Strong Buy (15 analysts)",
+      "priceTarget": 238.14,
+      "sourceUrl": [
+        "https://stockanalysis.com/stocks/skhy/statistics/",
+        "https://stockanalysis.com/stocks/skhy/revenue/",
+        "https://stockanalysis.com/stocks/skhy/forecast/"
+      ],
+      "grades": {
+        "growth": "B-",
+        "value": "A",
+        "momentum": "D+",
+        "profitability": "A+"
+      },
+      "gradeInputs": {
+        "growth": "2/2",
+        "value": "2/3",
+        "momentum": "1/3",
+        "profitability": "4/4"
+      },
+      "metrics": {
+        "revenueGrowthPct": 220.31,
+        "forwardPE": 3.31,
+        "peg": null,
+        "epsGrowth3yPct": 115.4,
+        "evSales": 2.83,
+        "grossMarginPct": 77.381,
+        "operatingMarginPct": 74.5,
+        "netMarginPct": 70.137,
+        "fcfMarginPct": 45.9,
+        "chg3mPct": -33.23,
+        "chg6mPct": null,
+        "chg1yPct": null,
+        "relStrength1yPct": null,
+        "priceAsOf": "2026-12-24"
       }
     },
     {
       "company": "Intuitive Machines",
       "ticker": "LUNR",
       "sector": "Industrials – Space Infrastructure",
-      "price": 10.82,
-      "priceDate": "2026-12-18",
-      "marketCap": "$2.51B",
+      "price": 10.08,
+      "priceDate": "2026-12-24",
+      "marketCap": "$2.34B",
       "forwardPE": "n/a",
       "peg": "n/a",
       "revenueGrowth": "+221.47% YoY (TTM ending n/a; revenue $707.03M)",
-      "score": 82,
+      "score": 76,
       "riskLevel": "Very High",
       "drivers": [
         "Revenue growth +221.5% YoY (TTM) → 40/40",
         "Acceleration: TTM 221.5% vs FY2025 -7.9% → 5/5",
-        "Momentum: 1-yr price -0.3% vs S&P 500 (SPY) +7.5% = relative strength -7.8% → 7/25",
-        "Upside to target +124.3% → 20/20",
+        "Momentum: 1-yr price -39.7% vs S&P 500 (SPY) +7.2% = relative strength -46.9% → 1/25",
+        "Upside to target +139.0% → 20/20",
         "Consensus Strong Buy (10) → 10/10",
         "Gross-margin trend (not scored): latest quarter 25.7% vs 10.8% a year earlier → margin expanding",
         "Analyst price-target revisions, last 90 days (not scored): 0 raised, 0 cut, 0 other (initiations, reiterations or undisclosed targets) across the latest 0 actions"
       ],
-      "trend": "Latest quarter (ended September 30, 2026) revenue +414% YoY; consensus sees revenue +345% this fiscal year and +25% next.",
-      "fundamentals": "TTM revenue $707.03M, net income -$128.38M, gross margin 20.33%; market cap $2.51B, net debt $90.67M.",
+      "trend": "Latest quarter (ended September 30, 2026) revenue +414% YoY; consensus sees revenue +345% this fiscal year and +24% next.",
+      "fundamentals": "TTM revenue $707.03M, net income -$128.38M, gross margin 20.33%; market cap $2.34B, net debt $90.67M.",
       "risks": [
         "Lumpy, contract-driven revenue and launch/mission execution risk",
         "Unprofitable: TTM net income -$128.38M",
         "Dilution: share count +40.5% YoY"
       ],
       "analystRating": "Strong Buy (10 analysts)",
-      "priceTarget": 24.27,
+      "priceTarget": 24.09,
       "sourceUrl": [
         "https://stockanalysis.com/stocks/lunr/statistics/",
         "https://stockanalysis.com/stocks/lunr/revenue/",
@@ -296,9 +485,9 @@
       ],
       "grades": {
         "growth": "C+",
-        "value": "B+",
-        "momentum": "D",
-        "profitability": "D+"
+        "value": "A-",
+        "momentum": "D-",
+        "profitability": "D"
       },
       "gradeInputs": {
         "growth": "1/2",
@@ -311,152 +500,25 @@
         "forwardPE": null,
         "peg": null,
         "epsGrowth3yPct": null,
-        "evSales": 3.69,
+        "evSales": 3.44,
         "grossMarginPct": 20.333,
         "operatingMarginPct": -15.867,
         "netMarginPct": -18.065,
         "fcfMarginPct": -19.13,
-        "chg3mPct": -22.27,
-        "chg6mPct": -52.65,
-        "chg1yPct": -0.28,
-        "relStrength1yPct": -7.81,
-        "priceAsOf": "2026-12-18"
-      }
-    },
-    {
-      "company": "Almonty Industries",
-      "ticker": "ALM",
-      "sector": "Materials – Other Industrial Metals & Mining",
-      "price": 7.9,
-      "priceDate": "2026-12-18",
-      "marketCap": "$2.25B",
-      "forwardPE": 14.72,
-      "peg": 0.192,
-      "revenueGrowth": "+295.67% YoY (TTM ending n/a; revenue $83.82M, C$119.00M as reported)",
-      "score": 81,
-      "riskLevel": "High",
-      "drivers": [
-        "Revenue growth +295.7% YoY (TTM) → 40/40",
-        "Acceleration: TTM 295.7% vs FY2025 12.8% → 5/5",
-        "Momentum: 1-yr price -5.4% vs S&P 500 (SPY) +7.5% = relative strength -12.9% → 6/25",
-        "Upside to target +157.1% → 20/20",
-        "Consensus Strong Buy (12) → 10/10",
-        "Gross-margin trend (not scored): latest quarter 62.6% vs 17.1% a year earlier → margin expanding",
-        "Analyst price-target revisions, last 90 days (not scored): 0 raised, 0 cut, 0 other (initiations, reiterations or undisclosed targets) across the latest 0 actions"
-      ],
-      "trend": "Latest quarter (ended September 30, 2026) revenue +382% YoY; consensus sees revenue +435% this fiscal year and +322% next.",
-      "fundamentals": "TTM revenue $83.82M, net income $87.69M, gross margin 56.70%; market cap $2.25B, net cash $237.90M. Financials are reported in Canadian dollars (TTM revenue C$119.00M as reported); the dollar amounts above are StockAnalysis's US-dollar conversions.",
-      "risks": [
-        "Tungsten price and single-mine (Sangdong) ramp-up risk; geopolitical supply-chain exposure",
-        "Dilution: share count +54.4% YoY"
-      ],
-      "analystRating": "Strong Buy (12 analysts)",
-      "priceTarget": 20.31,
-      "sourceUrl": [
-        "https://stockanalysis.com/stocks/alm/statistics/",
-        "https://stockanalysis.com/stocks/alm/revenue/",
-        "https://stockanalysis.com/stocks/alm/forecast/"
-      ],
-      "grades": {
-        "growth": "B-",
-        "value": "C",
-        "momentum": "F",
-        "profitability": "B+"
-      },
-      "gradeInputs": {
-        "growth": "1/2",
-        "value": "3/3",
-        "momentum": "3/3",
-        "profitability": "4/4"
-      },
-      "metrics": {
-        "revenueGrowthPct": 295.67,
-        "forwardPE": 14.72,
-        "peg": 0.192,
-        "epsGrowth3yPct": null,
-        "evSales": 24.02,
-        "grossMarginPct": 56.698,
-        "operatingMarginPct": 18.361,
-        "netMarginPct": 104.62,
-        "fcfMarginPct": -35.0,
-        "chg3mPct": -42.92,
-        "chg6mPct": -58.0,
-        "chg1yPct": -5.39,
-        "relStrength1yPct": -12.92,
-        "priceAsOf": "2026-12-18"
-      }
-    },
-    {
-      "company": "AXT Inc",
-      "ticker": "AXTI",
-      "sector": "Technology – Semiconductors",
-      "price": 41.22,
-      "priceDate": "2026-12-18",
-      "marketCap": "$2.65B",
-      "forwardPE": 17.2,
-      "peg": "n/a",
-      "revenueGrowth": "+89.14% YoY (TTM ending n/a; revenue $170.96M)",
-      "score": 81,
-      "riskLevel": "High",
-      "drivers": [
-        "Revenue growth +89.1% YoY (TTM) → 24/40",
-        "Acceleration: TTM 89.1% vs FY2025 -11.1% → 5/5",
-        "Momentum: 1-yr price +194.2% vs S&P 500 (SPY) +7.5% = relative strength +186.7% → 25/25",
-        "Upside to target +100.8% → 20/20",
-        "Consensus Buy (7) → 7/10",
-        "Gross-margin trend (not scored): latest quarter 56.0% vs 22.3% a year earlier → margin expanding",
-        "Analyst price-target revisions, last 90 days (not scored): 0 raised, 0 cut, 0 other (initiations, reiterations or undisclosed targets) across the latest 0 actions"
-      ],
-      "trend": "Latest quarter (ended September 30, 2026) revenue +163% YoY; consensus sees revenue +168% this fiscal year and +111% next.",
-      "fundamentals": "TTM revenue $170.96M, net income $31.51M, gross margin 44.02%; market cap $2.65B, net cash $422.73M.",
-      "risks": [
-        "Dilution: share count +31.7% YoY",
-        "High volatility (beta 2.11)",
-        "Short interest 29% of float"
-      ],
-      "analystRating": "Buy (7 analysts)",
-      "priceTarget": 82.77,
-      "sourceUrl": [
-        "https://stockanalysis.com/stocks/axti/statistics/",
-        "https://stockanalysis.com/stocks/axti/revenue/",
-        "https://stockanalysis.com/stocks/axti/forecast/"
-      ],
-      "grades": {
-        "growth": "F",
-        "value": "D+",
-        "momentum": "C-",
-        "profitability": "B+"
-      },
-      "gradeInputs": {
-        "growth": "1/2",
-        "value": "2/3",
-        "momentum": "3/3",
-        "profitability": "4/4"
-      },
-      "metrics": {
-        "revenueGrowthPct": 89.14,
-        "forwardPE": 17.2,
-        "peg": null,
-        "epsGrowth3yPct": null,
-        "evSales": 13.04,
-        "grossMarginPct": 44.024,
-        "operatingMarginPct": 19.555,
-        "netMarginPct": 18.532,
-        "fcfMarginPct": 46.471,
-        "chg3mPct": -41.14,
-        "chg6mPct": -51.26,
-        "chg1yPct": 194.22,
-        "relStrength1yPct": 186.69,
-        "priceAsOf": "2026-12-18"
+        "chg3mPct": -35.8,
+        "chg6mPct": -47.31,
+        "chg1yPct": -39.68,
+        "relStrength1yPct": -46.9,
+        "priceAsOf": "2026-12-24"
       }
     },
     {
       "company": "Ondas",
       "ticker": "ONDS",
       "sector": "Technology – Communication Equipment",
-      "price": 4.68,
-      "priceDate": "2026-12-18",
-      "marketCap": "$2.77B",
+      "price": 5.17,
+      "priceDate": "2026-12-24",
+      "marketCap": "$3.06B",
       "forwardPE": "n/a",
       "peg": "n/a",
       "revenueGrowth": "+1239.46% YoY (TTM ending n/a; revenue $331.49M)",
@@ -465,14 +527,14 @@
       "drivers": [
         "Revenue growth +1239.5% YoY (TTM) → 40/40",
         "Acceleration: TTM 1239.5% vs FY2025 605.3% → 5/5",
-        "Momentum: 1-yr price -40.0% vs S&P 500 (SPY) +7.5% = relative strength -47.5% → 0/25",
-        "Upside to target +256.4% → 20/20",
+        "Momentum: 1-yr price -43.4% vs S&P 500 (SPY) +7.2% = relative strength -50.6% → 0/25",
+        "Upside to target +222.6% → 20/20",
         "Consensus Strong Buy (10) → 10/10",
         "Gross-margin trend (not scored): latest quarter 29.0% vs 25.8% a year earlier → margin expanding",
         "Analyst price-target revisions, last 90 days (not scored): 0 raised, 0 cut, 0 other (initiations, reiterations or undisclosed targets) across the latest 0 actions"
       ],
       "trend": "Latest quarter (ended September 30, 2026) revenue +1559% YoY; consensus sees revenue +996% this fiscal year and +98% next.",
-      "fundamentals": "TTM revenue $331.49M, net income $53.16M, gross margin 36.37%; market cap $2.77B, net cash $726.06M.",
+      "fundamentals": "TTM revenue $331.49M, net income $53.16M, gross margin 36.37%; market cap $3.06B, net cash $726.06M.",
       "risks": [
         "Acquisition-fuelled growth and customer concentration; execution risk",
         "Dilution: share count +232.7% YoY",
@@ -487,8 +549,8 @@
       ],
       "grades": {
         "growth": "A+",
-        "value": "B+",
-        "momentum": "F",
+        "value": "C+",
+        "momentum": "D-",
         "profitability": "C-"
       },
       "gradeInputs": {
@@ -502,41 +564,41 @@
         "forwardPE": null,
         "peg": null,
         "epsGrowth3yPct": null,
-        "evSales": 6.16,
+        "evSales": 7.04,
         "grossMarginPct": 36.365,
         "operatingMarginPct": -107.219,
         "netMarginPct": 33.93,
         "fcfMarginPct": -93.98,
-        "chg3mPct": -36.67,
-        "chg6mPct": -49.51,
-        "chg1yPct": -40.0,
-        "relStrength1yPct": -47.53,
-        "priceAsOf": "2026-12-18"
+        "chg3mPct": -31.97,
+        "chg6mPct": -32.68,
+        "chg1yPct": -43.37,
+        "relStrength1yPct": -50.59,
+        "priceAsOf": "2026-12-24"
       }
     },
     {
       "company": "Red Cat Holdings Inc.",
       "ticker": "RCAT",
       "sector": "Technology – Computer Software: Prepackaged Software",
-      "price": 2.51,
-      "priceDate": "2026-12-18",
-      "marketCap": "$383.92M",
+      "price": 2.44,
+      "priceDate": "2026-12-24",
+      "marketCap": "$373.21M",
       "forwardPE": "n/a",
       "peg": "n/a",
-      "revenueGrowth": "+866.90% YoY (TTM ending n/a; revenue $73.66M)",
+      "revenueGrowth": "+367.63% YoY (TTM ending Sep 2026; revenue $73.66M)",
       "score": 75,
       "riskLevel": "Very High",
       "drivers": [
-        "Revenue growth +866.9% YoY (TTM) → 40/40",
-        "Acceleration: TTM 866.9% vs FY2025 128.3% → 5/5",
-        "Momentum: 1-yr price -65.1% vs S&P 500 (SPY) +7.5% = relative strength -72.6% → 0/25",
-        "Upside to target +194.4% → 20/20",
+        "Revenue growth +367.6% YoY (TTM) → 40/40",
+        "Acceleration: TTM 367.6% vs FY2025 128.3% → 5/5",
+        "Momentum: 1-yr price -73.2% vs S&P 500 (SPY) +7.2% = relative strength -80.4% → 0/25",
+        "Upside to target +202.9% → 20/20",
         "Consensus Strong Buy (7) → 10/10",
         "Gross-margin trend (not scored): latest quarter 0.6% vs 6.6% a year earlier → margin contracting",
         "Analyst price-target revisions, last 90 days (not scored): 0 raised, 0 cut, 0 other (initiations, reiterations or undisclosed targets) across the latest 0 actions"
       ],
-      "trend": "Latest quarter (ended June 30, 2026) revenue +527% YoY; consensus sees revenue +65% this fiscal year and +76% next.",
-      "fundamentals": "TTM revenue $73.66M, net income -$121.92M, gross margin 8.69%; market cap $383.92M, net cash $228.17M.",
+      "trend": "Latest quarter (ended September 30, 2026) revenue +22% YoY; consensus sees revenue +65% this fiscal year and +76% next.",
+      "fundamentals": "TTM revenue $73.66M, net income -$121.92M, gross margin 8.69%; market cap $373.21M, net cash $228.17M.",
       "risks": [
         "Unprofitable: TTM net income -$121.92M",
         "Dilution: share count +47.2% YoY",
@@ -549,8 +611,24 @@
         "https://stockanalysis.com/stocks/rcat/revenue/",
         "https://stockanalysis.com/stocks/rcat/forecast/"
       ],
+      "metrics": {
+        "revenueGrowthPct": 367.63,
+        "forwardPE": null,
+        "peg": null,
+        "epsGrowth3yPct": null,
+        "evSales": 1.97,
+        "grossMarginPct": 8.691,
+        "operatingMarginPct": -180.929,
+        "netMarginPct": -165.505,
+        "fcfMarginPct": -293.02,
+        "chg3mPct": -64.12,
+        "chg6mPct": -73.88,
+        "chg1yPct": -73.16,
+        "relStrength1yPct": -80.38,
+        "priceAsOf": "2026-12-24"
+      },
       "grades": {
-        "growth": "A",
+        "growth": "B+",
         "value": "A+",
         "momentum": "F",
         "profitability": "F"
@@ -560,31 +638,15 @@
         "value": "1/3",
         "momentum": "3/3",
         "profitability": "4/4"
-      },
-      "metrics": {
-        "revenueGrowthPct": 866.9,
-        "forwardPE": null,
-        "peg": null,
-        "epsGrowth3yPct": null,
-        "evSales": 2.11,
-        "grossMarginPct": 8.691,
-        "operatingMarginPct": -180.929,
-        "netMarginPct": -165.505,
-        "fcfMarginPct": -293.02,
-        "chg3mPct": -62.81,
-        "chg6mPct": -78.06,
-        "chg1yPct": -65.09,
-        "relStrength1yPct": -72.62,
-        "priceAsOf": "2026-12-18"
       }
     },
     {
       "company": "Applied Digital",
       "ticker": "APLD",
       "sector": "Technology – AI Data Centers",
-      "price": 12.27,
-      "priceDate": "2026-12-18",
-      "marketCap": "$3.71B",
+      "price": 11.76,
+      "priceDate": "2026-12-24",
+      "marketCap": "$3.56B",
       "forwardPE": "n/a",
       "peg": "n/a",
       "revenueGrowth": "+286.19% YoY (TTM ending n/a; revenue $872.25M)",
@@ -593,21 +655,21 @@
       "drivers": [
         "Revenue growth +286.2% YoY (TTM) → 40/40",
         "Acceleration: TTM 286.2% vs FY2026 167.4% → 5/5",
-        "Momentum: 1-yr price -48.7% vs S&P 500 (SPY) +7.5% = relative strength -56.2% → 0/25",
-        "Upside to target +310.4% → 20/20",
+        "Momentum: 1-yr price -54.3% vs S&P 500 (SPY) +7.2% = relative strength -61.5% → 0/25",
+        "Upside to target +317.7% → 20/20",
         "Consensus Strong Buy (17) → 10/10",
         "Gross-margin trend (not scored): latest quarter 15.4% vs 27.1% a year earlier → margin contracting",
         "Analyst price-target revisions, last 90 days (not scored): 0 raised, 0 cut, 0 other (initiations, reiterations or undisclosed targets) across the latest 0 actions"
       ],
-      "trend": "Latest quarter (ended August 31, 2026) revenue +322% YoY; consensus sees revenue +61% this fiscal year and +95% next.",
-      "fundamentals": "TTM revenue $872.25M, net income -$468.84M, gross margin 21.65%; market cap $3.71B, net debt $3.53B.",
+      "trend": "Latest quarter (ended August 31, 2026) revenue +322% YoY; consensus sees revenue +63% this fiscal year and +95% next.",
+      "fundamentals": "TTM revenue $872.25M, net income -$468.84M, gross margin 21.65%; market cap $3.56B, net debt $3.53B.",
       "risks": [
         "AI data-center buildout is capital-intensive; tenant concentration and financing risk",
         "Unprofitable: TTM net income -$468.84M",
         "Dilution: share count +24.7% YoY"
       ],
       "analystRating": "Strong Buy (17 analysts)",
-      "priceTarget": 50.35,
+      "priceTarget": 49.12,
       "sourceUrl": [
         "https://stockanalysis.com/stocks/apld/statistics/",
         "https://stockanalysis.com/stocks/apld/revenue/",
@@ -615,7 +677,7 @@
       ],
       "grades": {
         "growth": "B-",
-        "value": "C+",
+        "value": "C-",
         "momentum": "F",
         "profitability": "F"
       },
@@ -630,167 +692,41 @@
         "forwardPE": null,
         "peg": null,
         "epsGrowth3yPct": null,
-        "evSales": 8.3,
+        "evSales": 8.13,
         "grossMarginPct": 21.646,
         "operatingMarginPct": -26.285,
         "netMarginPct": -53.033,
         "fcfMarginPct": -510.79,
-        "chg3mPct": -56.37,
-        "chg6mPct": -73.66,
-        "chg1yPct": -48.66,
-        "relStrength1yPct": -56.19,
-        "priceAsOf": "2026-12-18"
+        "chg3mPct": -56.54,
+        "chg6mPct": -71.99,
+        "chg1yPct": -54.28,
+        "relStrength1yPct": -61.5,
+        "priceAsOf": "2026-12-24"
       }
     },
-    {
-      "company": "SK hynix Inc.",
-      "ticker": "SKHY",
-      "sector": "Technology – Semiconductors",
-      "price": 132.26,
-      "priceDate": "2026-12-18",
-      "marketCap": "$649.21B",
-      "forwardPE": 3.56,
-      "peg": "n/a",
-      "revenueGrowth": "+220.31% YoY (TTM ending n/a; revenue $198.83B, KRW 269.34T as reported)",
-      "score": 75,
-      "riskLevel": "High",
-      "drivers": [
-        "Revenue growth +220.3% YoY (TTM) → 40/40",
-        "Acceleration: TTM 220.3% vs FY2025 46.8% → 5/5",
-        "Momentum (IPO under a year): 3-month price -29.5% vs SPY -4.5% = relative strength -25.0% → 4/25",
-        "Upside to target +80.1% → 16/20",
-        "Consensus Strong Buy (15) → 10/10",
-        "Gross-margin trend (not scored): latest quarter 85.7% vs 57.4% a year earlier → margin expanding",
-        "Analyst price-target revisions, last 90 days (not scored): 0 raised, 0 cut, 0 other (initiations, reiterations or undisclosed targets) across the latest 0 actions"
-      ],
-      "trend": "Latest quarter (ended September 30, 2026) revenue +328% YoY; consensus sees revenue +276% this fiscal year and +58% next.",
-      "fundamentals": "TTM revenue $198.83B, net income $139.46B, gross margin 77.38%; market cap $649.21B, net cash $71.12B. Financials are reported in KRW (TTM revenue KRW 269.34T as reported); the dollar amounts above are StockAnalysis's US-dollar conversions.",
-      "risks": [
-        "High volatility (beta 2.39)"
-      ],
-      "analystRating": "Strong Buy (15 analysts)",
-      "priceTarget": 238.14,
-      "sourceUrl": [
-        "https://stockanalysis.com/stocks/skhy/statistics/",
-        "https://stockanalysis.com/stocks/skhy/revenue/",
-        "https://stockanalysis.com/stocks/skhy/forecast/"
-      ],
-      "grades": {
-        "growth": "B",
-        "value": "A",
-        "momentum": "D",
-        "profitability": "A+"
-      },
-      "gradeInputs": {
-        "growth": "2/2",
-        "value": "2/3",
-        "momentum": "1/3",
-        "profitability": "4/4"
-      },
-      "metrics": {
-        "revenueGrowthPct": 220.31,
-        "forwardPE": 3.56,
-        "peg": null,
-        "epsGrowth3yPct": 115.4,
-        "evSales": 2.91,
-        "grossMarginPct": 77.381,
-        "operatingMarginPct": 74.5,
-        "netMarginPct": 70.137,
-        "fcfMarginPct": 45.9,
-        "chg3mPct": -29.46,
-        "chg6mPct": null,
-        "chg1yPct": null,
-        "relStrength1yPct": null,
-        "priceAsOf": "2026-12-18"
-      }
-    },
-    {
-      "company": "Elemental Royalty Corporation",
-      "ticker": "ELE",
-      "sector": "Basic Materials – Precious Metals",
-      "price": 15.29,
-      "priceDate": "2026-12-18",
-      "marketCap": "$1.17B",
-      "forwardPE": 46.74,
-      "peg": "n/a",
-      "revenueGrowth": "+156.59% YoY (TTM ending n/a; revenue $84.97M)",
-      "score": 74,
-      "riskLevel": "Very High",
-      "drivers": [
-        "Revenue growth +156.6% YoY (TTM) → 40/40",
-        "Acceleration: TTM 156.6% vs FY2025 167.4% → 0/5",
-        "Momentum: 1-yr price +1.6% vs S&P 500 (SPY) +7.5% = relative strength -5.9% → 7/25",
-        "Upside to target +83.5% → 17/20",
-        "Consensus Strong Buy (7) → 10/10",
-        "Gross-margin trend (not scored): latest quarter 93.2% vs 100.0% a year earlier → margin contracting",
-        "Analyst price-target revisions, last 90 days (not scored): 0 raised, 0 cut, 0 other (initiations, reiterations or undisclosed targets) across the latest 0 actions"
-      ],
-      "trend": "Latest quarter (ended September 30, 2026) revenue +244% YoY; consensus sees revenue +120% this fiscal year and +22% next.",
-      "fundamentals": "TTM revenue $84.97M, net income $5.22M, gross margin 94.14%; market cap $1.17B, net cash $33.82M.",
-      "risks": [
-        "Dilution: share count +159.4% YoY"
-      ],
-      "analystRating": "Strong Buy (7 analysts)",
-      "priceTarget": 28.06,
-      "sourceUrl": [
-        "https://stockanalysis.com/stocks/ele/statistics/",
-        "https://stockanalysis.com/stocks/ele/revenue/",
-        "https://stockanalysis.com/stocks/ele/forecast/"
-      ],
-      "grades": {
-        "growth": "D+",
-        "value": "F",
-        "momentum": "C",
-        "profitability": "A"
-      },
-      "gradeInputs": {
-        "growth": "2/2",
-        "value": "2/3",
-        "momentum": "3/3",
-        "profitability": "4/4"
-      },
-      "metrics": {
-        "revenueGrowthPct": 156.59,
-        "forwardPE": 46.74,
-        "peg": null,
-        "epsGrowth3yPct": 71.74,
-        "evSales": 13.37,
-        "grossMarginPct": 94.136,
-        "operatingMarginPct": 26.003,
-        "netMarginPct": 6.149,
-        "fcfMarginPct": 62.865,
-        "chg3mPct": -28.22,
-        "chg6mPct": -3.72,
-        "chg1yPct": 1.59,
-        "relStrength1yPct": -5.94,
-        "priceAsOf": "2026-12-18"
-      }
-    }
-  ],
-  "bench": [
     {
       "company": "SiTime Corporation",
       "ticker": "SITM",
       "sector": "Technology – Semiconductors",
-      "price": 175.14,
-      "priceDate": "2026-12-18",
-      "marketCap": "$15.87B",
-      "forwardPE": 29.15,
-      "peg": 0.234,
+      "price": 158.39,
+      "priceDate": "2026-12-24",
+      "marketCap": "$14.35B",
+      "forwardPE": 26.36,
+      "peg": 0.212,
       "revenueGrowth": "+142.62% YoY (TTM ending n/a; revenue $682.96M)",
       "score": 74,
       "riskLevel": "Very High",
       "drivers": [
         "Revenue growth +142.6% YoY (TTM) → 38/40",
         "Acceleration: TTM 142.6% vs FY2025 61.2% → 5/5",
-        "Momentum: 1-yr price +46.5% vs S&P 500 (SPY) +7.5% = relative strength +38.9% → 15/25",
-        "Upside to target +33.0% → 7/20",
+        "Momentum: 1-yr price +25.7% vs S&P 500 (SPY) +7.2% = relative strength +18.5% → 11/25",
+        "Upside to target +47.1% → 9/20",
         "Consensus Strong Buy (12) → 10/10",
         "Gross-margin trend (not scored): latest quarter 52.6% vs 53.5% a year earlier → margin contracting",
         "Analyst price-target revisions, last 90 days (not scored): 0 raised, 0 cut, 0 other (initiations, reiterations or undisclosed targets) across the latest 0 actions"
       ],
       "trend": "Latest quarter (ended September 30, 2026) revenue +257% YoY; consensus sees revenue +177% this fiscal year and +58% next.",
-      "fundamentals": "TTM revenue $682.96M, net income $26.46M, gross margin 56.68%; market cap $15.87B, net debt $1.01B.",
+      "fundamentals": "TTM revenue $682.96M, net income $26.46M, gross margin 56.68%; market cap $14.35B, net debt $1.01B.",
       "risks": [
         "Dilution: share count +13.4% YoY",
         "High volatility (beta 2.88)"
@@ -803,8 +739,8 @@
         "https://stockanalysis.com/stocks/sitm/forecast/"
       ],
       "grades": {
-        "growth": "C-",
-        "value": "D",
+        "growth": "D+",
+        "value": "D-",
         "momentum": "B",
         "profitability": "B-"
       },
@@ -816,45 +752,46 @@
       },
       "metrics": {
         "revenueGrowthPct": 142.62,
-        "forwardPE": 29.15,
-        "peg": 0.234,
+        "forwardPE": 26.36,
+        "peg": 0.212,
         "epsGrowth3yPct": 89.62,
-        "evSales": 24.72,
+        "evSales": 22.49,
         "grossMarginPct": 56.683,
         "operatingMarginPct": 6.972,
         "netMarginPct": 3.874,
         "fcfMarginPct": 6.067,
-        "chg3mPct": -14.46,
-        "chg6mPct": -27.93,
-        "chg1yPct": 46.47,
-        "relStrength1yPct": 38.94,
-        "priceAsOf": "2026-12-18"
-      },
-      "rank": 1
-    },
+        "chg3mPct": -26.13,
+        "chg6mPct": -31.38,
+        "chg1yPct": 25.68,
+        "relStrength1yPct": 18.46,
+        "priceAsOf": "2026-12-24"
+      }
+    }
+  ],
+  "bench": [
     {
       "company": "Ethos Technologies Inc.",
       "ticker": "LIFE",
       "sector": "Finance – Specialty Insurers",
-      "price": 45.06,
-      "priceDate": "2026-12-18",
-      "marketCap": "$2.93B",
-      "forwardPE": 19.62,
-      "peg": 4.624,
+      "price": 46.43,
+      "priceDate": "2026-12-24",
+      "marketCap": "$3.02B",
+      "forwardPE": 20.22,
+      "peg": 4.765,
       "revenueGrowth": "+111.58% YoY (TTM ending n/a; revenue $727.95M)",
-      "score": 74,
+      "score": 73,
       "riskLevel": "Very High",
       "drivers": [
         "Revenue growth +111.6% YoY (TTM) → 30/40",
         "Acceleration: TTM 111.6% vs FY2025 52.0% → 5/5",
-        "Momentum (IPO under a year): 6-month price +180.4% vs SPY -2.6% = relative strength +183.0% → 25/25",
-        "Upside to target +19.3% → 4/20",
+        "Momentum (IPO under a year): 6-month price +149.4% vs SPY +0.8% = relative strength +148.5% → 25/25",
+        "Upside to target +15.8% → 3/20",
         "Consensus Strong Buy (9) → 10/10",
         "Gross-margin trend (not scored): latest quarter 98.1% vs 98.2% a year earlier → margin flat",
         "Analyst price-target revisions, last 90 days (not scored): 0 raised, 0 cut, 0 other (initiations, reiterations or undisclosed targets) across the latest 0 actions"
       ],
       "trend": "Latest quarter (ended September 30, 2026) revenue +151% YoY; consensus sees revenue +118% this fiscal year and +35% next.",
-      "fundamentals": "TTM revenue $727.95M, net income -$123.27M, gross margin 98.11%; market cap $2.93B, net cash $288.57M.",
+      "fundamentals": "TTM revenue $727.95M, net income -$123.27M, gross margin 98.11%; market cap $3.02B, net cash $288.57M.",
       "risks": [
         "Unprofitable: TTM net income -$123.27M"
       ],
@@ -879,180 +816,114 @@
       },
       "metrics": {
         "revenueGrowthPct": 111.58,
-        "forwardPE": 19.62,
-        "peg": 4.624,
+        "forwardPE": 20.22,
+        "peg": 4.765,
         "epsGrowth3yPct": 32.14,
-        "evSales": 3.63,
+        "evSales": 3.75,
         "grossMarginPct": 98.109,
         "operatingMarginPct": -16.056,
         "netMarginPct": -16.159,
         "fcfMarginPct": 15.222,
-        "chg3mPct": 25.17,
-        "chg6mPct": 180.4,
+        "chg3mPct": 31.49,
+        "chg6mPct": 156.52,
         "chg1yPct": null,
         "relStrength1yPct": null,
-        "priceAsOf": "2026-12-18"
+        "priceAsOf": "2026-12-24"
+      },
+      "rank": 1
+    },
+    {
+      "company": "Elemental Royalty Corporation",
+      "ticker": "ELE",
+      "sector": "Basic Materials – Precious Metals",
+      "price": 15.68,
+      "priceDate": "2026-12-24",
+      "marketCap": "$1.20B",
+      "forwardPE": 48.03,
+      "peg": "n/a",
+      "revenueGrowth": "+156.59% YoY (TTM ending n/a; revenue $84.97M)",
+      "score": 72,
+      "riskLevel": "Very High",
+      "drivers": [
+        "Revenue growth +156.6% YoY (TTM) → 40/40",
+        "Acceleration: TTM 156.6% vs FY2025 167.4% → 0/5",
+        "Momentum: 1-yr price -6.4% vs S&P 500 (SPY) +7.2% = relative strength -13.6% → 6/25",
+        "Upside to target +79.0% → 16/20",
+        "Consensus Strong Buy (7) → 10/10",
+        "Gross-margin trend (not scored): latest quarter 93.2% vs 100.0% a year earlier → margin contracting",
+        "Analyst price-target revisions, last 90 days (not scored): 0 raised, 0 cut, 0 other (initiations, reiterations or undisclosed targets) across the latest 0 actions"
+      ],
+      "trend": "Latest quarter (ended September 30, 2026) revenue +244% YoY; consensus sees revenue +120% this fiscal year and +22% next.",
+      "fundamentals": "TTM revenue $84.97M, net income $5.22M, gross margin 94.14%; market cap $1.20B, net cash $33.82M.",
+      "risks": [
+        "Dilution: share count +159.4% YoY"
+      ],
+      "analystRating": "Strong Buy (7 analysts)",
+      "priceTarget": 28.06,
+      "sourceUrl": [
+        "https://stockanalysis.com/stocks/ele/statistics/",
+        "https://stockanalysis.com/stocks/ele/revenue/",
+        "https://stockanalysis.com/stocks/ele/forecast/"
+      ],
+      "grades": {
+        "growth": "D",
+        "value": "F",
+        "momentum": "B-",
+        "profitability": "A"
+      },
+      "gradeInputs": {
+        "growth": "2/2",
+        "value": "2/3",
+        "momentum": "3/3",
+        "profitability": "4/4"
+      },
+      "metrics": {
+        "revenueGrowthPct": 156.59,
+        "forwardPE": 48.03,
+        "peg": null,
+        "epsGrowth3yPct": 71.74,
+        "evSales": 13.75,
+        "grossMarginPct": 94.136,
+        "operatingMarginPct": 26.003,
+        "netMarginPct": 6.149,
+        "fcfMarginPct": 62.865,
+        "chg3mPct": -22.18,
+        "chg6mPct": 4.19,
+        "chg1yPct": -6.39,
+        "relStrength1yPct": -13.61,
+        "priceAsOf": "2026-12-24"
       },
       "rank": 2
-    },
-    {
-      "company": "Firefly Aerospace",
-      "ticker": "FLY",
-      "sector": "Industrials – Aerospace & Defense",
-      "price": 21.27,
-      "priceDate": "2026-12-18",
-      "marketCap": "$3.65B",
-      "forwardPE": "n/a",
-      "peg": "n/a",
-      "revenueGrowth": "+229.91% YoY (TTM ending n/a; revenue $366.92M)",
-      "score": 73,
-      "riskLevel": "Very High",
-      "drivers": [
-        "Revenue growth +229.9% YoY (TTM) → 40/40",
-        "Acceleration: TTM 229.9% vs FY2025 162.9% → 5/5",
-        "Momentum: 1-yr price +6.0% vs S&P 500 (SPY) +7.5% = relative strength -1.5% → 8/25",
-        "Upside to target +65.3% → 13/20",
-        "Consensus Buy (13) → 7/10",
-        "Gross-margin trend (not scored): latest quarter 22.9% vs 27.6% a year earlier → margin contracting",
-        "Analyst price-target revisions, last 90 days (not scored): 0 raised, 0 cut, 0 other (initiations, reiterations or undisclosed targets) across the latest 0 actions"
-      ],
-      "trend": "Latest quarter (ended September 30, 2026) revenue +260% YoY; consensus sees revenue +179% this fiscal year and +93% next.",
-      "fundamentals": "TTM revenue $366.92M, net income -$324.25M, gross margin 22.51%; market cap $3.65B, net cash $462.55M.",
-      "risks": [
-        "Lumpy, contract-driven revenue and launch/mission execution risk",
-        "Unprofitable: TTM net income -$324.25M",
-        "Dilution: share count +380.7% YoY"
-      ],
-      "analystRating": "Buy (13 analysts)",
-      "priceTarget": 35.15,
-      "sourceUrl": [
-        "https://stockanalysis.com/stocks/fly/statistics/",
-        "https://stockanalysis.com/stocks/fly/revenue/",
-        "https://stockanalysis.com/stocks/fly/forecast/"
-      ],
-      "grades": {
-        "growth": "C+",
-        "value": "C-",
-        "momentum": "B",
-        "profitability": "F"
-      },
-      "gradeInputs": {
-        "growth": "1/2",
-        "value": "1/3",
-        "momentum": "3/3",
-        "profitability": "4/4"
-      },
-      "metrics": {
-        "revenueGrowthPct": 229.91,
-        "forwardPE": null,
-        "peg": null,
-        "epsGrowth3yPct": null,
-        "evSales": 8.7,
-        "grossMarginPct": 22.51,
-        "operatingMarginPct": -94.722,
-        "netMarginPct": -88.371,
-        "fcfMarginPct": -95.33,
-        "chg3mPct": 1.43,
-        "chg6mPct": -31.28,
-        "chg1yPct": 5.98,
-        "relStrength1yPct": -1.55,
-        "priceAsOf": "2026-12-18"
-      },
-      "rank": 3
-    },
-    {
-      "company": "Agios Pharmaceuticals Inc.",
-      "ticker": "AGIO",
-      "sector": "Health Care – Biotechnology: Pharmaceutical Preparations",
-      "price": 30.04,
-      "priceDate": "2026-12-18",
-      "marketCap": "$1.80B",
-      "forwardPE": "n/a",
-      "peg": "n/a",
-      "revenueGrowth": "+214.44% YoY (TTM ending n/a; revenue $140.84M)",
-      "score": 73,
-      "riskLevel": "Very High",
-      "drivers": [
-        "Revenue growth +214.4% YoY (TTM) → 40/40",
-        "Acceleration: TTM 214.4% vs FY2025 48.0% → 5/5",
-        "Momentum: 1-yr price +21.5% vs S&P 500 (SPY) +7.5% = relative strength +13.9% → 11/25",
-        "Upside to target +50.5% → 10/20",
-        "Consensus Buy (10) → 7/10",
-        "Gross-margin trend (not scored): n/a",
-        "Analyst price-target revisions, last 90 days (not scored): 0 raised, 0 cut, 0 other (initiations, reiterations or undisclosed targets) across the latest 0 actions"
-      ],
-      "trend": "Latest quarter (ended September 30, 2026) revenue +330% YoY; consensus sees revenue +243% this fiscal year and +94% next.",
-      "fundamentals": "TTM revenue $140.84M, net income -$372.90M, gross margin -150.04%; market cap $1.80B, net cash $880.49M.",
-      "risks": [
-        "Unprofitable: TTM net income -$372.90M",
-        "Short interest 16% of float"
-      ],
-      "analystRating": "Buy (10 analysts)",
-      "priceTarget": 45.22,
-      "sourceUrl": [
-        "https://stockanalysis.com/stocks/agio/statistics/",
-        "https://stockanalysis.com/stocks/agio/revenue/",
-        "https://stockanalysis.com/stocks/agio/forecast/"
-      ],
-      "grades": {
-        "growth": "C",
-        "value": "B-",
-        "momentum": "B-",
-        "profitability": "F"
-      },
-      "gradeInputs": {
-        "growth": "1/2",
-        "value": "1/3",
-        "momentum": "3/3",
-        "profitability": "4/4"
-      },
-      "metrics": {
-        "revenueGrowthPct": 214.44,
-        "forwardPE": null,
-        "peg": null,
-        "epsGrowth3yPct": null,
-        "evSales": 6.51,
-        "grossMarginPct": -150.04,
-        "operatingMarginPct": -297.718,
-        "netMarginPct": -264.761,
-        "fcfMarginPct": -238.54,
-        "chg3mPct": -9.16,
-        "chg6mPct": -12.06,
-        "chg1yPct": 21.47,
-        "relStrength1yPct": 13.94,
-        "priceAsOf": "2026-12-18"
-      },
-      "rank": 4
     },
     {
       "company": "Bloom Energy Corporation",
       "ticker": "BE",
       "sector": "Energy – Industrial Machinery/Components",
-      "price": 212.87,
-      "priceDate": "2026-12-18",
-      "marketCap": "$62.94B",
-      "forwardPE": 43.66,
-      "peg": 0.475,
+      "price": 212.42,
+      "priceDate": "2026-12-24",
+      "marketCap": "$62.80B",
+      "forwardPE": 43.56,
+      "peg": 0.474,
       "revenueGrowth": "+110.59% YoY (TTM ending n/a; revenue $3.83B)",
-      "score": 73,
+      "score": 72,
       "riskLevel": "Very High",
       "drivers": [
         "Revenue growth +110.6% YoY (TTM) → 29/40",
         "Acceleration: TTM 110.6% vs FY2025 37.3% → 5/5",
-        "Momentum: 1-yr price +165.4% vs S&P 500 (SPY) +7.5% = relative strength +157.9% → 25/25",
-        "Upside to target +30.9% → 6/20",
-        "Consensus Buy (29) → 7/10",
+        "Momentum: 1-yr price +131.2% vs S&P 500 (SPY) +7.2% = relative strength +124.0% → 25/25",
+        "Upside to target +29.3% → 6/20",
+        "Consensus Buy (28) → 7/10",
         "Gross-margin trend (not scored): latest quarter 34.0% vs 29.2% a year earlier → margin expanding",
         "Analyst price-target revisions, last 90 days (not scored): 0 raised, 0 cut, 0 other (initiations, reiterations or undisclosed targets) across the latest 0 actions"
       ],
       "trend": "Latest quarter (ended September 30, 2026) revenue +138% YoY; consensus sees revenue +124% this fiscal year and +60% next.",
-      "fundamentals": "TTM revenue $3.83B, net income $518.31M, gross margin 31.77%; market cap $62.94B, net debt $299.89M.",
+      "fundamentals": "TTM revenue $3.83B, net income $518.31M, gross margin 31.77%; market cap $62.80B, net debt $299.89M.",
       "risks": [
         "Dilution: share count +33.2% YoY",
         "High volatility (beta 3.61)"
       ],
-      "analystRating": "Buy (29 analysts)",
-      "priceTarget": 278.73,
+      "analystRating": "Buy (28 analysts)",
+      "priceTarget": 274.68,
       "sourceUrl": [
         "https://stockanalysis.com/stocks/be/statistics/",
         "https://stockanalysis.com/stocks/be/revenue/",
@@ -1060,7 +931,7 @@
       ],
       "grades": {
         "growth": "C",
-        "value": "D-",
+        "value": "F",
         "momentum": "B+",
         "profitability": "B-"
       },
@@ -1072,93 +943,29 @@
       },
       "metrics": {
         "revenueGrowthPct": 110.59,
-        "forwardPE": 43.66,
-        "peg": 0.475,
+        "forwardPE": 43.56,
+        "peg": 0.474,
         "epsGrowth3yPct": 121.25,
-        "evSales": 16.51,
+        "evSales": 16.48,
         "grossMarginPct": 31.768,
         "operatingMarginPct": 14.334,
         "netMarginPct": 13.533,
         "fcfMarginPct": 11.402,
-        "chg3mPct": -19.86,
-        "chg6mPct": -35.28,
-        "chg1yPct": 165.39,
-        "relStrength1yPct": 157.86,
-        "priceAsOf": "2026-12-18"
+        "chg3mPct": -20.34,
+        "chg6mPct": -34.88,
+        "chg1yPct": 131.19,
+        "relStrength1yPct": 123.97,
+        "priceAsOf": "2026-12-24"
       },
-      "rank": 5
-    },
-    {
-      "company": "Liquidia Corporation",
-      "ticker": "LQDA",
-      "sector": "Health Care – Biotechnology: Pharmaceutical Preparations",
-      "price": 64.38,
-      "priceDate": "2026-12-18",
-      "marketCap": "$5.80B",
-      "forwardPE": 15.02,
-      "peg": "n/a",
-      "revenueGrowth": "+798.44% YoY (TTM ending n/a; revenue $621.87M)",
-      "score": 70,
-      "riskLevel": "Very High",
-      "drivers": [
-        "Revenue growth +798.4% YoY (TTM) → 40/40",
-        "Acceleration: TTM 798.4% vs FY2025 1031.2% → 0/5",
-        "Momentum: 1-yr price +91.2% vs S&P 500 (SPY) +7.5% = relative strength +83.7% → 22/25",
-        "Upside to target +6.0% → 1/20",
-        "Consensus Buy (8) → 7/10",
-        "Gross-margin trend (not scored): latest quarter 93.4% vs 94.2% a year earlier → margin contracting",
-        "Analyst price-target revisions, last 90 days (not scored): 0 raised, 0 cut, 0 other (initiations, reiterations or undisclosed targets) across the latest 0 actions"
-      ],
-      "trend": "Latest quarter (ended September 30, 2026) revenue +315% YoY; consensus sees revenue +390% this fiscal year and +25% next.",
-      "fundamentals": "TTM revenue $621.87M, net income -$94.19M, gross margin 92.73%; market cap $5.80B, net cash $227.33M.",
-      "risks": [
-        "Unprofitable: TTM net income -$94.19M",
-        "Short interest 25% of float"
-      ],
-      "analystRating": "Buy (8 analysts)",
-      "priceTarget": 68.25,
-      "sourceUrl": [
-        "https://stockanalysis.com/stocks/lqda/statistics/",
-        "https://stockanalysis.com/stocks/lqda/revenue/",
-        "https://stockanalysis.com/stocks/lqda/forecast/"
-      ],
-      "grades": {
-        "growth": "A",
-        "value": "C+",
-        "momentum": "A-",
-        "profitability": "A"
-      },
-      "gradeInputs": {
-        "growth": "1/2",
-        "value": "2/3",
-        "momentum": "3/3",
-        "profitability": "4/4"
-      },
-      "metrics": {
-        "revenueGrowthPct": 798.44,
-        "forwardPE": 15.02,
-        "peg": null,
-        "epsGrowth3yPct": null,
-        "evSales": 8.96,
-        "grossMarginPct": 92.726,
-        "operatingMarginPct": 47.122,
-        "netMarginPct": -15.146,
-        "fcfMarginPct": 46.819,
-        "chg3mPct": -3.74,
-        "chg6mPct": -9.41,
-        "chg1yPct": 91.21,
-        "relStrength1yPct": 83.68,
-        "priceAsOf": "2026-12-18"
-      },
-      "rank": 6
+      "rank": 3
     },
     {
       "company": "Nuvation Bio",
       "ticker": "NUVB",
       "sector": "Health Care – Biotechnology",
-      "price": 5.37,
-      "priceDate": "2026-12-18",
-      "marketCap": "$1.90B",
+      "price": 5.4,
+      "priceDate": "2026-12-24",
+      "marketCap": "$1.91B",
       "forwardPE": "n/a",
       "peg": "n/a",
       "revenueGrowth": "+654.19% YoY (TTM ending n/a; revenue $201.73M)",
@@ -1167,14 +974,14 @@
       "drivers": [
         "Revenue growth +654.2% YoY (TTM) → 40/40",
         "Acceleration: TTM 654.2% vs FY2025 699.0% → 0/5",
-        "Momentum: 1-yr price -40.3% vs S&P 500 (SPY) +7.5% = relative strength -47.8% → 0/25",
-        "Upside to target +130.9% → 20/20",
+        "Momentum: 1-yr price -43.3% vs S&P 500 (SPY) +7.2% = relative strength -50.5% → 0/25",
+        "Upside to target +129.6% → 20/20",
         "Consensus Strong Buy (12) → 10/10",
         "Gross-margin trend (not scored): latest quarter 73.5% vs 74.5% a year earlier → margin contracting",
         "Analyst price-target revisions, last 90 days (not scored): 0 raised, 0 cut, 0 other (initiations, reiterations or undisclosed targets) across the latest 0 actions"
       ],
       "trend": "Latest quarter (ended September 30, 2026) revenue +243% YoY; consensus sees revenue +223% this fiscal year and +23% next.",
-      "fundamentals": "TTM revenue $201.73M, net income -$135.93M, gross margin 85.79%; market cap $1.90B, net cash $195.25M.",
+      "fundamentals": "TTM revenue $201.73M, net income -$135.93M, gross margin 85.79%; market cap $1.91B, net cash $195.25M.",
       "risks": [
         "Early commercial launch: revenue depends on one or two products; clinical, regulatory and reimbursement risk",
         "Unprofitable: TTM net income -$135.93M",
@@ -1188,9 +995,9 @@
         "https://stockanalysis.com/stocks/nuvb/forecast/"
       ],
       "grades": {
-        "growth": "A-",
-        "value": "C",
-        "momentum": "C+",
+        "growth": "A",
+        "value": "D+",
+        "momentum": "B-",
         "profitability": "D+"
       },
       "gradeInputs": {
@@ -1204,172 +1011,42 @@
         "forwardPE": null,
         "peg": null,
         "epsGrowth3yPct": null,
-        "evSales": 8.43,
+        "evSales": 8.48,
         "grossMarginPct": 85.788,
         "operatingMarginPct": -61.172,
         "netMarginPct": -67.384,
         "fcfMarginPct": -53.62,
-        "chg3mPct": -8.21,
-        "chg6mPct": -3.42,
-        "chg1yPct": -40.27,
-        "relStrength1yPct": -47.8,
-        "priceAsOf": "2026-12-18"
+        "chg3mPct": -5.76,
+        "chg6mPct": -16.41,
+        "chg1yPct": -43.28,
+        "relStrength1yPct": -50.5,
+        "priceAsOf": "2026-12-24"
       },
-      "rank": 7
-    },
-    {
-      "company": "Syndax Pharmaceuticals",
-      "ticker": "SNDX",
-      "sector": "Health Care – Biotechnology",
-      "price": 8.18,
-      "priceDate": "2026-12-18",
-      "marketCap": "$736.43M",
-      "forwardPE": "n/a",
-      "peg": "n/a",
-      "revenueGrowth": "+159.68% YoY (TTM ending n/a; revenue $289.68M)",
-      "score": 70,
-      "riskLevel": "Very High",
-      "drivers": [
-        "Revenue growth +159.7% YoY (TTM) → 40/40",
-        "Acceleration: TTM 159.7% vs FY2025 627.8% → 0/5",
-        "Momentum: 1-yr price -59.6% vs S&P 500 (SPY) +7.5% = relative strength -67.1% → 0/25",
-        "Upside to target +284.4% → 20/20",
-        "Consensus Strong Buy (10) → 10/10",
-        "Gross-margin trend (not scored): latest quarter 2.2% vs -27.3% a year earlier → margin expanding",
-        "Analyst price-target revisions, last 90 days (not scored): 0 raised, 0 cut, 0 other (initiations, reiterations or undisclosed targets) across the latest 0 actions"
-      ],
-      "trend": "Latest quarter (ended September 30, 2026) revenue +82% YoY; consensus sees revenue +82% this fiscal year and +44% next.",
-      "fundamentals": "TTM revenue $289.68M, net income -$209.48M, gross margin -2.03%; market cap $736.43M, net debt $152.16M.",
-      "risks": [
-        "Early commercial launch: revenue depends on one or two products; clinical, regulatory and reimbursement risk",
-        "Unprofitable: TTM net income -$209.48M",
-        "Short interest 24% of float"
-      ],
-      "analystRating": "Strong Buy (10 analysts)",
-      "priceTarget": 31.44,
-      "sourceUrl": [
-        "https://stockanalysis.com/stocks/sndx/statistics/",
-        "https://stockanalysis.com/stocks/sndx/revenue/",
-        "https://stockanalysis.com/stocks/sndx/forecast/"
-      ],
-      "grades": {
-        "growth": "D",
-        "value": "A-",
-        "momentum": "F",
-        "profitability": "F"
-      },
-      "gradeInputs": {
-        "growth": "1/2",
-        "value": "1/3",
-        "momentum": "3/3",
-        "profitability": "4/4"
-      },
-      "metrics": {
-        "revenueGrowthPct": 159.68,
-        "forwardPE": null,
-        "peg": null,
-        "epsGrowth3yPct": null,
-        "evSales": 3.07,
-        "grossMarginPct": -2.026,
-        "operatingMarginPct": -61.668,
-        "netMarginPct": -72.316,
-        "fcfMarginPct": -61.26,
-        "chg3mPct": -53.58,
-        "chg6mPct": -56.95,
-        "chg1yPct": -59.57,
-        "relStrength1yPct": -67.1,
-        "priceAsOf": "2026-12-18"
-      },
-      "rank": 8
-    },
-    {
-      "company": "QXO, Inc.",
-      "ticker": "QXO",
-      "sector": "Industrials – Industrial Distribution",
-      "price": 11.03,
-      "priceDate": "2026-12-18",
-      "marketCap": "$11.47B",
-      "forwardPE": 34.33,
-      "peg": 0.754,
-      "revenueGrowth": "+158.79% YoY (TTM ending n/a; revenue $12.07B)",
-      "score": 70,
-      "riskLevel": "Very High",
-      "drivers": [
-        "Revenue growth +158.8% YoY (TTM) → 40/40",
-        "Acceleration: TTM 158.8% vs FY2025 11925.0% → 0/5",
-        "Momentum: 1-yr price -49.6% vs S&P 500 (SPY) +7.5% = relative strength -57.1% → 0/25",
-        "Upside to target +104.3% → 20/20",
-        "Consensus Strong Buy (21) → 10/10",
-        "Gross-margin trend (not scored): latest quarter 28.5% vs 25.2% a year earlier → margin expanding",
-        "Analyst price-target revisions, last 90 days (not scored): 0 raised, 0 cut, 0 other (initiations, reiterations or undisclosed targets) across the latest 0 actions"
-      ],
-      "trend": "Latest quarter (ended September 30, 2026) revenue +79% YoY; consensus sees revenue +106% this fiscal year and +30% next.",
-      "fundamentals": "TTM revenue $12.07B, net income -$676.30M, gross margin 26.02%; market cap $11.47B, net debt $9.75B.",
-      "risks": [
-        "Growth is acquisition-driven (Beacon Roofing); integration, leverage and further-deal risk",
-        "Unprofitable: TTM net income -$676.30M",
-        "Dilution: share count +51.5% YoY"
-      ],
-      "analystRating": "Strong Buy (21 analysts)",
-      "priceTarget": 22.53,
-      "sourceUrl": [
-        "https://stockanalysis.com/stocks/qxo/statistics/",
-        "https://stockanalysis.com/stocks/qxo/revenue/",
-        "https://stockanalysis.com/stocks/qxo/forecast/"
-      ],
-      "grades": {
-        "growth": "F",
-        "value": "C-",
-        "momentum": "D+",
-        "profitability": "C"
-      },
-      "gradeInputs": {
-        "growth": "2/2",
-        "value": "3/3",
-        "momentum": "3/3",
-        "profitability": "4/4"
-      },
-      "metrics": {
-        "revenueGrowthPct": 158.79,
-        "forwardPE": 34.33,
-        "peg": 0.754,
-        "epsGrowth3yPct": 32.66,
-        "evSales": 1.76,
-        "grossMarginPct": 26.02,
-        "operatingMarginPct": -0.723,
-        "netMarginPct": -4.106,
-        "fcfMarginPct": -0.81,
-        "chg3mPct": -3.08,
-        "chg6mPct": -37.89,
-        "chg1yPct": -49.59,
-        "relStrength1yPct": -57.12,
-        "priceAsOf": "2026-12-18"
-      },
-      "rank": 9
+      "rank": 4
     },
     {
       "company": "IonQ",
       "ticker": "IONQ",
       "sector": "Technology – Quantum Computing",
-      "price": 36.72,
-      "priceDate": "2026-12-18",
-      "marketCap": "$15.88B",
+      "price": 31.02,
+      "priceDate": "2026-12-24",
+      "marketCap": "$14.42B",
       "forwardPE": "n/a",
       "peg": "n/a",
       "revenueGrowth": "+376.53% YoY (TTM ending n/a; revenue $380.44M)",
-      "score": 68,
+      "score": 70,
       "riskLevel": "Very High",
       "drivers": [
         "Revenue growth +376.5% YoY (TTM) → 40/40",
         "Acceleration: TTM 376.5% vs FY2025 201.8% → 5/5",
-        "Momentum: 1-yr price -20.9% vs S&P 500 (SPY) +7.5% = relative strength -28.5% → 4/25",
-        "Upside to target +45.6% → 9/20",
+        "Momentum: 1-yr price -37.7% vs S&P 500 (SPY) +7.2% = relative strength -45.0% → 1/25",
+        "Upside to target +72.3% → 14/20",
         "Consensus Strong Buy (15) → 10/10",
         "Gross-margin trend (not scored): latest quarter 22.6% vs 48.0% a year earlier → margin contracting",
         "Analyst price-target revisions, last 90 days (not scored): 0 raised, 0 cut, 0 other (initiations, reiterations or undisclosed targets) across the latest 0 actions"
       ],
       "trend": "Latest quarter (ended September 30, 2026) revenue +336% YoY; consensus sees revenue +293% this fiscal year and +71% next.",
-      "fundamentals": "TTM revenue $380.44M, net income $255.24M, gross margin 25.29%; market cap $15.88B, net cash $915.26M.",
+      "fundamentals": "TTM revenue $380.44M, net income $255.24M, gross margin 25.29%; market cap $14.42B, net cash $915.26M.",
       "risks": [
         "Pre-profit technology with long commercialization timeline",
         "Dilution: share count +47.2% YoY",
@@ -1385,7 +1062,7 @@
       "grades": {
         "growth": "B+",
         "value": "F",
-        "momentum": "C",
+        "momentum": "D",
         "profitability": "D-"
       },
       "gradeInputs": {
@@ -1399,27 +1076,414 @@
         "forwardPE": null,
         "peg": null,
         "epsGrowth3yPct": null,
-        "evSales": 39.34,
+        "evSales": 35.51,
         "grossMarginPct": 25.29,
         "operatingMarginPct": -306.345,
         "netMarginPct": 67.091,
         "fcfMarginPct": -180.99,
-        "chg3mPct": -6.16,
-        "chg6mPct": -35.07,
-        "chg1yPct": -20.93,
-        "relStrength1yPct": -28.46,
-        "priceAsOf": "2026-12-18"
+        "chg3mPct": -31.04,
+        "chg6mPct": -42.13,
+        "chg1yPct": -37.74,
+        "relStrength1yPct": -44.96,
+        "priceAsOf": "2026-12-24"
       },
-      "rank": 10
+      "rank": 5
+    },
+    {
+      "company": "Firefly Aerospace",
+      "ticker": "FLY",
+      "sector": "Industrials – Aerospace & Defense",
+      "price": 19.97,
+      "priceDate": "2026-12-24",
+      "marketCap": "$3.43B",
+      "forwardPE": "n/a",
+      "peg": "n/a",
+      "revenueGrowth": "+229.91% YoY (TTM ending n/a; revenue $366.92M)",
+      "score": 70,
+      "riskLevel": "Very High",
+      "drivers": [
+        "Revenue growth +229.9% YoY (TTM) → 40/40",
+        "Acceleration: TTM 229.9% vs FY2025 162.9% → 5/5",
+        "Momentum: 1-yr price -26.1% vs S&P 500 (SPY) +7.2% = relative strength -33.4% → 3/25",
+        "Upside to target +76.0% → 15/20",
+        "Consensus Buy (13) → 7/10",
+        "Gross-margin trend (not scored): latest quarter 22.9% vs 27.6% a year earlier → margin contracting",
+        "Analyst price-target revisions, last 90 days (not scored): 0 raised, 0 cut, 0 other (initiations, reiterations or undisclosed targets) across the latest 0 actions"
+      ],
+      "trend": "Latest quarter (ended September 30, 2026) revenue +260% YoY; consensus sees revenue +179% this fiscal year and +93% next.",
+      "fundamentals": "TTM revenue $366.92M, net income -$324.25M, gross margin 22.51%; market cap $3.43B, net cash $462.55M.",
+      "risks": [
+        "Lumpy, contract-driven revenue and launch/mission execution risk",
+        "Unprofitable: TTM net income -$324.25M",
+        "Dilution: share count +380.7% YoY"
+      ],
+      "analystRating": "Buy (13 analysts)",
+      "priceTarget": 35.15,
+      "sourceUrl": [
+        "https://stockanalysis.com/stocks/fly/statistics/",
+        "https://stockanalysis.com/stocks/fly/revenue/",
+        "https://stockanalysis.com/stocks/fly/forecast/"
+      ],
+      "grades": {
+        "growth": "C+",
+        "value": "C",
+        "momentum": "C+",
+        "profitability": "F"
+      },
+      "gradeInputs": {
+        "growth": "1/2",
+        "value": "1/3",
+        "momentum": "3/3",
+        "profitability": "4/4"
+      },
+      "metrics": {
+        "revenueGrowthPct": 229.91,
+        "forwardPE": null,
+        "peg": null,
+        "epsGrowth3yPct": null,
+        "evSales": 8.09,
+        "grossMarginPct": 22.51,
+        "operatingMarginPct": -94.722,
+        "netMarginPct": -88.371,
+        "fcfMarginPct": -95.33,
+        "chg3mPct": -13.51,
+        "chg6mPct": -20.06,
+        "chg1yPct": -26.15,
+        "relStrength1yPct": -33.37,
+        "priceAsOf": "2026-12-24"
+      },
+      "rank": 6
+    },
+    {
+      "company": "Agios Pharmaceuticals Inc.",
+      "ticker": "AGIO",
+      "sector": "Health Care – Biotechnology: Pharmaceutical Preparations",
+      "price": 29.935,
+      "priceDate": "2026-12-24",
+      "marketCap": "$1.79B",
+      "forwardPE": "n/a",
+      "peg": "n/a",
+      "revenueGrowth": "+214.44% YoY (TTM ending n/a; revenue $140.84M)",
+      "score": 70,
+      "riskLevel": "Very High",
+      "drivers": [
+        "Revenue growth +214.4% YoY (TTM) → 40/40",
+        "Acceleration: TTM 214.4% vs FY2025 48.0% → 5/5",
+        "Momentum: 1-yr price +2.6% vs S&P 500 (SPY) +7.2% = relative strength -4.6% → 8/25",
+        "Upside to target +51.1% → 10/20",
+        "Consensus Buy (10) → 7/10",
+        "Gross-margin trend (not scored): n/a",
+        "Analyst price-target revisions, last 90 days (not scored): 0 raised, 0 cut, 0 other (initiations, reiterations or undisclosed targets) across the latest 0 actions"
+      ],
+      "trend": "Latest quarter (ended September 30, 2026) revenue +330% YoY; consensus sees revenue +243% this fiscal year and +94% next.",
+      "fundamentals": "TTM revenue $140.84M, net income -$372.90M, gross margin -150.04%; market cap $1.79B, net cash $880.49M.",
+      "risks": [
+        "Unprofitable: TTM net income -$372.90M",
+        "Short interest 16% of float"
+      ],
+      "analystRating": "Buy (10 analysts)",
+      "priceTarget": 45.22,
+      "sourceUrl": [
+        "https://stockanalysis.com/stocks/agio/statistics/",
+        "https://stockanalysis.com/stocks/agio/revenue/",
+        "https://stockanalysis.com/stocks/agio/forecast/"
+      ],
+      "grades": {
+        "growth": "C",
+        "value": "B",
+        "momentum": "B+",
+        "profitability": "F"
+      },
+      "gradeInputs": {
+        "growth": "1/2",
+        "value": "1/3",
+        "momentum": "3/3",
+        "profitability": "4/4"
+      },
+      "metrics": {
+        "revenueGrowthPct": 214.44,
+        "forwardPE": null,
+        "peg": null,
+        "epsGrowth3yPct": null,
+        "evSales": 6.46,
+        "grossMarginPct": -150.04,
+        "operatingMarginPct": -297.718,
+        "netMarginPct": -264.761,
+        "fcfMarginPct": -238.54,
+        "chg3mPct": -9.01,
+        "chg6mPct": -17.49,
+        "chg1yPct": 2.62,
+        "relStrength1yPct": -4.6,
+        "priceAsOf": "2026-12-24"
+      },
+      "rank": 7
+    },
+    {
+      "company": "Syndax Pharmaceuticals",
+      "ticker": "SNDX",
+      "sector": "Health Care – Biotechnology",
+      "price": 8.01,
+      "priceDate": "2026-12-24",
+      "marketCap": "$721.13M",
+      "forwardPE": "n/a",
+      "peg": "n/a",
+      "revenueGrowth": "+159.68% YoY (TTM ending n/a; revenue $289.68M)",
+      "score": 70,
+      "riskLevel": "Very High",
+      "drivers": [
+        "Revenue growth +159.7% YoY (TTM) → 40/40",
+        "Acceleration: TTM 159.7% vs FY2025 627.8% → 0/5",
+        "Momentum: 1-yr price -62.9% vs S&P 500 (SPY) +7.2% = relative strength -70.1% → 0/25",
+        "Upside to target +292.5% → 20/20",
+        "Consensus Strong Buy (10) → 10/10",
+        "Gross-margin trend (not scored): latest quarter 2.2% vs -27.3% a year earlier → margin expanding",
+        "Analyst price-target revisions, last 90 days (not scored): 0 raised, 0 cut, 0 other (initiations, reiterations or undisclosed targets) across the latest 0 actions"
+      ],
+      "trend": "Latest quarter (ended September 30, 2026) revenue +82% YoY; consensus sees revenue +82% this fiscal year and +44% next.",
+      "fundamentals": "TTM revenue $289.68M, net income -$209.48M, gross margin -2.03%; market cap $721.13M, net debt $152.16M.",
+      "risks": [
+        "Early commercial launch: revenue depends on one or two products; clinical, regulatory and reimbursement risk",
+        "Unprofitable: TTM net income -$209.48M",
+        "Short interest 24% of float"
+      ],
+      "analystRating": "Strong Buy (10 analysts)",
+      "priceTarget": 31.44,
+      "sourceUrl": [
+        "https://stockanalysis.com/stocks/sndx/statistics/",
+        "https://stockanalysis.com/stocks/sndx/revenue/",
+        "https://stockanalysis.com/stocks/sndx/forecast/"
+      ],
+      "grades": {
+        "growth": "D+",
+        "value": "A-",
+        "momentum": "F",
+        "profitability": "F"
+      },
+      "gradeInputs": {
+        "growth": "1/2",
+        "value": "1/3",
+        "momentum": "3/3",
+        "profitability": "4/4"
+      },
+      "metrics": {
+        "revenueGrowthPct": 159.68,
+        "forwardPE": null,
+        "peg": null,
+        "epsGrowth3yPct": null,
+        "evSales": 3.01,
+        "grossMarginPct": -2.026,
+        "operatingMarginPct": -61.668,
+        "netMarginPct": -72.316,
+        "fcfMarginPct": -61.26,
+        "chg3mPct": -55.43,
+        "chg6mPct": -59.91,
+        "chg1yPct": -62.92,
+        "relStrength1yPct": -70.14,
+        "priceAsOf": "2026-12-24"
+      },
+      "rank": 8
+    },
+    {
+      "company": "QXO, Inc.",
+      "ticker": "QXO",
+      "sector": "Industrials – Industrial Distribution",
+      "price": 10.81,
+      "priceDate": "2026-12-24",
+      "marketCap": "$11.24B",
+      "forwardPE": 33.65,
+      "peg": 0.739,
+      "revenueGrowth": "+158.79% YoY (TTM ending n/a; revenue $12.07B)",
+      "score": 70,
+      "riskLevel": "Very High",
+      "drivers": [
+        "Revenue growth +158.8% YoY (TTM) → 40/40",
+        "Acceleration: TTM 158.8% vs FY2025 11925.0% → 0/5",
+        "Momentum: 1-yr price -49.8% vs S&P 500 (SPY) +7.2% = relative strength -57.1% → 0/25",
+        "Upside to target +108.4% → 20/20",
+        "Consensus Strong Buy (21) → 10/10",
+        "Gross-margin trend (not scored): latest quarter 28.5% vs 25.2% a year earlier → margin expanding",
+        "Analyst price-target revisions, last 90 days (not scored): 0 raised, 0 cut, 0 other (initiations, reiterations or undisclosed targets) across the latest 0 actions"
+      ],
+      "trend": "Latest quarter (ended September 30, 2026) revenue +79% YoY; consensus sees revenue +106% this fiscal year and +30% next.",
+      "fundamentals": "TTM revenue $12.07B, net income -$676.30M, gross margin 26.02%; market cap $11.24B, net debt $9.75B.",
+      "risks": [
+        "Growth is acquisition-driven (Beacon Roofing); integration, leverage and further-deal risk",
+        "Unprofitable: TTM net income -$676.30M",
+        "Dilution: share count +51.5% YoY"
+      ],
+      "analystRating": "Strong Buy (21 analysts)",
+      "priceTarget": 22.53,
+      "sourceUrl": [
+        "https://stockanalysis.com/stocks/qxo/statistics/",
+        "https://stockanalysis.com/stocks/qxo/revenue/",
+        "https://stockanalysis.com/stocks/qxo/forecast/"
+      ],
+      "grades": {
+        "growth": "F",
+        "value": "D+",
+        "momentum": "C-",
+        "profitability": "C"
+      },
+      "gradeInputs": {
+        "growth": "2/2",
+        "value": "3/3",
+        "momentum": "3/3",
+        "profitability": "4/4"
+      },
+      "metrics": {
+        "revenueGrowthPct": 158.79,
+        "forwardPE": 33.65,
+        "peg": 0.739,
+        "epsGrowth3yPct": 32.66,
+        "evSales": 1.74,
+        "grossMarginPct": 26.02,
+        "operatingMarginPct": -0.723,
+        "netMarginPct": -4.106,
+        "fcfMarginPct": -0.81,
+        "chg3mPct": -11.83,
+        "chg6mPct": -36.15,
+        "chg1yPct": -49.84,
+        "relStrength1yPct": -57.06,
+        "priceAsOf": "2026-12-24"
+      },
+      "rank": 9
+    },
+    {
+      "company": "MaxLinear Inc.",
+      "ticker": "MXL",
+      "sector": "Technology – Semiconductors",
+      "price": 47.25,
+      "priceDate": "2026-12-24",
+      "marketCap": "$4.30B",
+      "forwardPE": 12.17,
+      "peg": 0.143,
+      "revenueGrowth": "+56.02% YoY (TTM ending n/a; revenue $660.53M)",
+      "score": 70,
+      "riskLevel": "Very High",
+      "drivers": [
+        "Revenue growth +56.0% YoY (TTM) → 15/40",
+        "Acceleration: TTM 56.0% vs FY2025 29.7% → 5/5",
+        "Momentum: 1-yr price +169.4% vs S&P 500 (SPY) +7.2% = relative strength +162.2% → 25/25",
+        "Upside to target +88.6% → 18/20",
+        "Consensus Buy (11) → 7/10",
+        "Gross-margin trend (not scored): latest quarter 58.7% vs 56.9% a year earlier → margin expanding",
+        "Analyst price-target revisions, last 90 days (not scored): 0 raised, 0 cut, 0 other (initiations, reiterations or undisclosed targets) across the latest 0 actions"
+      ],
+      "trend": "Latest quarter (ended September 30, 2026) revenue +72% YoY; consensus sees revenue +66% this fiscal year and +64% next.",
+      "fundamentals": "TTM revenue $660.53M, net income -$29.37M, gross margin 58.01%; market cap $4.30B, net debt $104.92M.",
+      "risks": [
+        "Unprofitable: TTM net income -$29.37M",
+        "High volatility (beta 4.06)"
+      ],
+      "analystRating": "Buy (11 analysts)",
+      "priceTarget": 89.09,
+      "sourceUrl": [
+        "https://stockanalysis.com/stocks/mxl/statistics/",
+        "https://stockanalysis.com/stocks/mxl/revenue/",
+        "https://stockanalysis.com/stocks/mxl/forecast/"
+      ],
+      "rank": 10,
+      "metrics": {
+        "revenueGrowthPct": 56.02,
+        "forwardPE": 12.17,
+        "peg": 0.143,
+        "epsGrowth3yPct": 153.22,
+        "evSales": 6.67,
+        "grossMarginPct": 58.01,
+        "operatingMarginPct": -0.827,
+        "netMarginPct": -4.447,
+        "fcfMarginPct": -3.12,
+        "chg3mPct": -44.61,
+        "chg6mPct": -44.41,
+        "chg1yPct": 169.38,
+        "relStrength1yPct": 162.16,
+        "priceAsOf": "2026-12-24"
+      },
+      "grades": {
+        "growth": "C-",
+        "value": "B+",
+        "momentum": "C",
+        "profitability": "C+"
+      },
+      "gradeInputs": {
+        "growth": "2/2",
+        "value": "3/3",
+        "momentum": "3/3",
+        "profitability": "4/4"
+      }
+    },
+    {
+      "company": "Liquidia Corporation",
+      "ticker": "LQDA",
+      "sector": "Health Care – Biotechnology: Pharmaceutical Preparations",
+      "price": 65.15,
+      "priceDate": "2026-12-24",
+      "marketCap": "$5.87B",
+      "forwardPE": 15.2,
+      "peg": "n/a",
+      "revenueGrowth": "+798.44% YoY (TTM ending n/a; revenue $621.87M)",
+      "score": 69,
+      "riskLevel": "Very High",
+      "drivers": [
+        "Revenue growth +798.4% YoY (TTM) → 40/40",
+        "Acceleration: TTM 798.4% vs FY2025 1031.2% → 0/5",
+        "Momentum: 1-yr price +82.0% vs S&P 500 (SPY) +7.2% = relative strength +74.8% → 21/25",
+        "Upside to target +4.8% → 1/20",
+        "Consensus Buy (8) → 7/10",
+        "Gross-margin trend (not scored): latest quarter 93.4% vs 94.2% a year earlier → margin contracting",
+        "Analyst price-target revisions, last 90 days (not scored): 0 raised, 0 cut, 0 other (initiations, reiterations or undisclosed targets) across the latest 0 actions"
+      ],
+      "trend": "Latest quarter (ended September 30, 2026) revenue +315% YoY; consensus sees revenue +390% this fiscal year and +25% next.",
+      "fundamentals": "TTM revenue $621.87M, net income -$94.19M, gross margin 92.73%; market cap $5.87B, net cash $227.33M.",
+      "risks": [
+        "Unprofitable: TTM net income -$94.19M",
+        "Short interest 25% of float"
+      ],
+      "analystRating": "Buy (8 analysts)",
+      "priceTarget": 68.25,
+      "sourceUrl": [
+        "https://stockanalysis.com/stocks/lqda/statistics/",
+        "https://stockanalysis.com/stocks/lqda/revenue/",
+        "https://stockanalysis.com/stocks/lqda/forecast/"
+      ],
+      "grades": {
+        "growth": "A",
+        "value": "C",
+        "momentum": "A",
+        "profitability": "A"
+      },
+      "gradeInputs": {
+        "growth": "1/2",
+        "value": "2/3",
+        "momentum": "3/3",
+        "profitability": "4/4"
+      },
+      "metrics": {
+        "revenueGrowthPct": 798.44,
+        "forwardPE": 15.2,
+        "peg": null,
+        "epsGrowth3yPct": null,
+        "evSales": 9.07,
+        "grossMarginPct": 92.726,
+        "operatingMarginPct": 47.122,
+        "netMarginPct": -15.146,
+        "fcfMarginPct": 46.819,
+        "chg3mPct": -8.17,
+        "chg6mPct": -13.75,
+        "chg1yPct": 82.03,
+        "relStrength1yPct": 74.81,
+        "priceAsOf": "2026-12-24"
+      },
+      "rank": 11
     },
     {
       "company": "Amprius Technologies Inc.",
       "ticker": "AMPX",
       "sector": "Miscellaneous – Industrial Machinery/Components",
-      "price": 8.71,
-      "priceDate": "2026-12-18",
-      "marketCap": "$1.28B",
-      "forwardPE": 530.38,
+      "price": 8.23,
+      "priceDate": "2026-12-24",
+      "marketCap": "$1.21B",
+      "forwardPE": 501.15,
       "peg": "n/a",
       "revenueGrowth": "+117.35% YoY (TTM ending n/a; revenue $126.95M)",
       "score": 68,
@@ -1427,14 +1491,14 @@
       "drivers": [
         "Revenue growth +117.3% YoY (TTM) → 31/40",
         "Acceleration: TTM 117.3% vs FY2025 202.1% → 0/5",
-        "Momentum: 1-yr price -4.8% vs S&P 500 (SPY) +7.5% = relative strength -12.3% → 6/25",
-        "Upside to target +120.4% → 20/20",
+        "Momentum: 1-yr price -3.5% vs S&P 500 (SPY) +7.2% = relative strength -10.7% → 7/25",
+        "Upside to target +133.3% → 20/20",
         "Consensus Strong Buy (11) → 10/10",
         "Gross-margin trend (not scored): latest quarter 26.9% vs 15.5% a year earlier → margin expanding",
         "Analyst price-target revisions, last 90 days (not scored): 0 raised, 0 cut, 0 other (initiations, reiterations or undisclosed targets) across the latest 0 actions"
       ],
       "trend": "Latest quarter (ended September 30, 2026) revenue +83% YoY; consensus sees revenue +98% this fiscal year and +47% next.",
-      "fundamentals": "TTM revenue $126.95M, net income -$38.01M, gross margin 24.82%; market cap $1.28B, net cash $53.61M.",
+      "fundamentals": "TTM revenue $126.95M, net income -$38.01M, gross margin 24.82%; market cap $1.21B, net cash $53.61M.",
       "risks": [
         "Unprofitable: TTM net income -$38.01M",
         "Dilution: share count +17.4% YoY",
@@ -1447,27 +1511,10 @@
         "https://stockanalysis.com/stocks/ampx/revenue/",
         "https://stockanalysis.com/stocks/ampx/forecast/"
       ],
-      "rank": 11,
-      "metrics": {
-        "revenueGrowthPct": 117.35,
-        "forwardPE": 530.38,
-        "peg": null,
-        "epsGrowth3yPct": null,
-        "evSales": 9.64,
-        "grossMarginPct": 24.815,
-        "operatingMarginPct": -14.697,
-        "netMarginPct": -28.429,
-        "fcfMarginPct": -48.68,
-        "chg3mPct": -8.32,
-        "chg6mPct": -46.13,
-        "chg1yPct": -4.81,
-        "relStrength1yPct": -12.34,
-        "priceAsOf": "2026-12-18"
-      },
       "grades": {
         "growth": "F",
         "value": "F",
-        "momentum": "D+",
+        "momentum": "C+",
         "profitability": "D"
       },
       "gradeInputs": {
@@ -1475,206 +1522,33 @@
         "value": "2/3",
         "momentum": "3/3",
         "profitability": "4/4"
-      }
-    },
-    {
-      "company": "Astera Labs Inc.",
-      "ticker": "ALAB",
-      "sector": "Technology – Semiconductors",
-      "price": 240.62,
-      "priceDate": "2026-12-18",
-      "marketCap": "$42.06B",
-      "forwardPE": 34.88,
-      "peg": 0.652,
-      "revenueGrowth": "+115.24% YoY (TTM ending n/a; revenue $1.56B)",
-      "score": 68,
-      "riskLevel": "Very High",
-      "drivers": [
-        "Revenue growth +115.2% YoY (TTM) → 31/40",
-        "Acceleration: TTM 115.2% vs FY2025 115.1% → 5/5",
-        "Momentum: 1-yr price +64.9% vs S&P 500 (SPY) +7.5% = relative strength +57.4% → 18/25",
-        "Upside to target +35.6% → 7/20",
-        "Consensus Buy (28) → 7/10",
-        "Gross-margin trend (not scored): latest quarter 72.3% vs 76.2% a year earlier → margin contracting",
-        "Analyst price-target revisions, last 90 days (not scored): 0 raised, 0 cut, 0 other (initiations, reiterations or undisclosed targets) across the latest 0 actions"
-      ],
-      "trend": "Latest quarter (ended September 30, 2026) revenue +154% YoY; consensus sees revenue +138% this fiscal year and +70% next.",
-      "fundamentals": "TTM revenue $1.56B, net income $461.32M, gross margin 73.89%; market cap $42.06B, net cash $1.33B.",
-      "risks": [
-        "High volatility (beta 3.86)"
-      ],
-      "analystRating": "Buy (28 analysts)",
-      "priceTarget": 326.3,
-      "sourceUrl": [
-        "https://stockanalysis.com/stocks/alab/statistics/",
-        "https://stockanalysis.com/stocks/alab/revenue/",
-        "https://stockanalysis.com/stocks/alab/forecast/"
-      ],
-      "grades": {
-        "growth": "D-",
-        "value": "F",
-        "momentum": "B-",
-        "profitability": "A-"
-      },
-      "gradeInputs": {
-        "growth": "2/2",
-        "value": "3/3",
-        "momentum": "3/3",
-        "profitability": "4/4"
       },
       "metrics": {
-        "revenueGrowthPct": 115.24,
-        "forwardPE": 34.88,
-        "peg": 0.652,
-        "epsGrowth3yPct": 70.07,
-        "evSales": 26.17,
-        "grossMarginPct": 73.892,
-        "operatingMarginPct": 25.516,
-        "netMarginPct": 29.643,
-        "fcfMarginPct": 22.149,
-        "chg3mPct": -20.65,
-        "chg6mPct": -42.31,
-        "chg1yPct": 64.94,
-        "relStrength1yPct": 57.41,
-        "priceAsOf": "2026-12-18"
-      },
-      "rank": 12
-    },
-    {
-      "company": "Senseonics Holdings Inc.",
-      "ticker": "SENS",
-      "sector": "Health Care – Medical/Dental Instruments",
-      "price": 11.81,
-      "priceDate": "2026-12-18",
-      "marketCap": "$646.96M",
-      "forwardPE": "n/a",
-      "peg": "n/a",
-      "revenueGrowth": "+104.83% YoY (TTM ending n/a; revenue $60.01M)",
-      "score": 68,
-      "riskLevel": "Very High",
-      "drivers": [
-        "Revenue growth +104.8% YoY (TTM) → 28/40",
-        "Acceleration: TTM 104.8% vs FY2025 56.9% → 5/5",
-        "Momentum: 1-yr price +89.9% vs S&P 500 (SPY) +7.5% = relative strength +82.3% → 22/25",
-        "Upside to target +27.7% → 6/20",
-        "Consensus Buy (8) → 7/10",
-        "Gross-margin trend (not scored): latest quarter 61.7% vs 42.8% a year earlier → margin expanding",
-        "Analyst price-target revisions, last 90 days (not scored): 0 raised, 0 cut, 0 other (initiations, reiterations or undisclosed targets) across the latest 0 actions"
-      ],
-      "trend": "Latest quarter (ended September 30, 2026) revenue +142% YoY; consensus sees revenue +96% this fiscal year and +53% next.",
-      "fundamentals": "TTM revenue $60.01M, net income -$122.54M, gross margin 58.72%; market cap $646.96M, net cash $63.79M.",
-      "risks": [
-        "Unprofitable: TTM net income -$122.54M",
-        "Dilution: share count +38.7% YoY"
-      ],
-      "analystRating": "Buy (8 analysts)",
-      "priceTarget": 15.08,
-      "sourceUrl": [
-        "https://stockanalysis.com/stocks/sens/statistics/",
-        "https://stockanalysis.com/stocks/sens/revenue/",
-        "https://stockanalysis.com/stocks/sens/forecast/"
-      ],
-      "rank": 13,
-      "metrics": {
-        "revenueGrowthPct": 104.83,
-        "forwardPE": null,
+        "revenueGrowthPct": 117.35,
+        "forwardPE": 501.15,
         "peg": null,
         "epsGrowth3yPct": null,
-        "evSales": 9.72,
-        "grossMarginPct": 58.717,
-        "operatingMarginPct": -200.985,
-        "netMarginPct": -204.189,
-        "fcfMarginPct": -192.14,
-        "chg3mPct": 23.28,
-        "chg6mPct": 75.22,
-        "chg1yPct": 89.87,
-        "relStrength1yPct": 82.34,
-        "priceAsOf": "2026-12-18"
+        "evSales": 9.08,
+        "grossMarginPct": 24.815,
+        "operatingMarginPct": -14.697,
+        "netMarginPct": -28.429,
+        "fcfMarginPct": -48.68,
+        "chg3mPct": -15.07,
+        "chg6mPct": -34.27,
+        "chg1yPct": -3.52,
+        "relStrength1yPct": -10.74,
+        "priceAsOf": "2026-12-24"
       },
-      "grades": {
-        "growth": "F",
-        "value": "D-",
-        "momentum": "A",
-        "profitability": "F"
-      },
-      "gradeInputs": {
-        "growth": "1/2",
-        "value": "1/3",
-        "momentum": "3/3",
-        "profitability": "4/4"
-      }
-    },
-    {
-      "company": "Sterling Infrastructure Inc.",
-      "ticker": "STRL",
-      "sector": "Industrials – Military/Government/Technical",
-      "price": 316.86,
-      "priceDate": "2026-12-18",
-      "marketCap": "$9.67B",
-      "forwardPE": 11.93,
-      "peg": 0.325,
-      "revenueGrowth": "+93.14% YoY (TTM ending n/a; revenue $4.31B)",
-      "score": 68,
-      "riskLevel": "High",
-      "drivers": [
-        "Revenue growth +93.1% YoY (TTM) → 25/40",
-        "Acceleration: TTM 93.1% vs FY2025 17.7% → 5/5",
-        "Momentum: 1-yr price +4.8% vs S&P 500 (SPY) +7.5% = relative strength -2.7% → 8/25",
-        "Upside to target +110.1% → 20/20",
-        "Consensus Strong Buy (9) → 10/10",
-        "Gross-margin trend (not scored): latest quarter 24.1% vs 24.7% a year earlier → margin contracting",
-        "Analyst price-target revisions, last 90 days (not scored): 0 raised, 0 cut, 0 other (initiations, reiterations or undisclosed targets) across the latest 0 actions"
-      ],
-      "trend": "Latest quarter (ended September 30, 2026) revenue +127% YoY; consensus sees revenue +88% this fiscal year and +23% next.",
-      "fundamentals": "TTM revenue $4.31B, net income $554.33M, gross margin 23.78%; market cap $9.67B, net cash $51.13M.",
-      "risks": [
-        "High volatility (beta 2.03)"
-      ],
-      "analystRating": "Strong Buy (9 analysts)",
-      "priceTarget": 665.63,
-      "sourceUrl": [
-        "https://stockanalysis.com/stocks/strl/statistics/",
-        "https://stockanalysis.com/stocks/strl/revenue/",
-        "https://stockanalysis.com/stocks/strl/forecast/"
-      ],
-      "rank": 14,
-      "metrics": {
-        "revenueGrowthPct": 93.14,
-        "forwardPE": 11.93,
-        "peg": 0.325,
-        "epsGrowth3yPct": 45.65,
-        "evSales": 2.23,
-        "grossMarginPct": 23.778,
-        "operatingMarginPct": 18.616,
-        "netMarginPct": 12.851,
-        "fcfMarginPct": 10.926,
-        "chg3mPct": -38.91,
-        "chg6mPct": -63.24,
-        "chg1yPct": 4.82,
-        "relStrength1yPct": -2.71,
-        "priceAsOf": "2026-12-18"
-      },
-      "grades": {
-        "growth": "F",
-        "value": "A-",
-        "momentum": "D-",
-        "profitability": "C+"
-      },
-      "gradeInputs": {
-        "growth": "2/2",
-        "value": "3/3",
-        "momentum": "3/3",
-        "profitability": "4/4"
-      }
+      "rank": 12
     },
     {
       "company": "Eos Energy Enterprises Inc.",
       "ticker": "EOSE",
       "sector": "Miscellaneous – Industrial Machinery/Components",
-      "price": 1.48,
-      "priceDate": "2026-12-18",
-      "marketCap": "$542.22M",
-      "forwardPE": 17.77,
+      "price": 1.72,
+      "priceDate": "2026-12-24",
+      "marketCap": "$630.15M",
+      "forwardPE": 20.65,
       "peg": "n/a",
       "revenueGrowth": "+319.91% YoY (TTM ending n/a; revenue $266.47M)",
       "score": 67,
@@ -1682,14 +1556,14 @@
       "drivers": [
         "Revenue growth +319.9% YoY (TTM) → 40/40",
         "Acceleration: TTM 319.9% vs FY2025 631.8% → 0/5",
-        "Momentum: 1-yr price -88.0% vs S&P 500 (SPY) +7.5% = relative strength -95.5% → 0/25",
-        "Upside to target +228.4% → 20/20",
+        "Momentum: 1-yr price -85.7% vs S&P 500 (SPY) +7.2% = relative strength -92.9% → 0/25",
+        "Upside to target +182.6% → 20/20",
         "Consensus Buy (11) → 7/10",
         "Gross-margin trend (not scored): latest quarter -53.4% vs -111.2% a year earlier → margin expanding",
         "Analyst price-target revisions, last 90 days (not scored): 0 raised, 0 cut, 0 other (initiations, reiterations or undisclosed targets) across the latest 0 actions"
       ],
       "trend": "Latest quarter (ended September 30, 2026) revenue +171% YoY; consensus sees revenue +169% this fiscal year and +75% next.",
-      "fundamentals": "TTM revenue $266.47M, net income $540.29M, gross margin -72.00%; market cap $542.22M, net debt $415.46M.",
+      "fundamentals": "TTM revenue $266.47M, net income $540.29M, gross margin -72.00%; market cap $630.15M, net debt $415.46M.",
       "risks": [
         "Dilution: share count +101.5% YoY",
         "High volatility (beta 3.20)",
@@ -1704,9 +1578,9 @@
       ],
       "grades": {
         "growth": "B",
-        "value": "B",
+        "value": "C+",
         "momentum": "F",
-        "profitability": "D-"
+        "profitability": "F"
       },
       "gradeInputs": {
         "growth": "1/2",
@@ -1716,29 +1590,29 @@
       },
       "metrics": {
         "revenueGrowthPct": 319.91,
-        "forwardPE": 17.77,
+        "forwardPE": 20.65,
         "peg": null,
         "epsGrowth3yPct": null,
-        "evSales": 3.59,
+        "evSales": 3.92,
         "grossMarginPct": -71.998,
         "operatingMarginPct": -121.148,
         "netMarginPct": 89.228,
         "fcfMarginPct": -166.08,
-        "chg3mPct": -62.63,
-        "chg6mPct": -80.65,
-        "chg1yPct": -87.98,
-        "relStrength1yPct": -95.51,
-        "priceAsOf": "2026-12-18"
+        "chg3mPct": -47.0,
+        "chg6mPct": -71.62,
+        "chg1yPct": -85.69,
+        "relStrength1yPct": -92.91,
+        "priceAsOf": "2026-12-24"
       },
-      "rank": 15
+      "rank": 13
     },
     {
       "company": "BridgeBio Pharma",
       "ticker": "BBIO",
       "sector": "Health Care – Biotechnology",
-      "price": 92.05,
-      "priceDate": "2026-12-18",
-      "marketCap": "$17.93B",
+      "price": 89.45,
+      "priceDate": "2026-12-24",
+      "marketCap": "$17.42B",
       "forwardPE": "n/a",
       "peg": "n/a",
       "revenueGrowth": "+167.27% YoY (TTM ending n/a; revenue $945.54M)",
@@ -1747,30 +1621,30 @@
       "drivers": [
         "Revenue growth +167.3% YoY (TTM) → 40/40",
         "Acceleration: TTM 167.3% vs FY2025 126.3% → 5/5",
-        "Momentum: 1-yr price +24.2% vs S&P 500 (SPY) +7.5% = relative strength +16.6% → 11/25",
-        "Upside to target +19.1% → 4/20",
+        "Momentum: 1-yr price +16.9% vs S&P 500 (SPY) +7.2% = relative strength +9.7% → 10/25",
+        "Upside to target +22.8% → 5/20",
         "Consensus Buy (22) → 7/10",
         "Gross-margin trend (not scored): latest quarter 94.2% vs 94.6% a year earlier → margin flat",
         "Analyst price-target revisions, last 90 days (not scored): 0 raised, 0 cut, 0 other (initiations, reiterations or undisclosed targets) across the latest 0 actions"
       ],
-      "trend": "Latest quarter (ended September 30, 2026) revenue +193% YoY; consensus sees revenue +119% this fiscal year and +53% next.",
-      "fundamentals": "TTM revenue $945.54M, net income -$592.12M, gross margin 94.34%; market cap $17.93B, net debt $1.84B.",
+      "trend": "Latest quarter (ended September 30, 2026) revenue +193% YoY; consensus sees revenue +119% this fiscal year and +52% next.",
+      "fundamentals": "TTM revenue $945.54M, net income -$592.12M, gross margin 94.34%; market cap $17.42B, net debt $1.84B.",
       "risks": [
         "Early commercial launch: revenue depends on one or two products; clinical, regulatory and reimbursement risk",
         "Unprofitable: TTM net income -$592.12M"
       ],
       "analystRating": "Buy (22 analysts)",
-      "priceTarget": 109.6,
+      "priceTarget": 109.85,
       "sourceUrl": [
         "https://stockanalysis.com/stocks/bbio/statistics/",
         "https://stockanalysis.com/stocks/bbio/revenue/",
         "https://stockanalysis.com/stocks/bbio/forecast/"
       ],
       "grades": {
-        "growth": "D+",
+        "growth": "C-",
         "value": "F",
-        "momentum": "A-",
-        "profitability": "C"
+        "momentum": "A",
+        "profitability": "C-"
       },
       "gradeInputs": {
         "growth": "1/2",
@@ -1783,42 +1657,42 @@
         "forwardPE": null,
         "peg": null,
         "epsGrowth3yPct": null,
-        "evSales": 20.91,
+        "evSales": 20.37,
         "grossMarginPct": 94.337,
         "operatingMarginPct": -37.344,
         "netMarginPct": -59.842,
         "fcfMarginPct": -39.11,
-        "chg3mPct": 38.19,
-        "chg6mPct": 38.9,
-        "chg1yPct": 24.16,
-        "relStrength1yPct": 16.63,
-        "priceAsOf": "2026-12-18"
+        "chg3mPct": 34.96,
+        "chg6mPct": 28.96,
+        "chg1yPct": 16.88,
+        "relStrength1yPct": 9.66,
+        "priceAsOf": "2026-12-24"
       },
-      "rank": 16
+      "rank": 14
     },
     {
       "company": "Credo Technology Group Holding Ltd",
       "ticker": "CRDO",
       "sector": "Technology – Semiconductors",
-      "price": 102.41,
-      "priceDate": "2026-12-18",
-      "marketCap": "$19.36B",
-      "forwardPE": 12.3,
-      "peg": 0.272,
+      "price": 94.15,
+      "priceDate": "2026-12-24",
+      "marketCap": "$17.80B",
+      "forwardPE": 11.31,
+      "peg": 0.25,
       "revenueGrowth": "+134.03% YoY (TTM ending n/a; revenue $1.86B)",
       "score": 67,
       "riskLevel": "Very High",
       "drivers": [
         "Revenue growth +134.0% YoY (TTM) → 36/40",
         "Acceleration: TTM 134.0% vs FY2026 205.7% → 0/5",
-        "Momentum: 1-yr price -26.1% vs S&P 500 (SPY) +7.5% = relative strength -33.6% → 3/25",
-        "Upside to target +92.4% → 18/20",
+        "Momentum: 1-yr price -37.3% vs S&P 500 (SPY) +7.2% = relative strength -44.5% → 1/25",
+        "Upside to target +109.3% → 20/20",
         "Consensus Strong Buy (23) → 10/10",
         "Gross-margin trend (not scored): latest quarter 63.9% vs 67.5% a year earlier → margin contracting",
         "Analyst price-target revisions, last 90 days (not scored): 0 raised, 0 cut, 0 other (initiations, reiterations or undisclosed targets) across the latest 0 actions"
       ],
       "trend": "Latest quarter (ended October 31, 2026) revenue +102% YoY; consensus sees revenue +89% this fiscal year and +58% next.",
-      "fundamentals": "TTM revenue $1.86B, net income $612.65M, gross margin 66.07%; market cap $19.36B, net cash $847.58M.",
+      "fundamentals": "TTM revenue $1.86B, net income $612.65M, gross margin 66.07%; market cap $17.80B, net cash $847.58M.",
       "risks": [
         "High volatility (beta 3.34)"
       ],
@@ -1829,27 +1703,201 @@
         "https://stockanalysis.com/stocks/crdo/revenue/",
         "https://stockanalysis.com/stocks/crdo/forecast/"
       ],
-      "rank": 17,
-      "metrics": {
-        "revenueGrowthPct": 134.03,
-        "forwardPE": 12.3,
-        "peg": 0.272,
-        "epsGrowth3yPct": 52.76,
-        "evSales": 9.94,
-        "grossMarginPct": 66.071,
-        "operatingMarginPct": 30.606,
-        "netMarginPct": 32.881,
-        "fcfMarginPct": 28.013,
-        "chg3mPct": -41.78,
-        "chg6mPct": -62.33,
-        "chg1yPct": -26.1,
-        "relStrength1yPct": -33.63,
-        "priceAsOf": "2026-12-18"
-      },
       "grades": {
         "growth": "F",
         "value": "B-",
         "momentum": "F",
+        "profitability": "A"
+      },
+      "gradeInputs": {
+        "growth": "2/2",
+        "value": "3/3",
+        "momentum": "3/3",
+        "profitability": "4/4"
+      },
+      "metrics": {
+        "revenueGrowthPct": 134.03,
+        "forwardPE": 11.31,
+        "peg": 0.25,
+        "epsGrowth3yPct": 52.76,
+        "evSales": 9.1,
+        "grossMarginPct": 66.071,
+        "operatingMarginPct": 30.606,
+        "netMarginPct": 32.881,
+        "fcfMarginPct": 28.013,
+        "chg3mPct": -51.96,
+        "chg6mPct": -65.0,
+        "chg1yPct": -37.31,
+        "relStrength1yPct": -44.53,
+        "priceAsOf": "2026-12-24"
+      },
+      "rank": 15
+    },
+    {
+      "company": "Sterling Infrastructure Inc.",
+      "ticker": "STRL",
+      "sector": "Industrials – Military/Government/Technical",
+      "price": 292.81,
+      "priceDate": "2026-12-24",
+      "marketCap": "$8.93B",
+      "forwardPE": 10.99,
+      "peg": 0.3,
+      "revenueGrowth": "+93.14% YoY (TTM ending n/a; revenue $4.31B)",
+      "score": 66,
+      "riskLevel": "High",
+      "drivers": [
+        "Revenue growth +93.1% YoY (TTM) → 25/40",
+        "Acceleration: TTM 93.1% vs FY2025 17.7% → 5/5",
+        "Momentum: 1-yr price -6.8% vs S&P 500 (SPY) +7.2% = relative strength -14.0% → 6/25",
+        "Upside to target +128.1% → 20/20",
+        "Consensus Strong Buy (9) → 10/10",
+        "Gross-margin trend (not scored): latest quarter 24.1% vs 24.7% a year earlier → margin contracting",
+        "Analyst price-target revisions, last 90 days (not scored): 0 raised, 0 cut, 0 other (initiations, reiterations or undisclosed targets) across the latest 0 actions"
+      ],
+      "trend": "Latest quarter (ended September 30, 2026) revenue +127% YoY; consensus sees revenue +88% this fiscal year and +21% next.",
+      "fundamentals": "TTM revenue $4.31B, net income $554.33M, gross margin 23.78%; market cap $8.93B, net cash $51.13M.",
+      "risks": [
+        "High volatility (beta 2.03)"
+      ],
+      "analystRating": "Strong Buy (9 analysts)",
+      "priceTarget": 667.88,
+      "sourceUrl": [
+        "https://stockanalysis.com/stocks/strl/statistics/",
+        "https://stockanalysis.com/stocks/strl/revenue/",
+        "https://stockanalysis.com/stocks/strl/forecast/"
+      ],
+      "grades": {
+        "growth": "F",
+        "value": "B+",
+        "momentum": "F",
+        "profitability": "C+"
+      },
+      "gradeInputs": {
+        "growth": "2/2",
+        "value": "3/3",
+        "momentum": "3/3",
+        "profitability": "4/4"
+      },
+      "metrics": {
+        "revenueGrowthPct": 93.14,
+        "forwardPE": 10.99,
+        "peg": 0.3,
+        "epsGrowth3yPct": 45.65,
+        "evSales": 2.06,
+        "grossMarginPct": 23.778,
+        "operatingMarginPct": 18.616,
+        "netMarginPct": 12.851,
+        "fcfMarginPct": 10.926,
+        "chg3mPct": -43.0,
+        "chg6mPct": -66.24,
+        "chg1yPct": -6.75,
+        "relStrength1yPct": -13.97,
+        "priceAsOf": "2026-12-24"
+      },
+      "rank": 16
+    },
+    {
+      "company": "Iovance Biotherapeutics Inc.",
+      "ticker": "IOVA",
+      "sector": "Health Care – Biotechnology: Biological Products (No Diagnostic Substances)",
+      "price": 6.25,
+      "priceDate": "2026-12-24",
+      "marketCap": "$2.89B",
+      "forwardPE": "n/a",
+      "peg": "n/a",
+      "revenueGrowth": "+51.34% YoY (TTM ending n/a; revenue $378.98M)",
+      "score": 66,
+      "riskLevel": "Very High",
+      "drivers": [
+        "Revenue growth +51.3% YoY (TTM) → 14/40",
+        "Acceleration: TTM 51.3% vs FY2025 60.6% → 0/5",
+        "Momentum: 1-yr price +117.8% vs S&P 500 (SPY) +7.2% = relative strength +110.5% → 25/25",
+        "Upside to target +125.6% → 20/20",
+        "Consensus Buy (10) → 7/10",
+        "Gross-margin trend (not scored): latest quarter 60.5% vs 43.0% a year earlier → margin expanding",
+        "Analyst price-target revisions, last 90 days (not scored): 0 raised, 0 cut, 0 other (initiations, reiterations or undisclosed targets) across the latest 0 actions"
+      ],
+      "trend": "Latest quarter (ended September 30, 2026) revenue +80% YoY; consensus sees revenue +59% this fiscal year and +42% next.",
+      "fundamentals": "TTM revenue $378.98M, net income -$220.53M, gross margin 53.23%; market cap $2.89B, net cash $331.11M.",
+      "risks": [
+        "Unprofitable: TTM net income -$220.53M",
+        "Dilution: share count +30.8% YoY",
+        "Short interest 16% of float"
+      ],
+      "analystRating": "Buy (10 analysts)",
+      "priceTarget": 14.1,
+      "sourceUrl": [
+        "https://stockanalysis.com/stocks/iova/statistics/",
+        "https://stockanalysis.com/stocks/iova/revenue/",
+        "https://stockanalysis.com/stocks/iova/forecast/"
+      ],
+      "rank": 17,
+      "metrics": {
+        "revenueGrowthPct": 51.34,
+        "forwardPE": null,
+        "peg": null,
+        "epsGrowth3yPct": null,
+        "evSales": 6.76,
+        "grossMarginPct": 53.235,
+        "operatingMarginPct": -60.788,
+        "netMarginPct": -58.191,
+        "fcfMarginPct": -57.01,
+        "chg3mPct": -42.13,
+        "chg6mPct": 47.06,
+        "chg1yPct": 117.77,
+        "relStrength1yPct": 110.55,
+        "priceAsOf": "2026-12-24"
+      },
+      "grades": {
+        "growth": "F",
+        "value": "B-",
+        "momentum": "A-",
+        "profitability": "D-"
+      },
+      "gradeInputs": {
+        "growth": "1/2",
+        "value": "1/3",
+        "momentum": "3/3",
+        "profitability": "4/4"
+      }
+    },
+    {
+      "company": "Astera Labs Inc.",
+      "ticker": "ALAB",
+      "sector": "Technology – Semiconductors",
+      "price": 207.05,
+      "priceDate": "2026-12-24",
+      "marketCap": "$36.19B",
+      "forwardPE": 30.01,
+      "peg": 0.561,
+      "revenueGrowth": "+115.24% YoY (TTM ending n/a; revenue $1.56B)",
+      "score": 65,
+      "riskLevel": "Very High",
+      "drivers": [
+        "Revenue growth +115.2% YoY (TTM) → 31/40",
+        "Acceleration: TTM 115.2% vs FY2025 115.1% → 5/5",
+        "Momentum: 1-yr price +21.8% vs S&P 500 (SPY) +7.2% = relative strength +14.6% → 11/25",
+        "Upside to target +57.6% → 12/20",
+        "Consensus Buy (28) → 7/10",
+        "Gross-margin trend (not scored): latest quarter 72.3% vs 76.2% a year earlier → margin contracting",
+        "Analyst price-target revisions, last 90 days (not scored): 0 raised, 0 cut, 0 other (initiations, reiterations or undisclosed targets) across the latest 0 actions"
+      ],
+      "trend": "Latest quarter (ended September 30, 2026) revenue +154% YoY; consensus sees revenue +138% this fiscal year and +70% next.",
+      "fundamentals": "TTM revenue $1.56B, net income $461.32M, gross margin 73.89%; market cap $36.19B, net cash $1.33B.",
+      "risks": [
+        "High volatility (beta 3.86)"
+      ],
+      "analystRating": "Buy (28 analysts)",
+      "priceTarget": 326.3,
+      "sourceUrl": [
+        "https://stockanalysis.com/stocks/alab/statistics/",
+        "https://stockanalysis.com/stocks/alab/revenue/",
+        "https://stockanalysis.com/stocks/alab/forecast/"
+      ],
+      "grades": {
+        "growth": "D-",
+        "value": "F",
+        "momentum": "D+",
         "profitability": "A-"
       },
       "gradeInputs": {
@@ -1857,76 +1905,29 @@
         "value": "3/3",
         "momentum": "3/3",
         "profitability": "4/4"
-      }
-    },
-    {
-      "company": "Alamar Biosciences Inc.",
-      "ticker": "ALMR",
-      "sector": "Industrials – Biotechnology: Laboratory Analytical Instruments",
-      "price": 34.01,
-      "priceDate": "2026-12-18",
-      "marketCap": "$2.36B",
-      "forwardPE": "n/a",
-      "peg": "n/a",
-      "revenueGrowth": "+195.17% YoY (TTM ending Dec 2025; revenue $114.05M)",
-      "score": 66,
-      "riskLevel": "Very High",
-      "drivers": [
-        "Revenue growth +195.2% YoY (TTM) → 40/40",
-        "Acceleration: prior fiscal-year growth n/a → 0/5",
-        "Momentum (IPO under a year): 6-month price +54.9% vs SPY -2.6% = relative strength +57.5% → 18/25",
-        "Upside to target +7.3% → 1/20",
-        "Consensus Buy (6) → 7/10",
-        "Gross-margin trend (not scored): latest quarter 61.5% vs 53.1% a year earlier → margin expanding",
-        "Analyst price-target revisions, last 90 days (not scored): 0 raised, 0 cut, 0 other (initiations, reiterations or undisclosed targets) across the latest 0 actions"
-      ],
-      "trend": "Latest quarter (ended September 30, 2026) revenue +108% YoY; consensus sees revenue +65% this fiscal year and +37% next.",
-      "fundamentals": "TTM revenue $114.05M, net income -$55.00M, gross margin 59.32%; market cap $2.36B, net cash $184.24M.",
-      "risks": [
-        "Unprofitable: TTM net income -$55.00M",
-        "Dilution: share count +220.8% YoY"
-      ],
-      "analystRating": "Buy (6 analysts)",
-      "priceTarget": 36.5,
-      "sourceUrl": [
-        "https://stockanalysis.com/stocks/almr/statistics/",
-        "https://stockanalysis.com/stocks/almr/revenue/",
-        "https://stockanalysis.com/stocks/almr/forecast/"
-      ],
-      "grades": {
-        "growth": "C-",
-        "value": "F",
-        "momentum": "A",
-        "profitability": "D"
-      },
-      "gradeInputs": {
-        "growth": "1/2",
-        "value": "1/3",
-        "momentum": "2/3",
-        "profitability": "4/4"
       },
       "metrics": {
-        "revenueGrowthPct": 195.17,
-        "forwardPE": null,
-        "peg": null,
-        "epsGrowth3yPct": null,
-        "evSales": 19.1,
-        "grossMarginPct": 59.321,
-        "operatingMarginPct": -42.082,
-        "netMarginPct": -48.225,
-        "fcfMarginPct": -60.03,
-        "chg3mPct": -2.41,
-        "chg6mPct": 54.87,
-        "chg1yPct": null,
-        "relStrength1yPct": null,
-        "priceAsOf": "2026-12-18"
+        "revenueGrowthPct": 115.24,
+        "forwardPE": 30.01,
+        "peg": 0.561,
+        "epsGrowth3yPct": 70.07,
+        "evSales": 22.4,
+        "grossMarginPct": 73.892,
+        "operatingMarginPct": 25.516,
+        "netMarginPct": 29.643,
+        "fcfMarginPct": 22.149,
+        "chg3mPct": -42.57,
+        "chg6mPct": -48.23,
+        "chg1yPct": 21.82,
+        "relStrength1yPct": 14.6,
+        "priceAsOf": "2026-12-24"
       },
       "rank": 18
     }
   ],
   "grading": {
-    "asOf": "2026-12-19",
-    "spy1yPct": 7.53,
+    "asOf": "2026-12-26",
+    "spy1yPct": 7.22,
     "pool": "30 stocks (this list's picks + bench)",
     "scale": "Percentile rank within the pool: A+ top 3%, A 90-97, A- 83-90, B+ 77-83, B 70-77, B- 63-70, C+ 57-63, C 50-57, C- 43-50, D+ 37-43, D 30-37, D- 23-30, F bottom 23%.",
     "inputs": {

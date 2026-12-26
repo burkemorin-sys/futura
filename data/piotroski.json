@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "lastUpdated": "2026-12-19",
-  "priceDate": "2026-12-18",
+  "lastUpdated": "2026-12-26",
+  "priceDate": "2026-12-24",
   "title": "Piotroski",
-  "method": "Joseph Piotroski's F-Score on cheap stocks. Universe: every US-listed stock over $2B on Nasdaq's screener with positive book value (1831 stocks, bitcoin miners excluded). The cheapest fifth by price-to-book (366 stocks, P/B ≤ 1.40) is scored 0–9 on the nine tests below using the latest fiscal year vs the year before. Picks are the stocks scoring 8 or 9, ranked by score, then lowest P/B; up to 12 are shown, with the rest as backups.",
+  "method": "Joseph Piotroski's F-Score on cheap stocks. Universe: every US-listed stock over $2B on Nasdaq's screener with positive book value (1838 stocks, bitcoin miners excluded). The cheapest fifth by price-to-book (367 stocks, P/B ≤ 1.40) is scored 0–9 on the nine tests below using the latest fiscal year vs the year before. Picks are the stocks scoring 8 or 9, ranked by score, then lowest P/B; up to 12 are shown, with the rest as backups.",
   "rubric": [
     {
       "component": "ROA positive",
@@ -51,26 +51,26 @@
       "how": "Revenue ÷ start-of-year total assets above last year's"
     }
   ],
-  "dataNotes": "Annual income statements, balance sheets and cash-flow statements from StockAnalysis; P/B from StockAnalysis statistics; prices are Nasdaq closes. F-Score distribution in the cheap quintile: 9: 5, 8: 15, 7: 67, 6: 88, 5: 95, 4: 55, 3: 30, 2: 8, 1: 1. A test with missing data scores 0 (shown as n/a); banks and insurers have no gross margin or current ratio.",
+  "dataNotes": "Annual income statements, balance sheets and cash-flow statements from StockAnalysis; P/B from StockAnalysis statistics; prices are Nasdaq closes. F-Score distribution in the cheap quintile: 9: 4, 8: 15, 7: 69, 6: 84, 5: 98, 4: 53, 3: 29, 2: 11, 1: 2. A test with missing data scores 0 (shown as n/a); banks and insurers have no gross margin or current ratio.",
   "universe": {
-    "listed": 7121,
-    "screened": 1958,
-    "positiveBook": 1831,
-    "quintile": 366,
-    "pbCutoff": 1.4,
-    "scored": 364,
-    "picks8plus": 20,
+    "listed": 6942,
+    "screened": 1964,
+    "positiveBook": 1838,
+    "quintile": 367,
+    "pbCutoff": 1.401,
+    "scored": 365,
+    "picks8plus": 19,
     "distribution": {
       "0": 0,
-      "1": 1,
-      "2": 8,
-      "3": 30,
-      "4": 55,
-      "5": 95,
-      "6": 88,
-      "7": 67,
+      "1": 2,
+      "2": 11,
+      "3": 29,
+      "4": 53,
+      "5": 98,
+      "6": 84,
+      "7": 69,
       "8": 15,
-      "9": 5
+      "9": 4
     }
   },
   "excluded": {
@@ -90,10 +90,10 @@
       "company": "Korea Electric Power Corporation",
       "ticker": "KEP",
       "sector": "Utilities – Electric Utilities: Central",
-      "price": 9.75,
-      "priceDate": "2026-12-18",
-      "marketCap": "$12.5B",
-      "forwardPE": 5.07,
+      "price": 10.16,
+      "priceDate": "2026-12-24",
+      "marketCap": "$13.1B",
+      "forwardPE": 5.82,
       "peg": "n/a",
       "revenueGrowth": "+4.3% YoY (FY)",
       "score": 9,
@@ -108,7 +108,7 @@
         },
         {
           "label": "Price / book",
-          "value": "0.34"
+          "value": "0.35"
         },
         {
           "label": "ROA",
@@ -177,8 +177,8 @@
       ],
       "risks": [
         "Financials reported in KRW",
-        "Very low P/B (0.34): the market may expect lower book value (write-downs)",
-        "Stock down 43% in a year"
+        "Very low P/B (0.35): the market may expect lower book value (write-downs)",
+        "Stock down 39% in a year"
       ],
       "analystRating": "n/a (0 analysts)",
       "priceTarget": null,
@@ -200,30 +200,30 @@
       },
       "metrics": {
         "revenueGrowthPct": 4.3,
-        "forwardPE": 5.07,
+        "forwardPE": 5.82,
         "peg": null,
-        "epsGrowth3yPct": -5.46,
-        "evSales": 1.52,
+        "epsGrowth3yPct": -8.83,
+        "evSales": 1.54,
         "grossMarginPct": 11.974,
         "operatingMarginPct": 8.715,
         "netMarginPct": 5.081,
-        "fcfMarginPct": -1.83,
-        "chg3mPct": -11.44,
-        "chg6mPct": -25.0,
-        "chg1yPct": -41.05,
-        "relStrength1yPct": -48.58,
-        "priceAsOf": "2026-12-18"
+        "fcfMarginPct": -1.84,
+        "chg3mPct": -6.36,
+        "chg6mPct": -16.38,
+        "chg1yPct": -39.74,
+        "relStrength1yPct": -46.96,
+        "priceAsOf": "2026-12-24"
       }
     },
     {
       "company": "Buenaventura Mining Company Inc.",
       "ticker": "BVN",
       "sector": "Basic Materials – Metal Mining",
-      "price": 20.71,
-      "priceDate": "2026-12-18",
-      "marketCap": "$5.3B",
-      "forwardPE": 7.48,
-      "peg": 0.55,
+      "price": 21.12,
+      "priceDate": "2026-12-24",
+      "marketCap": "$5.4B",
+      "forwardPE": 7.62,
+      "peg": 0.56,
       "revenueGrowth": "+50.0% YoY (FY)",
       "score": 9,
       "scoreMax": 9,
@@ -237,7 +237,7 @@
         },
         {
           "label": "Price / book",
-          "value": "1.15"
+          "value": "1.17"
         },
         {
           "label": "ROA",
@@ -307,7 +307,7 @@
       "risks": [
         "No data-driven red flags; check why the market prices it below peers"
       ],
-      "analystRating": "Hold (7 analysts)",
+      "analystRating": "Buy (7 analysts)",
       "priceTarget": 32.86,
       "sourceUrl": [
         "https://stockanalysis.com/stocks/bvn/financials/",
@@ -315,7 +315,7 @@
       ],
       "grades": {
         "growth": "A+",
-        "value": "C",
+        "value": "C-",
         "momentum": "F",
         "profitability": "A+"
       },
@@ -327,30 +327,30 @@
       },
       "metrics": {
         "revenueGrowthPct": 50.0,
-        "forwardPE": 7.48,
-        "peg": 0.55,
+        "forwardPE": 7.62,
+        "peg": 0.56,
         "epsGrowth3yPct": null,
-        "evSales": 2.13,
+        "evSales": 2.18,
         "grossMarginPct": 62.349,
         "operatingMarginPct": 46.265,
         "netMarginPct": 49.206,
         "fcfMarginPct": 36.986,
-        "chg3mPct": -39.67,
-        "chg6mPct": -36.43,
-        "chg1yPct": -26.69,
-        "relStrength1yPct": -34.22,
-        "priceAsOf": "2026-12-18"
+        "chg3mPct": -35.71,
+        "chg6mPct": -29.01,
+        "chg1yPct": -28.43,
+        "relStrength1yPct": -35.65,
+        "priceAsOf": "2026-12-24"
       }
     },
     {
       "company": "Envista Holdings Corporation",
       "ticker": "NVST",
       "sector": "Health Care – Medical/Dental Instruments",
-      "price": 23.29,
-      "priceDate": "2026-12-18",
-      "marketCap": "$3.7B",
-      "forwardPE": 14.41,
-      "peg": 1.01,
+      "price": 23.57,
+      "priceDate": "2026-12-24",
+      "marketCap": "$3.8B",
+      "forwardPE": 14.57,
+      "peg": 1.08,
       "revenueGrowth": "+8.3% YoY (FY)",
       "score": 9,
       "scoreMax": 9,
@@ -364,7 +364,7 @@
         },
         {
           "label": "Price / book",
-          "value": "1.21"
+          "value": "1.22"
         },
         {
           "label": "ROA",
@@ -444,7 +444,7 @@
         "growth": "A-",
         "value": "F",
         "momentum": "A-",
-        "profitability": "C-"
+        "profitability": "C"
       },
       "gradeInputs": {
         "growth": "2/2",
@@ -454,29 +454,29 @@
       },
       "metrics": {
         "revenueGrowthPct": 8.3,
-        "forwardPE": 14.41,
-        "peg": 1.01,
-        "epsGrowth3yPct": 15.09,
-        "evSales": 1.45,
+        "forwardPE": 14.57,
+        "peg": 1.08,
+        "epsGrowth3yPct": 15.07,
+        "evSales": 1.46,
         "grossMarginPct": 55.485,
         "operatingMarginPct": 10.587,
         "netMarginPct": 22.015,
         "fcfMarginPct": 8.408,
-        "chg3mPct": -0.26,
-        "chg6mPct": -10.11,
-        "chg1yPct": 4.67,
-        "relStrength1yPct": -2.86,
-        "priceAsOf": "2026-12-18"
+        "chg3mPct": -2.08,
+        "chg6mPct": -9.49,
+        "chg1yPct": 7.14,
+        "relStrength1yPct": -0.08,
+        "priceAsOf": "2026-12-24"
       }
     },
     {
       "company": "Nutrien Ltd.",
       "ticker": "NTR",
       "sector": "Industrials – Agricultural Chemicals",
-      "price": 65.89,
-      "priceDate": "2026-12-18",
-      "marketCap": "$31.2B",
-      "forwardPE": 14.05,
+      "price": 67.03,
+      "priceDate": "2026-12-24",
+      "marketCap": "$31.8B",
+      "forwardPE": 14.31,
       "peg": "n/a",
       "revenueGrowth": "+3.7% YoY (FY)",
       "score": 9,
@@ -491,7 +491,7 @@
         },
         {
           "label": "Price / book",
-          "value": "1.22"
+          "value": "1.24"
         },
         {
           "label": "ROA",
@@ -568,9 +568,9 @@
         "https://stockanalysis.com/stocks/ntr/statistics/"
       ],
       "grades": {
-        "growth": "D",
+        "growth": "D+",
         "value": "F",
-        "momentum": "B-",
+        "momentum": "B",
         "profitability": "D"
       },
       "gradeInputs": {
@@ -581,32 +581,32 @@
       },
       "metrics": {
         "revenueGrowthPct": 3.7,
-        "forwardPE": 14.05,
+        "forwardPE": 14.31,
         "peg": null,
         "epsGrowth3yPct": 1.96,
-        "evSales": 1.62,
+        "evSales": 1.64,
         "grossMarginPct": 31.598,
         "operatingMarginPct": 12.965,
         "netMarginPct": 8.041,
         "fcfMarginPct": 8.176,
-        "chg3mPct": -14.53,
-        "chg6mPct": 4.82,
-        "chg1yPct": 6.91,
-        "relStrength1yPct": -0.62,
-        "priceAsOf": "2026-12-18"
+        "chg3mPct": -9.37,
+        "chg6mPct": 11.03,
+        "chg1yPct": 5.49,
+        "relStrength1yPct": -1.73,
+        "priceAsOf": "2026-12-24"
       }
     },
     {
-      "company": "AerCap Holdings N.V.",
-      "ticker": "AER",
-      "sector": "Consumer Discretionary – Diversified Commercial Services",
-      "price": 170.18,
-      "priceDate": "2026-12-18",
-      "marketCap": "$25.4B",
-      "forwardPE": 9.13,
-      "peg": 0.69,
-      "revenueGrowth": "+6.5% YoY (FY)",
-      "score": 9,
+      "company": "Kohl's Corporation",
+      "ticker": "KSS",
+      "sector": "Consumer Discretionary – Department/Specialty Retail Stores",
+      "price": 21.98,
+      "priceDate": "2026-12-24",
+      "marketCap": "$2.4B",
+      "forwardPE": 11.62,
+      "peg": "n/a",
+      "revenueGrowth": "-4.3% YoY (FY)",
+      "score": 8,
       "scoreMax": 9,
       "alsoIn": [
         "Piotroski"
@@ -614,19 +614,19 @@
       "keyFigures": [
         {
           "label": "F-Score",
-          "value": "9/9"
+          "value": "8/9"
         },
         {
           "label": "Price / book",
-          "value": "1.36"
+          "value": "0.56"
         },
         {
           "label": "ROA",
-          "value": "5.2%"
+          "value": "2.0%"
         },
         {
           "label": "Fiscal year",
-          "value": "2025-12-31"
+          "value": "2026-01-31"
         }
       ],
       "checklist": [
@@ -634,103 +634,103 @@
           "key": "roa",
           "label": "ROA positive",
           "met": true,
-          "detail": "ROA 5.2%"
+          "detail": "ROA 2.0%"
         },
         {
           "key": "cfo",
           "label": "Operating cash flow positive",
           "met": true,
-          "detail": "Operating cash flow $5.9B"
+          "detail": "Operating cash flow $1.2B"
         },
         {
           "key": "droa",
           "label": "ROA improving",
           "met": true,
-          "detail": "ROA 5.2% vs 2.9% prior year"
+          "detail": "ROA 2.0% vs 0.8% prior year"
         },
         {
           "key": "accrual",
           "label": "Cash flow > net income",
           "met": true,
-          "detail": "Cash flow $5.9B vs net income $3.8B"
+          "detail": "Cash flow $1.2B vs net income $272M"
         },
         {
           "key": "lev",
           "label": "Long-term debt / assets falling",
           "met": true,
-          "detail": "LT debt / assets 60.0% vs 60.6%"
+          "detail": "LT debt / assets 12.5% vs 14.1%"
         },
         {
           "key": "cr",
           "label": "Current ratio rising",
           "met": true,
-          "detail": "Current ratio 1.45 vs 1.34"
+          "detail": "Current ratio 1.50 vs 1.46"
         },
         {
           "key": "shares",
           "label": "No new shares issued",
           "met": true,
-          "detail": "Shares 149M vs 163M"
+          "detail": "Shares 111M vs 112M"
         },
         {
           "key": "gm",
           "label": "Gross margin rising",
           "met": true,
-          "detail": "Gross margin 61.3% vs 57.6%"
+          "detail": "Gross margin 40.6% vs 40.4%"
         },
         {
           "key": "at",
           "label": "Asset turnover rising",
-          "met": true,
-          "detail": "Asset turnover 0.12 vs 0.11"
+          "met": false,
+          "detail": "Asset turnover 1.16 vs 1.20"
         }
       ],
       "risks": [
-        "No data-driven red flags; check why the market prices it below peers"
+        "Very low P/B (0.56): the market may expect lower book value (write-downs)"
       ],
-      "analystRating": "Strong Buy (10 analysts)",
-      "priceTarget": 186.6,
+      "analystRating": "Hold (13 analysts)",
+      "priceTarget": 23.88,
       "sourceUrl": [
-        "https://stockanalysis.com/stocks/aer/financials/",
-        "https://stockanalysis.com/stocks/aer/statistics/"
+        "https://stockanalysis.com/stocks/kss/financials/",
+        "https://stockanalysis.com/stocks/kss/statistics/"
       ],
       "grades": {
-        "growth": "C+",
-        "value": "D",
-        "momentum": "A+",
-        "profitability": "B-"
+        "growth": "D",
+        "value": "C+",
+        "momentum": "A",
+        "profitability": "F"
       },
       "gradeInputs": {
         "growth": "2/2",
-        "value": "3/3",
+        "value": "2/3",
         "momentum": "3/3",
         "profitability": "4/4"
       },
       "metrics": {
-        "revenueGrowthPct": 6.5,
-        "forwardPE": 9.13,
-        "peg": 0.69,
-        "epsGrowth3yPct": 9.67,
-        "evSales": 7.28,
-        "grossMarginPct": 63.018,
-        "operatingMarginPct": 57.357,
-        "netMarginPct": 34.465,
-        "fcfMarginPct": -8.21,
-        "chg3mPct": 20.15,
-        "chg6mPct": 17.32,
-        "chg1yPct": 18.76,
-        "relStrength1yPct": 11.23,
-        "priceAsOf": "2026-12-18"
+        "revenueGrowthPct": -4.3,
+        "forwardPE": 11.62,
+        "peg": null,
+        "epsGrowth3yPct": 8.93,
+        "evSales": 0.52,
+        "grossMarginPct": 40.328,
+        "operatingMarginPct": 3.13,
+        "netMarginPct": 3.331,
+        "fcfMarginPct": 5.783,
+        "chg3mPct": 27.49,
+        "chg6mPct": 16.23,
+        "chg1yPct": 1.76,
+        "relStrength1yPct": -5.46,
+        "priceAsOf": "2026-12-24"
       }
     },
     {
       "company": "LG Display Co Ltd AMERICAN DEPOSITORY SHARES",
       "ticker": "LPL",
       "sector": "Technology – Industrial Machinery/Components",
-      "price": 2.6,
-      "priceDate": "2026-12-18",
+      "price": 2.65,
+      "priceDate": "2026-12-24",
       "marketCap": "$2.6B",
-      "forwardPE": 10.48,
+      "forwardPE": 10.45,
       "peg": "n/a",
       "revenueGrowth": "-3.0% YoY (FY)",
       "score": 8,
@@ -815,7 +815,7 @@
       "risks": [
         "Financials reported in KRW",
         "Very low P/B (0.57): the market may expect lower book value (write-downs)",
-        "Stock down 37% in a year"
+        "Stock down 36% in a year"
       ],
       "analystRating": "Hold (2 analysts)",
       "priceTarget": 3.61,
@@ -824,8 +824,8 @@
         "https://stockanalysis.com/stocks/lpl/statistics/"
       ],
       "grades": {
-        "growth": "B-",
-        "value": "B-",
+        "growth": "C+",
+        "value": "C+",
         "momentum": "F",
         "profitability": "F"
       },
@@ -837,157 +837,30 @@
       },
       "metrics": {
         "revenueGrowthPct": -3.0,
-        "forwardPE": 10.48,
+        "forwardPE": 10.45,
         "peg": null,
         "epsGrowth3yPct": 44.26,
-        "evSales": 0.63,
+        "evSales": 0.64,
         "grossMarginPct": 14.037,
         "operatingMarginPct": 1.86,
         "netMarginPct": -2.375,
         "fcfMarginPct": 8.448,
-        "chg3mPct": -10.65,
-        "chg6mPct": -43.97,
-        "chg1yPct": -37.05,
-        "relStrength1yPct": -44.58,
-        "priceAsOf": "2026-12-18"
-      }
-    },
-    {
-      "company": "Kohl's Corporation",
-      "ticker": "KSS",
-      "sector": "Consumer Discretionary – Department/Specialty Retail Stores",
-      "price": 23.54,
-      "priceDate": "2026-12-18",
-      "marketCap": "$2.6B",
-      "forwardPE": 12.45,
-      "peg": "n/a",
-      "revenueGrowth": "-4.3% YoY (FY)",
-      "score": 8,
-      "scoreMax": 9,
-      "alsoIn": [
-        "Piotroski"
-      ],
-      "keyFigures": [
-        {
-          "label": "F-Score",
-          "value": "8/9"
-        },
-        {
-          "label": "Price / book",
-          "value": "0.60"
-        },
-        {
-          "label": "ROA",
-          "value": "2.0%"
-        },
-        {
-          "label": "Fiscal year",
-          "value": "2026-01-31"
-        }
-      ],
-      "checklist": [
-        {
-          "key": "roa",
-          "label": "ROA positive",
-          "met": true,
-          "detail": "ROA 2.0%"
-        },
-        {
-          "key": "cfo",
-          "label": "Operating cash flow positive",
-          "met": true,
-          "detail": "Operating cash flow $1.2B"
-        },
-        {
-          "key": "droa",
-          "label": "ROA improving",
-          "met": true,
-          "detail": "ROA 2.0% vs 0.8% prior year"
-        },
-        {
-          "key": "accrual",
-          "label": "Cash flow > net income",
-          "met": true,
-          "detail": "Cash flow $1.2B vs net income $272M"
-        },
-        {
-          "key": "lev",
-          "label": "Long-term debt / assets falling",
-          "met": true,
-          "detail": "LT debt / assets 12.5% vs 14.1%"
-        },
-        {
-          "key": "cr",
-          "label": "Current ratio rising",
-          "met": true,
-          "detail": "Current ratio 1.50 vs 1.46"
-        },
-        {
-          "key": "shares",
-          "label": "No new shares issued",
-          "met": true,
-          "detail": "Shares 111M vs 112M"
-        },
-        {
-          "key": "gm",
-          "label": "Gross margin rising",
-          "met": true,
-          "detail": "Gross margin 40.6% vs 40.4%"
-        },
-        {
-          "key": "at",
-          "label": "Asset turnover rising",
-          "met": false,
-          "detail": "Asset turnover 1.16 vs 1.20"
-        }
-      ],
-      "risks": [
-        "Very low P/B (0.60): the market may expect lower book value (write-downs)"
-      ],
-      "analystRating": "Hold (13 analysts)",
-      "priceTarget": 23.88,
-      "sourceUrl": [
-        "https://stockanalysis.com/stocks/kss/financials/",
-        "https://stockanalysis.com/stocks/kss/statistics/"
-      ],
-      "grades": {
-        "growth": "D-",
-        "value": "C+",
-        "momentum": "A",
-        "profitability": "F"
-      },
-      "gradeInputs": {
-        "growth": "2/2",
-        "value": "2/3",
-        "momentum": "3/3",
-        "profitability": "4/4"
-      },
-      "metrics": {
-        "revenueGrowthPct": -4.3,
-        "forwardPE": 12.45,
-        "peg": null,
-        "epsGrowth3yPct": 8.93,
-        "evSales": 0.53,
-        "grossMarginPct": 40.328,
-        "operatingMarginPct": 3.13,
-        "netMarginPct": 3.331,
-        "fcfMarginPct": 5.783,
-        "chg3mPct": 42.24,
-        "chg6mPct": 36.46,
-        "chg1yPct": 3.84,
-        "relStrength1yPct": -3.69,
-        "priceAsOf": "2026-12-18"
+        "chg3mPct": -8.62,
+        "chg6mPct": -33.58,
+        "chg1yPct": -37.94,
+        "relStrength1yPct": -45.16,
+        "priceAsOf": "2026-12-24"
       }
     },
     {
       "company": "PagSeguro Digital Ltd. Class A",
       "ticker": "PAGS",
       "sector": "Technology – EDP Services",
-      "price": 7.34,
-      "priceDate": "2026-12-18",
-      "marketCap": "$2.0B",
-      "forwardPE": 4.36,
-      "peg": 0.41,
+      "price": 7.95,
+      "priceDate": "2026-12-24",
+      "marketCap": "$2.2B",
+      "forwardPE": 4.71,
+      "peg": 0.44,
       "revenueGrowth": "+7.7% YoY (FY)",
       "score": 8,
       "scoreMax": 9,
@@ -1001,7 +874,7 @@
         },
         {
           "label": "Price / book",
-          "value": "0.69"
+          "value": "0.75"
         },
         {
           "label": "ROA",
@@ -1069,11 +942,10 @@
         }
       ],
       "risks": [
-        "Financials reported in BRL",
-        "Very low P/B (0.69): the market may expect lower book value (write-downs)"
+        "Financials reported in BRL"
       ],
       "analystRating": "Hold (14 analysts)",
-      "priceTarget": 9.71,
+      "priceTarget": 9.85,
       "sourceUrl": [
         "https://stockanalysis.com/stocks/pags/financials/",
         "https://stockanalysis.com/stocks/pags/statistics/"
@@ -1081,7 +953,7 @@
       "grades": {
         "growth": "C",
         "value": "A",
-        "momentum": "F",
+        "momentum": "D",
         "profitability": "A-"
       },
       "gradeInputs": {
@@ -1092,29 +964,29 @@
       },
       "metrics": {
         "revenueGrowthPct": 7.7,
-        "forwardPE": 4.36,
-        "peg": 0.41,
+        "forwardPE": 4.71,
+        "peg": 0.44,
         "epsGrowth3yPct": 3.63,
-        "evSales": 0.49,
+        "evSales": 0.53,
         "grossMarginPct": 51.748,
         "operatingMarginPct": 37.562,
         "netMarginPct": 11.028,
         "fcfMarginPct": 26.015,
-        "chg3mPct": -20.73,
-        "chg6mPct": -16.78,
-        "chg1yPct": -22.98,
-        "relStrength1yPct": -30.51,
-        "priceAsOf": "2026-12-18"
+        "chg3mPct": -11.86,
+        "chg6mPct": -9.35,
+        "chg1yPct": -18.46,
+        "relStrength1yPct": -25.68,
+        "priceAsOf": "2026-12-24"
       }
     },
     {
       "company": "Fresenius Medical Care AG",
       "ticker": "FMS",
       "sector": "Health Care – Misc Health and Biotechnology Services",
-      "price": 20.83,
-      "priceDate": "2026-12-18",
-      "marketCap": "$10.8B",
-      "forwardPE": 10.91,
+      "price": 21.64,
+      "priceDate": "2026-12-24",
+      "marketCap": "$11.1B",
+      "forwardPE": 11.26,
       "peg": "n/a",
       "revenueGrowth": "+1.5% YoY (FY)",
       "score": 8,
@@ -1129,7 +1001,7 @@
         },
         {
           "label": "Price / book",
-          "value": "0.74"
+          "value": "0.76"
         },
         {
           "label": "ROA",
@@ -1200,15 +1072,15 @@
         "Financials reported in EUR"
       ],
       "analystRating": "Hold (7 analysts)",
-      "priceTarget": 20.95,
+      "priceTarget": 20.99,
       "sourceUrl": [
         "https://stockanalysis.com/stocks/fms/financials/",
         "https://stockanalysis.com/stocks/fms/statistics/"
       ],
       "grades": {
-        "growth": "D",
+        "growth": "D-",
         "value": "D+",
-        "momentum": "C",
+        "momentum": "C+",
         "profitability": "F"
       },
       "gradeInputs": {
@@ -1219,29 +1091,29 @@
       },
       "metrics": {
         "revenueGrowthPct": 1.5,
-        "forwardPE": 10.91,
+        "forwardPE": 11.26,
         "peg": null,
-        "epsGrowth3yPct": 0.84,
-        "evSales": 1.01,
+        "epsGrowth3yPct": 0.5,
+        "evSales": 1.02,
         "grossMarginPct": 26.455,
         "operatingMarginPct": 10.096,
         "netMarginPct": 4.224,
         "fcfMarginPct": 9.215,
-        "chg3mPct": -6.17,
-        "chg6mPct": -11.7,
-        "chg1yPct": -11.29,
-        "relStrength1yPct": -18.82,
-        "priceAsOf": "2026-12-18"
+        "chg3mPct": -3.18,
+        "chg6mPct": -9.27,
+        "chg1yPct": -10.02,
+        "relStrength1yPct": -17.24,
+        "priceAsOf": "2026-12-24"
       }
     },
     {
       "company": "Aptiv PLC",
       "ticker": "APTV",
       "sector": "Consumer Discretionary – Auto Parts:O.E.M.",
-      "price": 36.25,
-      "priceDate": "2026-12-18",
-      "marketCap": "$7.3B",
-      "forwardPE": 6.22,
+      "price": 37.58,
+      "priceDate": "2026-12-24",
+      "marketCap": "$7.6B",
+      "forwardPE": 6.45,
       "peg": "n/a",
       "revenueGrowth": "+3.5% YoY (FY)",
       "score": 8,
@@ -1256,7 +1128,7 @@
         },
         {
           "label": "Price / book",
-          "value": "0.84"
+          "value": "0.87"
         },
         {
           "label": "ROA",
@@ -1324,7 +1196,7 @@
         }
       ],
       "risks": [
-        "Stock down 53% in a year"
+        "Stock down 51% in a year"
       ],
       "analystRating": "Buy (20 analysts)",
       "priceTarget": 55.58,
@@ -1346,30 +1218,30 @@
       },
       "metrics": {
         "revenueGrowthPct": 3.5,
-        "forwardPE": 6.22,
+        "forwardPE": 6.45,
         "peg": null,
         "epsGrowth3yPct": -3.8,
-        "evSales": 0.6,
+        "evSales": 0.61,
         "grossMarginPct": 19.043,
         "operatingMarginPct": 10.787,
         "netMarginPct": 3.735,
         "fcfMarginPct": 1.909,
-        "chg3mPct": -16.84,
-        "chg6mPct": -43.07,
-        "chg1yPct": -46.07,
-        "relStrength1yPct": -53.6,
-        "priceAsOf": "2026-12-18"
+        "chg3mPct": -13.77,
+        "chg6mPct": -37.8,
+        "chg1yPct": -43.5,
+        "relStrength1yPct": -50.72,
+        "priceAsOf": "2026-12-24"
       }
     },
     {
       "company": "Expand Energy Corporation",
       "ticker": "EXE",
       "sector": "Energy – Oil & Gas Production",
-      "price": 83.0,
-      "priceDate": "2026-12-18",
-      "marketCap": "$19.2B",
-      "forwardPE": 12.44,
-      "peg": 0.96,
+      "price": 86.14,
+      "priceDate": "2026-12-24",
+      "marketCap": "$19.9B",
+      "forwardPE": 12.91,
+      "peg": 0.99,
       "revenueGrowth": "+173.3% YoY (FY)",
       "score": 8,
       "scoreMax": 9,
@@ -1383,7 +1255,7 @@
         },
         {
           "label": "Price / book",
-          "value": "0.98"
+          "value": "1.02"
         },
         {
           "label": "ROA",
@@ -1473,31 +1345,31 @@
       },
       "metrics": {
         "revenueGrowthPct": 173.3,
-        "forwardPE": 12.44,
-        "peg": 0.96,
+        "forwardPE": 12.91,
+        "peg": 0.99,
         "epsGrowth3yPct": 16.5,
-        "evSales": 1.83,
+        "evSales": 1.89,
         "grossMarginPct": 45.861,
         "operatingMarginPct": 28.934,
         "netMarginPct": 21.259,
         "fcfMarginPct": 18.973,
-        "chg3mPct": -5.13,
-        "chg6mPct": -4.58,
-        "chg1yPct": -22.96,
-        "relStrength1yPct": -30.49,
-        "priceAsOf": "2026-12-18"
+        "chg3mPct": -2.8,
+        "chg6mPct": -2.78,
+        "chg1yPct": -21.1,
+        "relStrength1yPct": -28.32,
+        "priceAsOf": "2026-12-24"
       }
     },
     {
-      "company": "ORIX Corporation",
-      "ticker": "IX",
-      "sector": "Finance – Diversified Financial Services",
-      "price": 32.64,
-      "priceDate": "2026-12-18",
-      "marketCap": "$34.9B",
-      "forwardPE": 8.9,
+      "company": "Octave Intelligence plc",
+      "ticker": "OCTV",
+      "sector": "Technology – Computer Software: Prepackaged Software",
+      "price": 20.68,
+      "priceDate": "2026-12-24",
+      "marketCap": "$5.6B",
+      "forwardPE": 14.85,
       "peg": "n/a",
-      "revenueGrowth": "+15.9% YoY (FY)",
+      "revenueGrowth": "+1.3% YoY (FY)",
       "score": 8,
       "scoreMax": 9,
       "alsoIn": [],
@@ -1509,6 +1381,133 @@
         {
           "label": "Price / book",
           "value": "1.08"
+        },
+        {
+          "label": "ROA",
+          "value": "2.9%"
+        },
+        {
+          "label": "Fiscal year",
+          "value": "2025-12-31"
+        }
+      ],
+      "checklist": [
+        {
+          "key": "roa",
+          "label": "ROA positive",
+          "met": true,
+          "detail": "ROA 2.9%"
+        },
+        {
+          "key": "cfo",
+          "label": "Operating cash flow positive",
+          "met": true,
+          "detail": "Operating cash flow $452M"
+        },
+        {
+          "key": "droa",
+          "label": "ROA improving",
+          "met": false,
+          "detail": "ROA 2.9% vs 3.6% prior year"
+        },
+        {
+          "key": "accrual",
+          "label": "Cash flow > net income",
+          "met": true,
+          "detail": "Cash flow $452M vs net income $248M"
+        },
+        {
+          "key": "lev",
+          "label": "Long-term debt / assets falling",
+          "met": true,
+          "detail": "LT debt / assets 0.0% vs 0.0%"
+        },
+        {
+          "key": "cr",
+          "label": "Current ratio rising",
+          "met": true,
+          "detail": "Current ratio 1.07 vs 1.01"
+        },
+        {
+          "key": "shares",
+          "label": "No new shares issued",
+          "met": true,
+          "detail": "Shares 268M vs 268M"
+        },
+        {
+          "key": "gm",
+          "label": "Gross margin rising",
+          "met": true,
+          "detail": "Gross margin 75.1% vs 73.1%"
+        },
+        {
+          "key": "at",
+          "label": "Asset turnover rising",
+          "met": true,
+          "detail": "Asset turnover 0.19 vs 0.19"
+        }
+      ],
+      "risks": [
+        "No data-driven red flags; check why the market prices it below peers"
+      ],
+      "analystRating": "Buy (7 analysts)",
+      "priceTarget": 23.93,
+      "sourceUrl": [
+        "https://stockanalysis.com/stocks/octv/financials/",
+        "https://stockanalysis.com/stocks/octv/statistics/"
+      ],
+      "grades": {
+        "growth": "F",
+        "value": "F",
+        "momentum": "A+",
+        "profitability": "C+"
+      },
+      "gradeInputs": {
+        "growth": "1/2",
+        "value": "2/3",
+        "momentum": "2/3",
+        "profitability": "4/4"
+      },
+      "metrics": {
+        "revenueGrowthPct": 1.3,
+        "forwardPE": 14.85,
+        "peg": null,
+        "epsGrowth3yPct": null,
+        "evSales": 3.54,
+        "grossMarginPct": 76.509,
+        "operatingMarginPct": 17.971,
+        "netMarginPct": -107.054,
+        "fcfMarginPct": 26.729,
+        "chg3mPct": 8.56,
+        "chg6mPct": 29.09,
+        "chg1yPct": null,
+        "relStrength1yPct": null,
+        "priceAsOf": "2026-12-24"
+      }
+    },
+    {
+      "company": "ORIX Corporation",
+      "ticker": "IX",
+      "sector": "Finance – Diversified Financial Services",
+      "price": 33.34,
+      "priceDate": "2026-12-24",
+      "marketCap": "$35.6B",
+      "forwardPE": 9.08,
+      "peg": "n/a",
+      "revenueGrowth": "+15.9% YoY (FY)",
+      "score": 8,
+      "scoreMax": 9,
+      "alsoIn": [
+        "Piotroski"
+      ],
+      "keyFigures": [
+        {
+          "label": "F-Score",
+          "value": "8/9"
+        },
+        {
+          "label": "Price / book",
+          "value": "1.10"
         },
         {
           "label": "ROA",
@@ -1588,7 +1587,7 @@
       "grades": {
         "growth": "B",
         "value": "D-",
-        "momentum": "D",
+        "momentum": "C",
         "profitability": "C"
       },
       "gradeInputs": {
@@ -1599,160 +1598,32 @@
       },
       "metrics": {
         "revenueGrowthPct": 15.9,
-        "forwardPE": 8.9,
+        "forwardPE": 9.08,
         "peg": null,
         "epsGrowth3yPct": null,
-        "evSales": 3.0,
+        "evSales": 3.03,
         "grossMarginPct": 44.23,
         "operatingMarginPct": 20.532,
         "netMarginPct": 29.691,
         "fcfMarginPct": -1.82,
-        "chg3mPct": -16.95,
-        "chg6mPct": -18.7,
+        "chg3mPct": -13.0,
+        "chg6mPct": -13.06,
         "chg1yPct": 12.86,
-        "relStrength1yPct": 5.33,
-        "priceAsOf": "2026-12-18"
+        "relStrength1yPct": 5.64,
+        "priceAsOf": "2026-12-24"
       }
     }
   ],
   "bench": [
     {
-      "company": "Octave Intelligence plc",
-      "ticker": "OCTV",
-      "sector": "Technology – Computer Software: Prepackaged Software",
-      "price": 21.0,
-      "priceDate": "2026-12-18",
-      "marketCap": "$5.6B",
-      "forwardPE": 15.08,
-      "peg": "n/a",
-      "revenueGrowth": "+1.3% YoY (FY)",
-      "score": 8,
-      "scoreMax": 9,
-      "alsoIn": [
-        "Piotroski"
-      ],
-      "keyFigures": [
-        {
-          "label": "F-Score",
-          "value": "8/9"
-        },
-        {
-          "label": "Price / book",
-          "value": "1.09"
-        },
-        {
-          "label": "ROA",
-          "value": "2.9%"
-        },
-        {
-          "label": "Fiscal year",
-          "value": "2025-12-31"
-        }
-      ],
-      "checklist": [
-        {
-          "key": "roa",
-          "label": "ROA positive",
-          "met": true,
-          "detail": "ROA 2.9%"
-        },
-        {
-          "key": "cfo",
-          "label": "Operating cash flow positive",
-          "met": true,
-          "detail": "Operating cash flow $452M"
-        },
-        {
-          "key": "droa",
-          "label": "ROA improving",
-          "met": false,
-          "detail": "ROA 2.9% vs 3.6% prior year"
-        },
-        {
-          "key": "accrual",
-          "label": "Cash flow > net income",
-          "met": true,
-          "detail": "Cash flow $452M vs net income $248M"
-        },
-        {
-          "key": "lev",
-          "label": "Long-term debt / assets falling",
-          "met": true,
-          "detail": "LT debt / assets 0.0% vs 0.0%"
-        },
-        {
-          "key": "cr",
-          "label": "Current ratio rising",
-          "met": true,
-          "detail": "Current ratio 1.07 vs 1.01"
-        },
-        {
-          "key": "shares",
-          "label": "No new shares issued",
-          "met": true,
-          "detail": "Shares 268M vs 268M"
-        },
-        {
-          "key": "gm",
-          "label": "Gross margin rising",
-          "met": true,
-          "detail": "Gross margin 75.1% vs 73.1%"
-        },
-        {
-          "key": "at",
-          "label": "Asset turnover rising",
-          "met": true,
-          "detail": "Asset turnover 0.19 vs 0.19"
-        }
-      ],
-      "risks": [
-        "No data-driven red flags; check why the market prices it below peers"
-      ],
-      "analystRating": "Buy (7 analysts)",
-      "priceTarget": 23.93,
-      "sourceUrl": [
-        "https://stockanalysis.com/stocks/octv/financials/",
-        "https://stockanalysis.com/stocks/octv/statistics/"
-      ],
-      "rank": 1,
-      "grades": {
-        "growth": "F",
-        "value": "F",
-        "momentum": "A-",
-        "profitability": "C+"
-      },
-      "gradeInputs": {
-        "growth": "1/2",
-        "value": "2/3",
-        "momentum": "2/3",
-        "profitability": "4/4"
-      },
-      "metrics": {
-        "revenueGrowthPct": 1.3,
-        "forwardPE": 15.08,
-        "peg": null,
-        "epsGrowth3yPct": null,
-        "evSales": 3.59,
-        "grossMarginPct": 76.509,
-        "operatingMarginPct": 17.971,
-        "netMarginPct": -107.054,
-        "fcfMarginPct": 26.729,
-        "chg3mPct": 11.58,
-        "chg6mPct": 26.51,
-        "chg1yPct": null,
-        "relStrength1yPct": null,
-        "priceAsOf": "2026-12-18"
-      }
-    },
-    {
       "company": "H. B. Fuller Company",
       "ticker": "FUL",
       "sector": "Industrials – Home Furnishings",
-      "price": 45.57,
-      "priceDate": "2026-12-18",
+      "price": 46.15,
+      "priceDate": "2026-12-24",
       "marketCap": "$2.5B",
-      "forwardPE": 8.71,
-      "peg": 0.52,
+      "forwardPE": 8.99,
+      "peg": 0.54,
       "revenueGrowth": "-2.7% YoY (FY)",
       "score": 8,
       "scoreMax": 9,
@@ -1764,7 +1635,7 @@
         },
         {
           "label": "Price / book",
-          "value": "1.13"
+          "value": "1.15"
         },
         {
           "label": "ROA",
@@ -1840,9 +1711,9 @@
         "https://stockanalysis.com/stocks/ful/financials/",
         "https://stockanalysis.com/stocks/ful/statistics/"
       ],
-      "rank": 2,
+      "rank": 1,
       "grades": {
-        "growth": "D+",
+        "growth": "C-",
         "value": "B+",
         "momentum": "D-",
         "profitability": "D-"
@@ -1855,155 +1726,29 @@
       },
       "metrics": {
         "revenueGrowthPct": -2.7,
-        "forwardPE": 8.71,
-        "peg": 0.52,
+        "forwardPE": 8.99,
+        "peg": 0.54,
         "epsGrowth3yPct": 10.88,
-        "evSales": 1.28,
+        "evSales": 1.29,
         "grossMarginPct": 32.7,
         "operatingMarginPct": 11.999,
         "netMarginPct": 5.564,
         "fcfMarginPct": 2.815,
-        "chg3mPct": -7.77,
-        "chg6mPct": -29.74,
-        "chg1yPct": -25.02,
-        "relStrength1yPct": -32.55,
-        "priceAsOf": "2026-12-18"
-      }
-    },
-    {
-      "company": "Open Text Corporation",
-      "ticker": "OTEX",
-      "sector": "Technology – EDP Services",
-      "price": 21.27,
-      "priceDate": "2026-12-18",
-      "marketCap": "$5.0B",
-      "forwardPE": 5.47,
-      "peg": "n/a",
-      "revenueGrowth": "+1.5% YoY (FY)",
-      "score": 8,
-      "scoreMax": 9,
-      "alsoIn": [],
-      "keyFigures": [
-        {
-          "label": "F-Score",
-          "value": "8/9"
-        },
-        {
-          "label": "Price / book",
-          "value": "1.23"
-        },
-        {
-          "label": "ROA",
-          "value": "4.9%"
-        },
-        {
-          "label": "Fiscal year",
-          "value": "2026-06-30"
-        }
-      ],
-      "checklist": [
-        {
-          "key": "roa",
-          "label": "ROA positive",
-          "met": true,
-          "detail": "ROA 4.9%"
-        },
-        {
-          "key": "cfo",
-          "label": "Operating cash flow positive",
-          "met": true,
-          "detail": "Operating cash flow $1.0B"
-        },
-        {
-          "key": "droa",
-          "label": "ROA improving",
-          "met": true,
-          "detail": "ROA 4.9% vs 3.2% prior year"
-        },
-        {
-          "key": "accrual",
-          "label": "Cash flow > net income",
-          "met": true,
-          "detail": "Cash flow $1.0B vs net income $643M"
-        },
-        {
-          "key": "lev",
-          "label": "Long-term debt / assets falling",
-          "met": false,
-          "detail": "LT debt / assets 44.3% vs 43.8%"
-        },
-        {
-          "key": "cr",
-          "label": "Current ratio rising",
-          "met": true,
-          "detail": "Current ratio 0.85 vs 0.81"
-        },
-        {
-          "key": "shares",
-          "label": "No new shares issued",
-          "met": true,
-          "detail": "Shares 237M vs 237M"
-        },
-        {
-          "key": "gm",
-          "label": "Gross margin rising",
-          "met": true,
-          "detail": "Gross margin 77.1% vs 75.9%"
-        },
-        {
-          "key": "at",
-          "label": "Asset turnover rising",
-          "met": true,
-          "detail": "Asset turnover 0.40 vs 0.38"
-        }
-      ],
-      "risks": [
-        "Stock down 36% in a year"
-      ],
-      "analystRating": "Hold (11 analysts)",
-      "priceTarget": 28.05,
-      "sourceUrl": [
-        "https://stockanalysis.com/stocks/otex/financials/",
-        "https://stockanalysis.com/stocks/otex/statistics/"
-      ],
-      "rank": 3,
-      "grades": {
-        "growth": "F",
-        "value": "B-",
-        "momentum": "C-",
-        "profitability": "A-"
-      },
-      "gradeInputs": {
-        "growth": "2/2",
-        "value": "2/3",
-        "momentum": "3/3",
-        "profitability": "4/4"
-      },
-      "metrics": {
-        "revenueGrowthPct": 1.5,
-        "forwardPE": 5.47,
-        "peg": null,
-        "epsGrowth3yPct": -1.12,
-        "evSales": 1.93,
-        "grossMarginPct": 77.185,
-        "operatingMarginPct": 23.023,
-        "netMarginPct": 12.544,
-        "fcfMarginPct": 16.262,
-        "chg3mPct": -5.8,
-        "chg6mPct": 2.8,
-        "chg1yPct": -36.43,
-        "relStrength1yPct": -43.96,
-        "priceAsOf": "2026-12-18"
+        "chg3mPct": -7.7,
+        "chg6mPct": -28.56,
+        "chg1yPct": -23.69,
+        "relStrength1yPct": -30.91,
+        "priceAsOf": "2026-12-24"
       }
     },
     {
       "company": "Teck Resources Ltd",
       "ticker": "TECK",
       "sector": "Industrials – Mining & Quarrying of Nonmetallic Minerals (No Fuels)",
-      "price": 52.74,
-      "priceDate": "2026-12-18",
-      "marketCap": "$25.9B",
-      "forwardPE": 12.52,
+      "price": 48.56,
+      "priceDate": "2026-12-24",
+      "marketCap": "$23.9B",
+      "forwardPE": 11.46,
       "peg": "n/a",
       "revenueGrowth": "+18.7% YoY (FY)",
       "score": 8,
@@ -2016,7 +1761,7 @@
         },
         {
           "label": "Price / book",
-          "value": "1.26"
+          "value": "1.16"
         },
         {
           "label": "ROA",
@@ -2092,11 +1837,11 @@
         "https://stockanalysis.com/stocks/teck/financials/",
         "https://stockanalysis.com/stocks/teck/statistics/"
       ],
-      "rank": 4,
+      "rank": 2,
       "grades": {
         "growth": "B+",
         "value": "F",
-        "momentum": "D+",
+        "momentum": "F",
         "profitability": "B"
       },
       "gradeInputs": {
@@ -2107,29 +1852,155 @@
       },
       "metrics": {
         "revenueGrowthPct": 18.7,
-        "forwardPE": 12.52,
+        "forwardPE": 11.46,
         "peg": null,
         "epsGrowth3yPct": 11.95,
-        "evSales": 2.7,
+        "evSales": 2.51,
         "grossMarginPct": 40.091,
         "operatingMarginPct": 37.069,
         "netMarginPct": 25.187,
         "fcfMarginPct": 16.736,
-        "chg3mPct": -19.51,
-        "chg6mPct": -18.05,
-        "chg1yPct": 16.58,
-        "relStrength1yPct": 9.05,
-        "priceAsOf": "2026-12-18"
+        "chg3mPct": -26.99,
+        "chg6mPct": -15.84,
+        "chg1yPct": 4.32,
+        "relStrength1yPct": -2.9,
+        "priceAsOf": "2026-12-24"
+      }
+    },
+    {
+      "company": "Open Text Corporation",
+      "ticker": "OTEX",
+      "sector": "Technology – EDP Services",
+      "price": 21.47,
+      "priceDate": "2026-12-24",
+      "marketCap": "$5.1B",
+      "forwardPE": 5.52,
+      "peg": "n/a",
+      "revenueGrowth": "+1.5% YoY (FY)",
+      "score": 8,
+      "scoreMax": 9,
+      "alsoIn": [],
+      "keyFigures": [
+        {
+          "label": "F-Score",
+          "value": "8/9"
+        },
+        {
+          "label": "Price / book",
+          "value": "1.24"
+        },
+        {
+          "label": "ROA",
+          "value": "4.9%"
+        },
+        {
+          "label": "Fiscal year",
+          "value": "2026-06-30"
+        }
+      ],
+      "checklist": [
+        {
+          "key": "roa",
+          "label": "ROA positive",
+          "met": true,
+          "detail": "ROA 4.9%"
+        },
+        {
+          "key": "cfo",
+          "label": "Operating cash flow positive",
+          "met": true,
+          "detail": "Operating cash flow $1.0B"
+        },
+        {
+          "key": "droa",
+          "label": "ROA improving",
+          "met": true,
+          "detail": "ROA 4.9% vs 3.2% prior year"
+        },
+        {
+          "key": "accrual",
+          "label": "Cash flow > net income",
+          "met": true,
+          "detail": "Cash flow $1.0B vs net income $643M"
+        },
+        {
+          "key": "lev",
+          "label": "Long-term debt / assets falling",
+          "met": false,
+          "detail": "LT debt / assets 44.3% vs 43.8%"
+        },
+        {
+          "key": "cr",
+          "label": "Current ratio rising",
+          "met": true,
+          "detail": "Current ratio 0.85 vs 0.81"
+        },
+        {
+          "key": "shares",
+          "label": "No new shares issued",
+          "met": true,
+          "detail": "Shares 237M vs 237M"
+        },
+        {
+          "key": "gm",
+          "label": "Gross margin rising",
+          "met": true,
+          "detail": "Gross margin 77.1% vs 75.9%"
+        },
+        {
+          "key": "at",
+          "label": "Asset turnover rising",
+          "met": true,
+          "detail": "Asset turnover 0.40 vs 0.38"
+        }
+      ],
+      "risks": [
+        "Stock down 36% in a year"
+      ],
+      "analystRating": "Hold (11 analysts)",
+      "priceTarget": 27.55,
+      "sourceUrl": [
+        "https://stockanalysis.com/stocks/otex/financials/",
+        "https://stockanalysis.com/stocks/otex/statistics/"
+      ],
+      "rank": 3,
+      "grades": {
+        "growth": "F",
+        "value": "C+",
+        "momentum": "C",
+        "profitability": "A"
+      },
+      "gradeInputs": {
+        "growth": "2/2",
+        "value": "2/3",
+        "momentum": "3/3",
+        "profitability": "4/4"
+      },
+      "metrics": {
+        "revenueGrowthPct": 1.5,
+        "forwardPE": 5.52,
+        "peg": null,
+        "epsGrowth3yPct": -1.12,
+        "evSales": 1.94,
+        "grossMarginPct": 77.185,
+        "operatingMarginPct": 23.023,
+        "netMarginPct": 12.544,
+        "fcfMarginPct": 16.262,
+        "chg3mPct": -5.25,
+        "chg6mPct": 1.27,
+        "chg1yPct": -35.6,
+        "relStrength1yPct": -42.82,
+        "priceAsOf": "2026-12-24"
       }
     },
     {
       "company": "HF Sinclair Corporation",
       "ticker": "DINO",
       "sector": "Energy – Natural Gas Distribution",
-      "price": 86.88,
-      "priceDate": "2026-12-18",
-      "marketCap": "$14.9B",
-      "forwardPE": 4.74,
+      "price": 88.26,
+      "priceDate": "2026-12-24",
+      "marketCap": "$15.1B",
+      "forwardPE": 4.81,
       "peg": "n/a",
       "revenueGrowth": "-6.0% YoY (FY)",
       "score": 8,
@@ -2142,7 +2013,7 @@
         },
         {
           "label": "Price / book",
-          "value": "1.28"
+          "value": "1.30"
         },
         {
           "label": "ROA",
@@ -2218,12 +2089,12 @@
         "https://stockanalysis.com/stocks/dino/financials/",
         "https://stockanalysis.com/stocks/dino/statistics/"
       ],
-      "rank": 5,
+      "rank": 4,
       "grades": {
-        "growth": "C-",
+        "growth": "C",
         "value": "A-",
-        "momentum": "B+",
-        "profitability": "D"
+        "momentum": "A-",
+        "profitability": "D+"
       },
       "gradeInputs": {
         "growth": "2/2",
@@ -2233,155 +2104,29 @@
       },
       "metrics": {
         "revenueGrowthPct": -6.0,
-        "forwardPE": 4.74,
+        "forwardPE": 4.81,
         "peg": null,
         "epsGrowth3yPct": 19.0,
-        "evSales": 0.43,
+        "evSales": 0.44,
         "grossMarginPct": 18.014,
         "operatingMarginPct": 13.9,
         "netMarginPct": 10.125,
         "fcfMarginPct": 9.39,
-        "chg3mPct": -25.04,
-        "chg6mPct": 34.7,
-        "chg1yPct": 85.44,
-        "relStrength1yPct": 77.91,
-        "priceAsOf": "2026-12-18"
-      }
-    },
-    {
-      "company": "Gulfport Energy Corporation",
-      "ticker": "GPOR",
-      "sector": "Energy – Oil & Gas Production",
-      "price": 141.49,
-      "priceDate": "2026-12-18",
-      "marketCap": "$2.5B",
-      "forwardPE": 6.13,
-      "peg": "n/a",
-      "revenueGrowth": "+43.2% YoY (FY)",
-      "score": 8,
-      "scoreMax": 9,
-      "alsoIn": [],
-      "keyFigures": [
-        {
-          "label": "F-Score",
-          "value": "8/9"
-        },
-        {
-          "label": "Price / book",
-          "value": "1.31"
-        },
-        {
-          "label": "ROA",
-          "value": "13.1%"
-        },
-        {
-          "label": "Fiscal year",
-          "value": "2025-12-31"
-        }
-      ],
-      "checklist": [
-        {
-          "key": "roa",
-          "label": "ROA positive",
-          "met": true,
-          "detail": "ROA 13.1%"
-        },
-        {
-          "key": "cfo",
-          "label": "Operating cash flow positive",
-          "met": true,
-          "detail": "Operating cash flow $812M"
-        },
-        {
-          "key": "droa",
-          "label": "ROA improving",
-          "met": true,
-          "detail": "ROA 13.1% vs -9.3% prior year"
-        },
-        {
-          "key": "accrual",
-          "label": "Cash flow > net income",
-          "met": true,
-          "detail": "Cash flow $812M vs net income $396M"
-        },
-        {
-          "key": "lev",
-          "label": "Long-term debt / assets falling",
-          "met": false,
-          "detail": "LT debt / assets 31.4% vs 26.0%"
-        },
-        {
-          "key": "cr",
-          "label": "Current ratio rising",
-          "met": true,
-          "detail": "Current ratio 0.79 vs 0.68"
-        },
-        {
-          "key": "shares",
-          "label": "No new shares issued",
-          "met": true,
-          "detail": "Shares 17M vs 19M"
-        },
-        {
-          "key": "gm",
-          "label": "Gross margin rising",
-          "met": true,
-          "detail": "Gross margin 67.6% vs 55.8%"
-        },
-        {
-          "key": "at",
-          "label": "Asset turnover rising",
-          "met": true,
-          "detail": "Asset turnover 0.43 vs 0.32"
-        }
-      ],
-      "risks": [
-        "No data-driven red flags; check why the market prices it below peers"
-      ],
-      "analystRating": "Buy (16 analysts)",
-      "priceTarget": 198.29,
-      "sourceUrl": [
-        "https://stockanalysis.com/stocks/gpor/financials/",
-        "https://stockanalysis.com/stocks/gpor/statistics/"
-      ],
-      "rank": 6,
-      "grades": {
-        "growth": "B-",
-        "value": "D+",
-        "momentum": "D",
-        "profitability": "A"
-      },
-      "gradeInputs": {
-        "growth": "2/2",
-        "value": "2/3",
-        "momentum": "3/3",
-        "profitability": "4/4"
-      },
-      "metrics": {
-        "revenueGrowthPct": 43.2,
-        "forwardPE": 6.13,
-        "peg": null,
-        "epsGrowth3yPct": 9.03,
-        "evSales": 2.58,
-        "grossMarginPct": 68.23,
-        "operatingMarginPct": 49.088,
-        "netMarginPct": 35.083,
-        "fcfMarginPct": 5.11,
-        "chg3mPct": -11.4,
-        "chg6mPct": -11.96,
-        "chg1yPct": -29.01,
-        "relStrength1yPct": -36.54,
-        "priceAsOf": "2026-12-18"
+        "chg3mPct": -16.57,
+        "chg6mPct": 34.22,
+        "chg1yPct": 90.42,
+        "relStrength1yPct": 83.2,
+        "priceAsOf": "2026-12-24"
       }
     },
     {
       "company": "TAL Education Group",
       "ticker": "TAL",
       "sector": "Real Estate – Other Consumer Services",
-      "price": 9.96,
-      "priceDate": "2026-12-18",
+      "price": 9.94,
+      "priceDate": "2026-12-24",
       "marketCap": "$5.5B",
-      "forwardPE": 9.76,
+      "forwardPE": 9.74,
       "peg": 0.78,
       "revenueGrowth": "+33.7% YoY (FY)",
       "score": 8,
@@ -2394,7 +2139,7 @@
         },
         {
           "label": "Price / book",
-          "value": "1.32"
+          "value": "1.31"
         },
         {
           "label": "ROA",
@@ -2470,11 +2215,11 @@
         "https://stockanalysis.com/stocks/tal/financials/",
         "https://stockanalysis.com/stocks/tal/statistics/"
       ],
-      "rank": 7,
+      "rank": 5,
       "grades": {
         "growth": "A-",
-        "value": "C-",
-        "momentum": "C+",
+        "value": "C",
+        "momentum": "D+",
         "profitability": "B-"
       },
       "gradeInputs": {
@@ -2485,7 +2230,7 @@
       },
       "metrics": {
         "revenueGrowthPct": 33.7,
-        "forwardPE": 9.76,
+        "forwardPE": 9.74,
         "peg": 0.78,
         "epsGrowth3yPct": 13.58,
         "evSales": 0.96,
@@ -2493,21 +2238,21 @@
         "operatingMarginPct": 16.198,
         "netMarginPct": 22.13,
         "fcfMarginPct": 15.569,
-        "chg3mPct": -15.66,
-        "chg6mPct": 8.38,
-        "chg1yPct": -9.62,
-        "relStrength1yPct": -17.15,
-        "priceAsOf": "2026-12-18"
+        "chg3mPct": -18.66,
+        "chg6mPct": 8.52,
+        "chg1yPct": -9.31,
+        "relStrength1yPct": -16.53,
+        "priceAsOf": "2026-12-24"
       }
     },
     {
       "company": "Par Pacific Holdings Inc.",
       "ticker": "PARR",
       "sector": "Energy – Oil & Gas Production",
-      "price": 64.53,
-      "priceDate": "2026-12-18",
+      "price": 64.68,
+      "priceDate": "2026-12-24",
       "marketCap": "$3.2B",
-      "forwardPE": 3.59,
+      "forwardPE": 3.6,
       "peg": "n/a",
       "revenueGrowth": "-6.4% YoY (FY)",
       "score": 8,
@@ -2520,7 +2265,7 @@
         },
         {
           "label": "Price / book",
-          "value": "1.36"
+          "value": "1.37"
         },
         {
           "label": "ROA",
@@ -2596,12 +2341,12 @@
         "https://stockanalysis.com/stocks/parr/financials/",
         "https://stockanalysis.com/stocks/parr/statistics/"
       ],
-      "rank": 8,
+      "rank": 6,
       "grades": {
         "growth": "F",
         "value": "A+",
-        "momentum": "B",
-        "profitability": "D+"
+        "momentum": "B+",
+        "profitability": "C-"
       },
       "gradeInputs": {
         "growth": "2/2",
@@ -2611,26 +2356,152 @@
       },
       "metrics": {
         "revenueGrowthPct": -6.4,
-        "forwardPE": 3.59,
+        "forwardPE": 3.6,
         "peg": null,
-        "epsGrowth3yPct": -2.17,
+        "epsGrowth3yPct": 4.09,
         "evSales": 0.35,
         "grossMarginPct": 22.19,
         "operatingMarginPct": 13.08,
         "netMarginPct": 9.811,
         "fcfMarginPct": 10.631,
-        "chg3mPct": -23.52,
-        "chg6mPct": 26.8,
-        "chg1yPct": 70.4,
-        "relStrength1yPct": 62.87,
-        "priceAsOf": "2026-12-18"
+        "chg3mPct": -15.75,
+        "chg6mPct": 26.18,
+        "chg1yPct": 82.15,
+        "relStrength1yPct": 74.93,
+        "priceAsOf": "2026-12-24"
+      }
+    },
+    {
+      "company": "Gulfport Energy Corporation",
+      "ticker": "GPOR",
+      "sector": "Energy – Oil & Gas Production",
+      "price": 151.33,
+      "priceDate": "2026-12-24",
+      "marketCap": "$2.6B",
+      "forwardPE": 6.56,
+      "peg": "n/a",
+      "revenueGrowth": "+43.2% YoY (FY)",
+      "score": 8,
+      "scoreMax": 9,
+      "alsoIn": [],
+      "keyFigures": [
+        {
+          "label": "F-Score",
+          "value": "8/9"
+        },
+        {
+          "label": "Price / book",
+          "value": "1.40"
+        },
+        {
+          "label": "ROA",
+          "value": "13.1%"
+        },
+        {
+          "label": "Fiscal year",
+          "value": "2025-12-31"
+        }
+      ],
+      "checklist": [
+        {
+          "key": "roa",
+          "label": "ROA positive",
+          "met": true,
+          "detail": "ROA 13.1%"
+        },
+        {
+          "key": "cfo",
+          "label": "Operating cash flow positive",
+          "met": true,
+          "detail": "Operating cash flow $812M"
+        },
+        {
+          "key": "droa",
+          "label": "ROA improving",
+          "met": true,
+          "detail": "ROA 13.1% vs -9.3% prior year"
+        },
+        {
+          "key": "accrual",
+          "label": "Cash flow > net income",
+          "met": true,
+          "detail": "Cash flow $812M vs net income $396M"
+        },
+        {
+          "key": "lev",
+          "label": "Long-term debt / assets falling",
+          "met": false,
+          "detail": "LT debt / assets 31.4% vs 26.0%"
+        },
+        {
+          "key": "cr",
+          "label": "Current ratio rising",
+          "met": true,
+          "detail": "Current ratio 0.79 vs 0.68"
+        },
+        {
+          "key": "shares",
+          "label": "No new shares issued",
+          "met": true,
+          "detail": "Shares 17M vs 19M"
+        },
+        {
+          "key": "gm",
+          "label": "Gross margin rising",
+          "met": true,
+          "detail": "Gross margin 67.6% vs 55.8%"
+        },
+        {
+          "key": "at",
+          "label": "Asset turnover rising",
+          "met": true,
+          "detail": "Asset turnover 0.43 vs 0.32"
+        }
+      ],
+      "risks": [
+        "No data-driven red flags; check why the market prices it below peers"
+      ],
+      "analystRating": "Buy (16 analysts)",
+      "priceTarget": 198.29,
+      "sourceUrl": [
+        "https://stockanalysis.com/stocks/gpor/financials/",
+        "https://stockanalysis.com/stocks/gpor/statistics/"
+      ],
+      "rank": 7,
+      "grades": {
+        "growth": "B-",
+        "value": "D",
+        "momentum": "C-",
+        "profitability": "A"
+      },
+      "gradeInputs": {
+        "growth": "2/2",
+        "value": "2/3",
+        "momentum": "3/3",
+        "profitability": "4/4"
+      },
+      "metrics": {
+        "revenueGrowthPct": 43.2,
+        "forwardPE": 6.56,
+        "peg": null,
+        "epsGrowth3yPct": 9.03,
+        "evSales": 2.71,
+        "grossMarginPct": 68.23,
+        "operatingMarginPct": 49.088,
+        "netMarginPct": 35.083,
+        "fcfMarginPct": 5.11,
+        "chg3mPct": -6.53,
+        "chg6mPct": -5.98,
+        "chg1yPct": -26.97,
+        "relStrength1yPct": -34.19,
+        "priceAsOf": "2026-12-24"
       }
     }
   ],
   "grading": {
-    "asOf": "2026-12-19",
-    "spy1yPct": 7.53,
-    "pool": "20 stocks (this list's picks + bench)",
+    "asOf": "2026-12-26",
+    "spy1yPct": 7.22,
+    "pool": "19 stocks (this list's picks + bench)",
     "scale": "Percentile rank within the pool: A+ top 3%, A 90-97, A- 83-90, B+ 77-83, B 70-77, B- 63-70, C+ 57-63, C 50-57, C- 43-50, D+ 37-43, D 30-37, D- 23-30, F bottom 23%.",
     "inputs": {
       "growth": "TTM revenue growth (YoY) and EPS growth forecast (3-yr CAGR, StockAnalysis)",
